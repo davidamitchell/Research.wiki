@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-02 | [[2026-03-02-transaction-costs\|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]] | transaction-costs, institutional-economics, coase, williamson, north, ostrom, munger, swe, ai-agents, knowledge-management, context-engineering |
 | 2026-03-01 | [[2026-03-01-context-mode-llm-context-compression\|Context Mode: MCP tool output compression and the LLM context window management problem]] | llm, context-window, mcp, claude-code, context-management, tooling |
 | 2026-03-01 | [[2026-03-01-github-specify-ralph-loop-lisa-planning\|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]] | proof-driven-development, ai-agents, ralph-loop, lisa-planning, specify, autonomous-development, github-copilot, software-engineering |
 | 2026-03-01 | [[2026-03-01-github-wiki-research-content\|GitHub wiki for research content: approach and tooling]] | wiki, github, delivery, interface, output |
