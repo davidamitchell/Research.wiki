@@ -1,0 +1,183 @@
+**Navigation**
+
+[[Home]]
+
+**By Tag**
+
+**active-inference**
+- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+
+**agentic-ai**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**ai**
+- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+
+**ai-agents**
+- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**ai-coding**
+- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+
+**ai-strategy**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**anil-seth**
+- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**autonomous-development**
+- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**beast-machine**
+- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**claude-code**
+- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+
+**compression**
+- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+
+**consciousness**
+- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**context-management**
+- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+
+**context-window**
+- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+
+**database**
+- [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
+
+**delivery**
+- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+
+**dia**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**dora**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**economics**
+- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+
+**entropy**
+- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+
+**free-energy**
+- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**free-energy-principle**
+- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+
+**github**
+- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+
+**github-copilot**
+- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**indexing**
+- [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
+
+**information-theory**
+- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+
+**interface**
+- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+
+**interoception**
+- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**jevons-paradox**
+- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+
+**karl-friston**
+- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+
+**lisa-planning**
+- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**llm**
+- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+
+**mbie**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**mcp**
+- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+
+**neuroscience**
+- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+
+**new-zealand**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**organisation**
+- [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
+- [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
+
+**output**
+- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+
+**perception**
+- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**policy**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**predictive-processing**
+- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**process**
+- [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
+- [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
+
+**proof-driven-development**
+- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**ralph-loop**
+- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**rbnz**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**rebound-effect**
+- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+
+**regulation**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**software-engineering**
+- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+
+**specify**
+- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**synthesis**
+- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+
+**technology-forecasting**
+- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+
+**tooling**
+- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+- [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
+
+**tracking**
+- [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
+
+**use-cases**
+- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**wiki**
+- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+
+**workflow**
+- [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
+- [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
+
+**youtube**
+- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
