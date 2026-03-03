@@ -27,6 +27,7 @@
 **ai-strategy**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
+- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
 **anil-seth**
@@ -40,6 +41,12 @@
 
 **beast-machine**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**business-efficiency**
+- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
+
+**case-studies**
+- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 
 **claude-code**
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
@@ -191,6 +198,9 @@
 **obsidian**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
+**operations**
+- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
+
 **organisation**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
 - [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
@@ -220,6 +230,9 @@
 **process**
 - [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
 - [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
+
+**productivity**
+- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 
 **proof-driven-development**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
