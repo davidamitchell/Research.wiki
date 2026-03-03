@@ -10,6 +10,9 @@
 **agentic-ai**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
+**agents**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
 **ai**
 - [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
 
@@ -26,6 +29,9 @@
 
 **anil-seth**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**architecture**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
 **autonomous-development**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
@@ -51,6 +57,9 @@
 **context-engineering**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
+**context-injection**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
 **context-management**
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
@@ -69,11 +78,17 @@
 **dia**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
+**dikw**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
 **dora**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
 **economics**
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+
+**embeddings**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
 **entropy**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
@@ -96,6 +111,12 @@
 
 **github-copilot**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**governance**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
+**graph-of-thoughts**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
 **grc**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
@@ -124,7 +145,11 @@
 **karl-friston**
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 
+**knowledge-graphs**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
 **knowledge-management**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
 **lisa-planning**
@@ -139,6 +164,9 @@
 **mcp**
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
+**memory**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
 **munger**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
@@ -150,6 +178,9 @@
 
 **north**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+
+**obsidian**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
 **organisation**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
@@ -164,8 +195,14 @@
 **perception**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
+**pkm**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
 **policy**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**portability**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
 **predictive-processing**
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
@@ -177,6 +214,9 @@
 
 **proof-driven-development**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**rag**
+- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
 **ralph-loop**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
