@@ -72,6 +72,9 @@
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 - [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
 
+**fetching**
+- [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
+
 **free-energy**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
@@ -190,12 +193,16 @@
 **tooling**
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 - [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
+- [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
 
 **tracking**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
 
 **transaction-costs**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+
+**transcripts**
+- [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
 
 **use-cases**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
@@ -212,3 +219,4 @@
 
 **youtube**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
