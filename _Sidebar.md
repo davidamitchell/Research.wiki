@@ -8,6 +8,7 @@
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 
 **agentic-ai**
+- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
 **agents**
@@ -25,6 +26,7 @@
 
 **ai-strategy**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
+- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
 **anil-seth**
@@ -99,6 +101,7 @@
 
 **financial-services**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
+- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 
 **free-energy**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
@@ -151,6 +154,12 @@
 **knowledge-management**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+
+**line-1**
+- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
+
+**line-2**
+- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 
 **lisa-planning**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
@@ -230,8 +239,12 @@
 **regulation**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
+**risk-agents**
+- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
+
 **risk-management**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
+- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 
 **software-engineering**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
@@ -248,6 +261,9 @@
 
 **technology-forecasting**
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+
+**three-lines-model**
+- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 
 **tooling**
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
