@@ -122,6 +122,7 @@
 
 **database**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
+- [[2026-02-27-local-database|Local database: requirements and technology choice]]
 
 **delivery**
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
@@ -251,6 +252,9 @@
 
 **llm**
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+
+**local**
+- [[2026-02-27-local-database|Local database: requirements and technology choice]]
 
 **lsa**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
@@ -390,6 +394,12 @@
 
 **specify**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**sqlite**
+- [[2026-02-27-local-database|Local database: requirements and technology choice]]
+
+**storage**
+- [[2026-02-27-local-database|Local database: requirements and technology choice]]
 
 **strategy**
 - [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
