@@ -53,6 +53,9 @@
 **autonomous-development**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
 
+**autonomous-research**
+- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+
 **backlinks**
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 
@@ -145,6 +148,9 @@
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 - [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
 
+**evaluation**
+- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+
 **fetching**
 - [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
 
@@ -161,6 +167,9 @@
 
 **github**
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+
+**github-actions**
+- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
 
 **github-copilot**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
@@ -321,8 +330,14 @@
 **productivity**
 - [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 
+**prompt-engineering**
+- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+
 **proof-driven-development**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**quality**
+- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
 
 **rag**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
@@ -348,6 +363,12 @@
 
 **research-drift**
 - [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+
+**research-loop**
+- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+
+**research-prompt**
+- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
 
 **retention**
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
