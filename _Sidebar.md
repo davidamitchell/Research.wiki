@@ -56,6 +56,9 @@
 **backlinks**
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 
+**backlog-management**
+- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+
 **beast-machine**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
@@ -102,11 +105,17 @@
 **corpus**
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 
+**coverage**
+- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+
 **cross-item**
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
 
 **cross-references**
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+
+**curation**
+- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
 
 **database**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
@@ -302,6 +311,9 @@
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
+**prioritisation**
+- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+
 **process**
 - [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
 - [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
@@ -331,6 +343,12 @@
 **regulation**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
+**research-agenda**
+- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+
+**research-drift**
+- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+
 **retention**
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
 
@@ -351,6 +369,9 @@
 
 **specify**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+
+**strategy**
+- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
 
 **swe**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
