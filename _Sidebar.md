@@ -71,6 +71,9 @@
 **case-studies**
 - [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 
+**classification**
+- [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
+
 **claude-code**
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
@@ -310,6 +313,9 @@
 **output**
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
 
+**outputs**
+- [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
+
 **perception**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
@@ -452,6 +458,7 @@
 
 **workflow**
 - [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
+- [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
 - [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
 
 **youtube**
