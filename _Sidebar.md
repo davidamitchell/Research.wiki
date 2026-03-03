@@ -43,6 +43,9 @@
 **autonomous-development**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
 
+**backlinks**
+- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+
 **beast-machine**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
@@ -81,6 +84,12 @@
 
 **control-testing**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
+
+**corpus**
+- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+
+**cross-references**
+- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 
 **database**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
@@ -160,6 +169,9 @@
 **karl-friston**
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 
+**knowledge-graph**
+- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+
 **knowledge-graphs**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
@@ -172,6 +184,9 @@
 
 **line-2**
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
+
+**linking**
+- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 
 **lisa-planning**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
@@ -282,6 +297,7 @@
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
 **synthesis**
+- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 - [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
 
 **technology-forecasting**
@@ -320,3 +336,6 @@
 **youtube**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 - [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
+
+**zettelkasten**
+- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]

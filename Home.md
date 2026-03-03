@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-03 | [[2026-03-03-knowledge-linking-connected-corpus\|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]] | knowledge-graph, zettelkasten, cross-references, linking, synthesis, backlinks, corpus |
 | 2026-03-02 | [[2026-03-02-agent-memory-management-context-injection\|Agent Memory Management and Context Injection]] | memory, context-injection, rag, agents, knowledge-management, architecture, governance, dikw, obsidian, pkm, knowledge-graphs, embeddings, graph-of-thoughts, portability |
 | 2026-03-02 | [[2026-03-02-transaction-costs\|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]] | transaction-costs, institutional-economics, coase, williamson, north, ostrom, munger, swe, ai-agents, knowledge-management, context-engineering |
 | 2026-03-01 | [[2026-03-01-context-mode-llm-context-compression\|Context Mode: MCP tool output compression and the LLM context window management problem]] | llm, context-window, mcp, claude-code, context-management, tooling |
