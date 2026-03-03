@@ -26,6 +26,7 @@ Completed research items, most recent first.
 | 2026-02-27 | [[2026-02-27-indexing-and-tracking-method\|Indexing and tracking method for research content]] | indexing, tracking, database, organisation |
 | 2026-02-27 | [[2026-02-27-information-synthesis-entropy\|Information synthesis: non-lossy compression, entropy, and information theory]] | synthesis, information-theory, entropy, compression, ai |
 | 2026-02-27 | [[2026-02-27-local-database\|Local database: requirements and technology choice]] | database, sqlite, storage, local |
+| 2026-02-27 | [[2026-02-27-local-index-vs-reference\|Local index vs reference: what to store vs link]] | indexing, storage, local, reference |
 | 2026-02-27 | [[2026-02-27-research-backlog-vs-repo-improvement-backlog\|Keeping research backlog separate from repo improvement backlog]] | process, workflow, organisation |
 | 2026-02-27 | [[2026-02-27-simple-process-for-adding-research-item\|Simple process for adding a research item]] | process, workflow, tooling |
 | 2026-02-27 | [[2026-02-27-youtube-transcript-fetcher\|YouTube transcript fetcher for research]] | youtube, transcripts, fetching, tooling |

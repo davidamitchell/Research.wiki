@@ -189,6 +189,7 @@
 
 **indexing**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
+- [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
 
 **information-theory**
 - [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
@@ -255,6 +256,7 @@
 
 **local**
 - [[2026-02-27-local-database|Local database: requirements and technology choice]]
+- [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
 
 **lsa**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
@@ -359,6 +361,9 @@
 **recall**
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
 
+**reference**
+- [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
+
 **regulation**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
@@ -400,6 +405,7 @@
 
 **storage**
 - [[2026-02-27-local-database|Local database: requirements and technology choice]]
+- [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
 
 **strategy**
 - [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
