@@ -59,6 +59,9 @@
 **architecture**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
+**arxiv**
+- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
+
 **autonomous-development**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
 
@@ -150,6 +153,9 @@
 
 **dikw**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
+**discovery**
+- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
 
 **document-compression**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
@@ -417,9 +423,15 @@
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
 
+**rss**
+- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
+
 **software-engineering**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+
+**sources**
+- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
 
 **spaced-repetition**
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
@@ -487,6 +499,7 @@
 
 **youtube**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
 - [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
 
 **zettelkasten**
