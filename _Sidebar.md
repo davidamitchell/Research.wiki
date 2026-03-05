@@ -10,6 +10,9 @@
 **active-recall**
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
 
+**advanced-analytics**
+- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+
 **agentic-ai**
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
@@ -41,6 +44,12 @@
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
+**algorithms**
+- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+
+**analytics**
+- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+
 **anil-seth**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
@@ -64,6 +73,9 @@
 
 **beast-machine**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**best-practices**
+- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
 **business-efficiency**
 - [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
@@ -126,6 +138,9 @@
 **database**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
 - [[2026-02-27-local-database|Local database: requirements and technology choice]]
+
+**deep-learning**
+- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
 **delivery**
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
@@ -267,6 +282,9 @@
 **lse**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 
+**machine-learning**
+- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+
 **mbie**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
@@ -281,6 +299,9 @@
 
 **model-risk**
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
+
+**model-selection**
+- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
 **munger**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
@@ -408,6 +429,9 @@
 
 **sqlite**
 - [[2026-02-27-local-database|Local database: requirements and technology choice]]
+
+**statistics**
+- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
 **storage**
 - [[2026-02-27-local-database|Local database: requirements and technology choice]]
