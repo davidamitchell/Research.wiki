@@ -62,6 +62,7 @@
 
 **alignment**
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **analytics**
@@ -280,9 +281,11 @@
 
 **h-neurons**
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 
 **hallucinations**
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **hard-problem**
@@ -358,6 +361,7 @@
 
 **llm**
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
@@ -383,6 +387,7 @@
 
 **mechanistic-interpretability**
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **memory**
@@ -443,6 +448,7 @@
 
 **over-compliance**
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 
 **pca**
 - [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
@@ -471,6 +477,7 @@
 
 **pre-training**
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 
 **predictive-processing**
 - [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
@@ -524,6 +531,7 @@
 
 **reliability**
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **research-agenda**
@@ -592,6 +600,7 @@
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
 **synthesis**
+- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 - [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
