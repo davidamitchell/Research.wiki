@@ -52,6 +52,7 @@
 - [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
 - [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
 
 **algorithms**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
@@ -162,6 +163,9 @@
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
 - [[2026-02-27-local-database|Local database: requirements and technology choice]]
 
+**decision-framework**
+- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
+
 **deep-learning**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
@@ -198,6 +202,9 @@
 
 **evaluation**
 - [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+
+**exploit-explore**
+- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
 
 **fetching**
 - [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
@@ -358,6 +365,9 @@
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
 - [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
 
+**organisational-learning**
+- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
+
 **ostrom**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
@@ -379,6 +389,9 @@
 
 **portability**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
+**portfolio-planning**
+- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
 
 **predictive-processing**
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
