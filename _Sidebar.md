@@ -13,6 +13,9 @@
 **advanced-analytics**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
+**adversarial-ai**
+- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
+
 **agentic-ai**
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
@@ -36,12 +39,14 @@
 
 **ai-governance**
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
+- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
 
 **ai-strategy**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
+- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
 **algorithms**
@@ -137,6 +142,9 @@
 
 **curation**
 - [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+
+**cybersecurity**
+- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
 
 **database**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
@@ -426,6 +434,9 @@
 **rss**
 - [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
 
+**security**
+- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
+
 **software-engineering**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
@@ -465,6 +476,9 @@
 
 **thematic-analysis**
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
+
+**threat-detection**
+- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
 
 **three-lines-model**
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
