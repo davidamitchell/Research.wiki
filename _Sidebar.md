@@ -60,6 +60,7 @@
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
 **anil-seth**
+- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **application**
@@ -117,6 +118,7 @@
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 
 **consciousness**
+- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **context-engineering**
@@ -134,6 +136,9 @@
 
 **control-testing**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
+
+**controlled-hallucination**
+- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 
 **corpus**
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
@@ -331,6 +336,7 @@
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
 **neuroscience**
+- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 
 **new-zealand**
@@ -362,6 +368,7 @@
 - [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
 
 **perception**
+- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **pkm**
