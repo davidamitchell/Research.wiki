@@ -20,6 +20,9 @@
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
+**agentic-swe**
+- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
+
 **agents**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
@@ -47,6 +50,7 @@
 - [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
 - [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
+- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
 **algorithms**
@@ -99,6 +103,9 @@
 
 **coase**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+
+**code-generation**
+- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
 
 **compliance-automation**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
@@ -155,6 +162,9 @@
 
 **delivery**
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+
+**developer-productivity**
+- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
 
 **dia**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
@@ -439,6 +449,7 @@
 
 **software-engineering**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
 
 **sources**

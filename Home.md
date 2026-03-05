@@ -21,6 +21,7 @@ Completed research items, most recent first.
 | 2026-02-28 | [[2026-02-28-ai-strategy-business-efficiency-examples\|AI Strategy Examples: Business Efficiency Focus]] | ai-strategy, business-efficiency, productivity, operations, case-studies |
 | 2026-02-28 | [[2026-02-28-ai-strategy-risk-reduction-focus\|AI Strategy Examples: Risk Reduction Focus]] | ai-strategy, risk-management, operational-risk, model-risk, ai-governance, financial-services |
 | 2026-02-28 | [[2026-02-28-ai-strategy-security-focus\|AI Strategy Examples: Security Focus]] | ai-strategy, security, cybersecurity, threat-detection, adversarial-ai, ai-governance |
+| 2026-02-28 | [[2026-02-28-ai-strategy-swe-focus\|AI Strategy Examples: Software Engineering Focus]] | ai-strategy, software-engineering, developer-productivity, code-generation, agentic-swe |
 | 2026-02-28 | [[2026-02-28-ai-strategy\|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]] | ai-strategy, policy, regulation, new-zealand, rbnz, dia, mbie, dora, use-cases, agentic-ai |
 | 2026-02-28 | [[2026-02-28-jevons-paradox\|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]] | jevons-paradox, rebound-effect, economics, software-engineering, ai-coding, technology-forecasting |
 | 2026-02-28 | [[2026-02-28-predictive-processing-active-inference\|Predictive processing and active inference: the brain as prediction machine]] | predictive-processing, active-inference, free-energy-principle, karl-friston, neuroscience |
