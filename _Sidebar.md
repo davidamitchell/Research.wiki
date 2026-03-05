@@ -58,6 +58,9 @@
 **algorithms**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
+**alignment**
+- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
+
 **analytics**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
@@ -251,6 +254,12 @@
 **grc**
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
 
+**grounding**
+- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
+
+**hallucinations**
+- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
+
 **hard-problem**
 - [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
 
@@ -323,6 +332,7 @@
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
 
 **llm**
+- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
 **local**
@@ -343,6 +353,9 @@
 
 **mcp**
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+
+**mechanistic-interpretability**
+- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **memory**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
@@ -461,6 +474,9 @@
 
 **regulation**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**reliability**
+- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **research-agenda**
 - [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]

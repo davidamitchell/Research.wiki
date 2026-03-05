@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-05 | [[2026-03-05-llm-hallucination-mechanisms\|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]] | llm, hallucinations, reliability, alignment, grounding, mechanistic-interpretability |
 | 2026-03-03 | [[2026-03-03-cross-item-synthesis-meta-insights\|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]] | synthesis, meta-analysis, cross-item, insights, knowledge-integration, aggregation, thematic-analysis |
 | 2026-03-03 | [[2026-03-03-knowledge-linking-connected-corpus\|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]] | knowledge-graph, zettelkasten, cross-references, linking, synthesis, backlinks, corpus |
 | 2026-03-03 | [[2026-03-03-knowledge-representation-agent-context\|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]] | lse, lsa, knowledge-graphs, concept-maps, document-compression, context-management, rag, agents, knowledge-layering, intent-alignment, graphrag |
