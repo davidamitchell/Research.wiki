@@ -59,6 +59,7 @@
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
 **alignment**
+- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **analytics**
@@ -77,6 +78,7 @@
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
 **arxiv**
+- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
 
 **autonomous-development**
@@ -257,7 +259,11 @@
 **grounding**
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
+**h-neurons**
+- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+
 **hallucinations**
+- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **hard-problem**
@@ -332,6 +338,7 @@
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
 
 **llm**
+- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
@@ -355,6 +362,7 @@
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
 **mechanistic-interpretability**
+- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **memory**
@@ -407,6 +415,9 @@
 **outputs**
 - [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
 
+**over-compliance**
+- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
+
 **perception**
 - [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
@@ -428,6 +439,9 @@
 
 **portfolio-planning**
 - [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
+
+**pre-training**
+- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 
 **predictive-processing**
 - [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
@@ -476,6 +490,7 @@
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
 **reliability**
+- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **research-agenda**
