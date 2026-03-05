@@ -5,6 +5,7 @@
 **By Tag**
 
 **active-inference**
+- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 
 **active-recall**
@@ -62,6 +63,7 @@
 
 **anil-seth**
 - [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
+- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **application**
@@ -120,6 +122,7 @@
 
 **consciousness**
 - [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
+- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **context-engineering**
@@ -197,6 +200,7 @@
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 
 **entropy**
+- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 - [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
 
@@ -218,6 +222,7 @@
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **free-energy-principle**
+- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 
 **github**
@@ -270,6 +275,7 @@
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
 
 **karl-friston**
+- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 
 **knowledge-decay**
@@ -292,6 +298,9 @@
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+
+**life**
+- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 
 **line-1**
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
@@ -394,6 +403,7 @@
 - [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
 
 **predictive-processing**
+- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
@@ -507,6 +517,9 @@
 
 **thematic-analysis**
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
+
+**thermodynamics**
+- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 
 **threat-detection**
 - [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
