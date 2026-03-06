@@ -61,6 +61,7 @@
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
 **alignment**
+- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -280,10 +281,12 @@
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
 
 **h-neurons**
+- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 
 **hallucinations**
+- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -315,6 +318,9 @@
 
 **interoception**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+
+**interventions**
+- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
 
 **jevons-paradox**
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
@@ -360,6 +366,7 @@
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
 
 **llm**
+- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -386,6 +393,7 @@
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
 **mechanistic-interpretability**
+- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -447,6 +455,7 @@
 - [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
 
 **over-compliance**
+- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 
@@ -530,6 +539,7 @@
 - [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
 
 **reliability**
+- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -598,6 +608,9 @@
 
 **swe**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+
+**sycophancy**
+- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
 
 **synthesis**
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
