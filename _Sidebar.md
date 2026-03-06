@@ -75,6 +75,7 @@
 - [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 - [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
+- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **application**
@@ -142,6 +143,7 @@
 - [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 - [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
+- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **context-engineering**
@@ -223,6 +225,9 @@
 
 **embeddings**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
+**embodied-cognition**
+- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
 
 **entropy**
 - [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
@@ -320,6 +325,7 @@
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
 
 **interoception**
+- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **interventions**
@@ -496,6 +502,7 @@
 
 **predictive-processing**
 - [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
+- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
@@ -582,6 +589,9 @@
 
 **security**
 - [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
+
+**self**
+- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
 
 **self-improvement**
 - [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
