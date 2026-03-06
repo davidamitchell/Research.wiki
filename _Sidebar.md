@@ -62,6 +62,7 @@
 
 **alignment**
 - [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
+- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -282,11 +283,13 @@
 
 **h-neurons**
 - [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
+- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 
 **hallucinations**
 - [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
+- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -367,6 +370,7 @@
 
 **llm**
 - [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
+- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -394,6 +398,7 @@
 
 **mechanistic-interpretability**
 - [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
+- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -485,6 +490,7 @@
 - [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
 
 **pre-training**
+- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 
@@ -540,6 +546,7 @@
 
 **reliability**
 - [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
+- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
@@ -566,6 +573,9 @@
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
+
+**rlhf**
+- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
 
 **rss**
 - [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
@@ -643,6 +653,9 @@
 
 **tracking**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
+
+**training-dynamics**
+- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
 
 **transaction-costs**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
