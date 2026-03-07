@@ -22,6 +22,9 @@
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
+**agentic-coding**
+- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+
 **agentic-swe**
 - [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
 
@@ -84,6 +87,9 @@
 
 **architecture**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+
+**architecture-governance**
+- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
 
 **arxiv**
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
@@ -204,6 +210,9 @@
 **developer-productivity**
 - [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
 
+**developer-tooling**
+- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+
 **dia**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
@@ -311,6 +320,9 @@
 **hard-problem**
 - [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
 
+**headless-agents**
+- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+
 **indexing**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
 - [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
@@ -400,6 +412,9 @@
 
 **lse**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
+
+**lsp**
+- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
 
 **machine-learning**
 - [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
@@ -501,6 +516,9 @@
 
 **policy**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**policy-enforcement**
+- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
 
 **portability**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
@@ -605,6 +623,7 @@
 - [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
 
 **security**
+- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
 - [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
 
 **self**
