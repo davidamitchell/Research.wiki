@@ -31,6 +31,7 @@
 **agents**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 
 **aggregation**
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
@@ -51,6 +52,7 @@
 - [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
 
 **ai-strategy**
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
@@ -82,11 +84,15 @@
 - [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
+**api-layer**
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+
 **application**
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
 
 **architecture**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 
 **architecture-governance**
 - [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
@@ -194,6 +200,9 @@
 **cybersecurity**
 - [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
 
+**data-platform**
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+
 **database**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
 - [[2026-02-27-local-database|Local database: requirements and technology choice]]
@@ -291,6 +300,7 @@
 
 **governance**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 
 **graph-of-thoughts**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
@@ -322,6 +332,9 @@
 
 **headless-agents**
 - [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+
+**identity**
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 
 **indexing**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
@@ -424,6 +437,7 @@
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 
 **mcp**
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
 **mechanistic-interpretability**
@@ -480,6 +494,9 @@
 **organisation**
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
 - [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
+
+**organisational-design**
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 
 **organisational-learning**
 - [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
@@ -739,6 +756,9 @@
 
 **yt-dlp**
 - [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
+
+**zero-trust**
+- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 
 **zettelkasten**
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
