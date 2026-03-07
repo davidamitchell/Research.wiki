@@ -91,6 +91,7 @@
 
 **automation**
 - [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
+- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
 
 **autonomous-development**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
@@ -675,6 +676,7 @@
 **tooling**
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 - [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
+- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
 - [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
 - [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
 
@@ -689,10 +691,14 @@
 
 **transcripts**
 - [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
+- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
 - [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
 
 **use-cases**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**whisper**
+- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
 
 **wiki**
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
@@ -707,9 +713,13 @@
 
 **youtube**
 - [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
+- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 - [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
 - [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
+
+**yt-dlp**
+- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
 
 **zettelkasten**
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]

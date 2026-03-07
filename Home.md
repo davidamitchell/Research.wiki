@@ -39,6 +39,7 @@ Completed research items, most recent first.
 | 2026-02-28 | [[2026-02-28-predictive-processing-active-inference\|Predictive processing and active inference: the brain as prediction machine]] | predictive-processing, active-inference, free-energy-principle, karl-friston, neuroscience |
 | 2026-02-28 | [[2026-02-28-rbnz-ai-supervisory-expectations\|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]] | rbnz, ai-strategy, financial-services, prudential-regulation, model-risk, nz-specific |
 | 2026-02-28 | [[2026-02-28-transcript-via-gemini-api\|YouTube transcripts via Gemini API (native YouTube URL support)]] | youtube, transcripts, gemini, tooling, automation |
+| 2026-02-28 | [[2026-02-28-transcript-via-yt-dlp-whisper\|YouTube transcripts via yt-dlp audio + Whisper transcription]] | youtube, transcripts, whisper, yt-dlp, tooling, automation |
 | 2026-02-28 | [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts\|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]] | youtube, consciousness, predictive-processing, anil-seth, perception, interoception, beast-machine, free-energy, entropy |
 | 2026-02-27 | [[2026-02-27-indexing-and-tracking-method\|Indexing and tracking method for research content]] | indexing, tracking, database, organisation |
 | 2026-02-27 | [[2026-02-27-information-synthesis-entropy\|Information synthesis: non-lossy compression, entropy, and information theory]] | synthesis, information-theory, entropy, compression, ai |
