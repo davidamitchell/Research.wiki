@@ -56,6 +56,7 @@
 - [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
 - [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
+- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
 
 **algorithms**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
@@ -251,6 +252,7 @@
 - [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
 - [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
+- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
 
 **free-energy**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
@@ -417,6 +419,7 @@
 
 **model-risk**
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
+- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
 
 **model-selection**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
@@ -433,6 +436,9 @@
 
 **north**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+
+**nz-specific**
+- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
 
 **obsidian**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
@@ -523,6 +529,9 @@
 **proof-driven-development**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
 
+**prudential-regulation**
+- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
+
 **quality**
 - [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
 
@@ -535,6 +544,7 @@
 
 **rbnz**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
 
 **rebound-effect**
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
