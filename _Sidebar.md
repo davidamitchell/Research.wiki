@@ -143,6 +143,9 @@
 **chat**
 - [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
 
+**ci**
+- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+
 **classification**
 - [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
 
@@ -367,6 +370,9 @@
 **information-theory**
 - [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
 
+**information-to-wisdom**
+- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+
 **insights**
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
 
@@ -416,6 +422,7 @@
 
 **knowledge-integration**
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
+- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
 
 **knowledge-layering**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
@@ -556,6 +563,9 @@
 **pca**
 - [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
 
+**peer-review**
+- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+
 **perception**
 - [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
@@ -615,6 +625,9 @@
 **quality**
 - [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
 
+**quality-assurance**
+- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+
 **rag**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
@@ -658,6 +671,9 @@
 **research-loop**
 - [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
 
+**research-methodology**
+- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+
 **research-prompt**
 - [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
 
@@ -696,6 +712,9 @@
 
 **siri**
 - [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+
+**skills**
+- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
 
 **software-engineering**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
