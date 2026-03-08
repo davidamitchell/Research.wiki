@@ -5,6 +5,7 @@ Completed research items, most recent first.
 | Date | Title | Tags |
 |------|-------|------|
 | 2026-03-08 | [[Claude for iOS: MCP remote integration for memory capture and retrieval\|2026-03-08-claude-ios-mcp-remote-integration]] | mobile, claude, ios, mcp, memory-system, self-hosted |
+| 2026-03-08 | [[Inbox folder pattern: frictionless capture without forced structure\|2026-03-08-inbox-folder-capture-triage-pattern]] | capture, ux, memory-system, triage, agent-automation |
 | 2026-03-08 | [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO\|2026-03-08-servicenow-csdm-data-modelling]] | servicenow, csdm, cmdb, configuration-management, itsm, apm, spm, irm, grc, fso, enterprise-architecture, application-portfolio |
 | 2026-03-07 | [[How organisations practically implement IT RUN vs BUILD cost allocation\|2026-03-07-run-build-it-allocation-implementation-how]] | it-finance, run-build, cost-allocation, application-portfolio, change-management, organisational-design, tbm |
 | 2026-03-07 | [[RUN vs BUILD IT spending allocation in non-IT primary businesses\|2026-03-07-run-vs-build-it-spending-allocation]] | it-finance, run-build, cost-allocation, gartner, activity-based-costing, flow-metrics, tbc-framework |
