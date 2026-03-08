@@ -131,6 +131,9 @@
 **business-efficiency**
 - [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 
+**capture**
+- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+
 **case-studies**
 - [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 
@@ -232,6 +235,7 @@
 
 **delivery**
 - [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
 
 **developer-productivity**
@@ -377,6 +381,7 @@
 
 **interface**
 - [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
 
 **internal-audit**
@@ -388,6 +393,9 @@
 
 **interventions**
 - [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
+
+**ios**
+- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
 
 **jevons-paradox**
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
@@ -479,6 +487,9 @@
 
 **meta-analysis**
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
+
+**mobile**
+- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
 
 **model-risk**
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
@@ -679,6 +690,12 @@
 
 **self-improvement**
 - [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
+
+**shortcuts**
+- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+
+**siri**
+- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
 
 **software-engineering**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
