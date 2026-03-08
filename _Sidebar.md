@@ -95,6 +95,9 @@
 **application**
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
 
+**application-portfolio**
+- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
+
 **architecture**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 - [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
@@ -145,6 +148,9 @@
 
 **chalmers**
 - [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
+
+**change-management**
+- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
 
 **chat**
 - [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
@@ -212,6 +218,7 @@
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 
 **cost-allocation**
+- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
 - [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
 
 **coverage**
@@ -432,6 +439,7 @@
 - [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
 
 **it-finance**
+- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
 - [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
 
 **jevons-paradox**
@@ -578,6 +586,7 @@
 - [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
 
 **organisational-design**
+- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
 - [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 
 **organisational-learning**
@@ -733,6 +742,7 @@
 - [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
 
 **run-build**
+- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
 - [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
 
 **search**
@@ -811,6 +821,9 @@
 
 **tbc-framework**
 - [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+
+**tbm**
+- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
 
 **technology-forecasting**
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]

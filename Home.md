@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-07 | [[2026-03-07-run-build-it-allocation-implementation-how\|How organisations practically implement IT RUN vs BUILD cost allocation]] | it-finance, run-build, cost-allocation, application-portfolio, change-management, organisational-design, tbm |
 | 2026-03-07 | [[2026-03-07-run-vs-build-it-spending-allocation\|RUN vs BUILD IT spending allocation in non-IT primary businesses]] | it-finance, run-build, cost-allocation, gartner, activity-based-costing, flow-metrics, tbc-framework |
 | 2026-03-05 | [[2026-03-05-general-agent-optimization-framework\|General Agent Optimization Framework]] | ai-agents, optimization, benchmarks, dspy, evaluation, self-improvement, prompt-engineering, synthetic-data |
 | 2026-03-05 | [[2026-03-05-h-neuron-over-compliance\|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]] | llm, hallucinations, h-neurons, over-compliance, sycophancy, interventions, alignment, reliability, mechanistic-interpretability |
