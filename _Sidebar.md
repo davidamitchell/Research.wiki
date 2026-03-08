@@ -149,6 +149,7 @@
 
 **capture**
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
+- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **case-studies**
@@ -377,6 +378,9 @@
 **github-actions**
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
+**github-api**
+- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
+
 **github-copilot**
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
@@ -464,6 +468,7 @@
 
 **ios**
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
+- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **irm**
@@ -569,12 +574,14 @@
 **memory-system**
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
+- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 
 **meta-analysis**
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **mobile**
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
+- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **model-risk**
@@ -809,6 +816,7 @@
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **shortcuts**
+- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **siri**
