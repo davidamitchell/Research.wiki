@@ -32,6 +32,7 @@
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 - [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
 
 **aggregation**
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
@@ -72,6 +73,7 @@
 - [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
 - [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
 - [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
 
 **analytics**
 - [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
@@ -166,6 +168,9 @@
 - [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
+**context**
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+
 **context-engineering**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
@@ -219,6 +224,9 @@
 **decision-framework**
 - [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
 
+**decision-making**
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+
 **deep-learning**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
@@ -237,6 +245,7 @@
 
 **dikw**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
 
 **dimensionality-reduction**
 - [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
@@ -311,6 +320,7 @@
 **governance**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 - [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
 
 **graph-of-thoughts**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
@@ -359,6 +369,9 @@
 **institutional-economics**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
+**intent**
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+
 **intent-alignment**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 
@@ -402,6 +415,7 @@
 **knowledge-management**
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
 **life**
@@ -461,6 +475,7 @@
 
 **memory**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
 
 **meta-analysis**
 - [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
@@ -757,6 +772,9 @@
 
 **williamson**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+
+**wisdom**
+- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
 
 **workflow**
 - [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
