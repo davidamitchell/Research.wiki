@@ -11,6 +11,9 @@
 **active-recall**
 - [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
 
+**activity-based-costing**
+- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+
 **advanced-analytics**
 - [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
@@ -205,6 +208,9 @@
 **corpus**
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 
+**cost-allocation**
+- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+
 **coverage**
 - [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
 
@@ -302,12 +308,18 @@
 - [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
 - [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
 
+**flow-metrics**
+- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+
 **free-energy**
 - [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
 
 **free-energy-principle**
 - [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+
+**gartner**
+- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
 
 **gemini**
 - [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
@@ -402,6 +414,9 @@
 
 **ios**
 - [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+
+**it-finance**
+- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
 
 **jevons-paradox**
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
@@ -694,6 +709,9 @@
 **rss**
 - [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
 
+**run-build**
+- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+
 **search**
 - [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
 
@@ -760,6 +778,9 @@
 
 **synthetic-data**
 - [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
+
+**tbc-framework**
+- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
 
 **technology-forecasting**
 - [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
