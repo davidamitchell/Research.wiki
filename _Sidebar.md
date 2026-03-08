@@ -131,6 +131,9 @@
 **best-practices**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
+**bot**
+- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
+
 **business-efficiency**
 - [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
 
@@ -245,6 +248,7 @@
 **delivery**
 - [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
 - [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
 
 **developer-productivity**
@@ -265,6 +269,9 @@
 
 **discovery**
 - [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
+
+**distribution**
+- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
 
 **document-compression**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
@@ -396,6 +403,9 @@
 **institutional-economics**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
+**integration**
+- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
+
 **intent**
 - [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
 
@@ -405,6 +415,7 @@
 **interface**
 - [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
 - [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
 
 **internal-audit**
@@ -525,6 +536,9 @@
 **model-selection**
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
+**ms-teams**
+- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
+
 **munger**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
 
@@ -537,6 +551,9 @@
 
 **north**
 - [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+
+**notifications**
+- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
 
 **nz-specific**
 - [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
@@ -743,6 +760,9 @@
 
 **skills**
 - [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+
+**slack**
+- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
 
 **software-engineering**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
