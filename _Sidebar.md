@@ -135,6 +135,9 @@
 **chalmers**
 - [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
 
+**chat**
+- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+
 **classification**
 - [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
 
@@ -182,6 +185,12 @@
 **controlled-hallucination**
 - [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
 
+**conversational-interface**
+- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+
+**copilot-extension**
+- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+
 **corpus**
 - [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
 
@@ -214,6 +223,7 @@
 - [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
 
 **delivery**
+- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
 
 **developer-productivity**
@@ -353,6 +363,7 @@
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 
 **interface**
+- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
 - [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
 
 **internal-audit**
@@ -438,6 +449,7 @@
 
 **mcp**
 - [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
 - [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
 
 **mechanistic-interpretability**
@@ -580,6 +592,7 @@
 **rag**
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
 
 **ralph-loop**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
@@ -638,6 +651,9 @@
 
 **rss**
 - [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
+
+**search**
+- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
 
 **security**
 - [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
