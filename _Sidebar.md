@@ -280,6 +280,7 @@
 
 **embeddings**
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
 
 **embodied-cognition**
 - [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
@@ -317,6 +318,9 @@
 **free-energy-principle**
 - [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
 - [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+
+**full-text-search**
+- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
 
 **gartner**
 - [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
@@ -376,6 +380,7 @@
 - [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
 
 **indexing**
+- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
 - [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
 - [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
 
@@ -647,6 +652,7 @@
 - [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
 - [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
 - [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
 
 **ralph-loop**
 - [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
@@ -714,6 +720,7 @@
 
 **search**
 - [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
 
 **security**
 - [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
@@ -724,6 +731,9 @@
 
 **self-improvement**
 - [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
+
+**semantic-search**
+- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
 
 **shortcuts**
 - [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
@@ -820,6 +830,9 @@
 
 **use-cases**
 - [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+
+**vector-search**
+- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
 
 **whisper**
 - [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
