@@ -92,10 +92,14 @@
 **api-layer**
 - [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
+**apm**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+
 **application**
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **application-portfolio**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
 **architecture**
@@ -164,6 +168,9 @@
 **claude-code**
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
+**cmdb**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+
 **coase**
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
@@ -178,6 +185,9 @@
 
 **concept-maps**
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
+
+**configuration-management**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **consciousness**
 - [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
@@ -229,6 +239,9 @@
 
 **cross-references**
 - [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
+
+**csdm**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **curation**
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
@@ -299,6 +312,9 @@
 **embodied-cognition**
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 
+**enterprise-architecture**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+
 **entropy**
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
@@ -333,6 +349,9 @@
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 
+**fso**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+
 **full-text-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
@@ -366,6 +385,7 @@
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **grc**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
 **grounding**
@@ -438,9 +458,15 @@
 **ios**
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
+**irm**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+
 **it-finance**
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 - [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
+
+**itsm**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **jevons-paradox**
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
@@ -762,6 +788,9 @@
 **semantic-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
+**servicenow**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+
 **shortcuts**
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
@@ -787,6 +816,9 @@
 
 **specify**
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
+
+**spm**
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **sqlite**
 - [[Local database: requirements and technology choice|2026-02-27-local-database]]

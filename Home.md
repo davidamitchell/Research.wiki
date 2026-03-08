@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-08 | [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO\|2026-03-08-servicenow-csdm-data-modelling]] | servicenow, csdm, cmdb, configuration-management, itsm, apm, spm, irm, grc, fso, enterprise-architecture, application-portfolio |
 | 2026-03-07 | [[How organisations practically implement IT RUN vs BUILD cost allocation\|2026-03-07-run-build-it-allocation-implementation-how]] | it-finance, run-build, cost-allocation, application-portfolio, change-management, organisational-design, tbm |
 | 2026-03-07 | [[RUN vs BUILD IT spending allocation in non-IT primary businesses\|2026-03-07-run-vs-build-it-spending-allocation]] | it-finance, run-build, cost-allocation, gartner, activity-based-costing, flow-metrics, tbc-framework |
 | 2026-03-05 | [[General Agent Optimization Framework\|2026-03-05-general-agent-optimization-framework]] | ai-agents, optimization, benchmarks, dspy, evaluation, self-improvement, prompt-engineering, synthetic-data |
