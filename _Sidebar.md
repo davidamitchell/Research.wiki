@@ -165,6 +165,9 @@
 **classification**
 - [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 
+**claude**
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
+
 **claude-code**
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
@@ -456,6 +459,7 @@
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 
 **ios**
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **irm**
@@ -542,6 +546,7 @@
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **mcp**
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 - [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
@@ -557,10 +562,14 @@
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
+**memory-system**
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
+
 **meta-analysis**
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **mobile**
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **model-risk**
@@ -781,6 +790,9 @@
 
 **self**
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
+
+**self-hosted**
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 
 **self-improvement**
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
