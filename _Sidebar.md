@@ -5,897 +5,897 @@
 **By Tag**
 
 **active-inference**
-- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
-- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+- [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 
 **active-recall**
-- [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
+- [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **activity-based-costing**
-- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+- [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
 
 **advanced-analytics**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
-- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
+- [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **adversarial-ai**
-- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
+- [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
 
 **agentic-ai**
-- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **agentic-coding**
-- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+- [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **agentic-swe**
-- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
+- [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
 
 **agents**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **aggregation**
-- [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
+- [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **ai**
-- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+- [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **ai-agents**
-- [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
-- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
+- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **ai-coding**
-- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+- [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **ai-governance**
-- [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
-- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
+- [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
 
 **ai-strategy**
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
-- [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
-- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
-- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
-- [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
-- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
-- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
-- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
-- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
+- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
+- [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
+- [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
+- [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
+- [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
 **algorithms**
-- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+- [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **alignment**
-- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
-- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
-- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
-- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
-- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **analytics**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
-- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
+- [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **anil-seth**
-- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
-- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
-- [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
-- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
-- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
+- [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **api-layer**
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
 **application**
-- [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
+- [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **application-portfolio**
-- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
+- [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
 **architecture**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
 **architecture-governance**
-- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+- [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **arxiv**
-- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
-- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
 
 **automation**
-- [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
-- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
+- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
+- [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
 
 **autonomous-development**
-- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **autonomous-research**
-- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+- [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **backlinks**
-- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
 
 **backlog-management**
-- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+- [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **beast-machine**
-- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **benchmarks**
-- [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **best-practices**
-- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+- [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **bot**
-- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **business-efficiency**
-- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
+- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
 
 **capture**
-- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **case-studies**
-- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
+- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
 
 **chalmers**
-- [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
+- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
 
 **change-management**
-- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
+- [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
 **chat**
-- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 
 **ci**
-- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **classification**
-- [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
+- [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 
 **claude-code**
-- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+- [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
 **coase**
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **code-generation**
-- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
+- [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
 
 **compliance-automation**
-- [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
 **compression**
-- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+- [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **concept-maps**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **consciousness**
-- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
-- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
-- [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
-- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
-- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
+- [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **context**
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **context-engineering**
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **context-injection**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **context-management**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
-- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
+- [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
 **context-window**
-- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+- [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
 **control-testing**
-- [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
 **controlled-hallucination**
-- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
+- [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
 
 **conversational-interface**
-- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 
 **copilot-extension**
-- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 
 **corpus**
-- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
 
 **cost-allocation**
-- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
-- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+- [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
+- [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
 
 **coverage**
-- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+- [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **cross-item**
-- [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
+- [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **cross-references**
-- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
 
 **curation**
-- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+- [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **cybersecurity**
-- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
+- [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
 
 **data-platform**
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
 **database**
-- [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
-- [[2026-02-27-local-database|Local database: requirements and technology choice]]
+- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
+- [[Local database: requirements and technology choice|2026-02-27-local-database]]
 
 **decision-framework**
-- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
+- [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 
 **decision-making**
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **deep-learning**
-- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+- [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **delivery**
-- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
-- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
-- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
-- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
+- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
+- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
 **developer-productivity**
-- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
+- [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
 
 **developer-tooling**
-- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+- [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **dia**
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **dikw**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **dimensionality-reduction**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
 **discovery**
-- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
+- [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
 
 **distribution**
-- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **document-compression**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **dora**
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **dspy**
-- [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **economics**
-- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+- [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **embeddings**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
-- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+- [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **embodied-cognition**
-- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
+- [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 
 **entropy**
-- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
-- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
-- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
+- [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **evaluation**
-- [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
-- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
+- [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **evolutionary-computation**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
 **exploit-explore**
-- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
+- [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 
 **fetching**
-- [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
+- [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
 
 **financial-services**
-- [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
-- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
-- [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
-- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
+- [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
 **flow-metrics**
-- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+- [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
 
 **free-energy**
-- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **free-energy-principle**
-- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
-- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+- [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 
 **full-text-search**
-- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
+- [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **gartner**
-- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+- [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
 
 **gemini**
-- [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
+- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 
 **genetic-algorithms**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
 **github**
-- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
 **github-actions**
-- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+- [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **github-copilot**
-- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **governance**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **graph-of-thoughts**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **graphrag**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **grc**
-- [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
 **grounding**
-- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
+- [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **h-neurons**
-- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
-- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
-- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
-- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
 
 **hallucinations**
-- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
-- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
-- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
-- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
-- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **hard-problem**
-- [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
+- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
 
 **headless-agents**
-- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+- [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **identity**
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
 **indexing**
-- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
-- [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
-- [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
+- [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
+- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
+- [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **information-theory**
-- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+- [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **information-to-wisdom**
-- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **insights**
-- [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
+- [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **institutional-economics**
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **integration**
-- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **intent**
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **intent-alignment**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **interface**
-- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
-- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
-- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
-- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
+- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
+- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
 **internal-audit**
-- [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
 **interoception**
-- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
-- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **interventions**
-- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 
 **ios**
-- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **it-finance**
-- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
-- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+- [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
+- [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
 
 **jevons-paradox**
-- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+- [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **karl-friston**
-- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
-- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+- [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 
 **knowledge-decay**
-- [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
+- [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **knowledge-graph**
-- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
 
 **knowledge-graphs**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **knowledge-integration**
-- [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
-- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+- [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **knowledge-layering**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **knowledge-management**
-- [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **life**
-- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 
 **line-1**
-- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 
 **line-2**
-- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 
 **linking**
-- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
 
 **lisa-planning**
-- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
-- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
-- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
-- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
-- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
-- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
-- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
+- [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
 **local**
-- [[2026-02-27-local-database|Local database: requirements and technology choice]]
-- [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
+- [[Local database: requirements and technology choice|2026-02-27-local-database]]
+- [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **lsa**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **lse**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **lsp**
-- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+- [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **machine-learning**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
-- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
+- [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **mbie**
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **mcp**
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
-- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
-- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
+- [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
 **mechanistic-interpretability**
-- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
-- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
-- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
-- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
-- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **memory**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **meta-analysis**
-- [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
+- [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **mobile**
-- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **model-risk**
-- [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
-- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
+- [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
 **model-selection**
-- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+- [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **ms-teams**
-- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **munger**
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **neuroscience**
-- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
-- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
+- [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
+- [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 
 **new-zealand**
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **north**
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **notifications**
-- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **nz-specific**
-- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
+- [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
 **obsidian**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **operational-risk**
-- [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 
 **operations**
-- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
+- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
 
 **optimisation**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
 **optimization**
-- [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **organisation**
-- [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
-- [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
+- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
+- [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
 
 **organisational-design**
-- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+- [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
 **organisational-learning**
-- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
+- [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 
 **ostrom**
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **output**
-- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
 **outputs**
-- [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
+- [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 
 **over-compliance**
-- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
-- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
-- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
 
 **pca**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
 **peer-review**
-- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **perception**
-- [[2026-02-28-controlled-hallucination-perception-as-construction|Controlled hallucination: perception as active brain construction]]
-- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **phenomenology**
-- [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
+- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
 
 **philosophy-of-mind**
-- [[2026-02-28-hard-problem-vs-real-problem-consciousness|The hard problem vs. the real problem of consciousness]]
+- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
 
 **pkm**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **policy**
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **policy-enforcement**
-- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
+- [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **portability**
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **portfolio-planning**
-- [[2026-02-28-exploit-explore-ai-portfolio-framework|Exploit vs Explore: A Decision Framework for AI Portfolio Planning]]
+- [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 
 **pre-training**
-- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
-- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
-- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
 
 **predictive-processing**
-- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
-- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
-- [[2026-02-28-predictive-processing-active-inference|Predictive processing and active inference: the brain as prediction machine]]
-- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+- [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
+- [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **prioritisation**
-- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+- [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **process**
-- [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
-- [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
+- [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
+- [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
 
 **productivity**
-- [[2026-02-28-ai-strategy-business-efficiency-examples|AI Strategy Examples: Business Efficiency Focus]]
+- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
 
 **prompt-engineering**
-- [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
-- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
+- [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **proof-driven-development**
-- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **prudential-regulation**
-- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
+- [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
 **quality**
-- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+- [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **quality-assurance**
-- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **rag**
-- [[2026-03-03-knowledge-representation-agent-context|Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management]]
-- [[2026-03-02-agent-memory-management-context-injection|Agent Memory Management and Context Injection]]
-- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
-- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
+- [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
+- [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **ralph-loop**
-- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **rbnz**
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
-- [[2026-02-28-rbnz-ai-supervisory-expectations|RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
+- [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
 **rebound-effect**
-- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+- [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **recall**
-- [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
+- [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **reference**
-- [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
+- [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **regulation**
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **reinforcement-learning**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
 **reliability**
-- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
-- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
-- [[2026-03-05-h-neurons-in-llms|Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins]]
-- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
-- [[2026-03-05-llm-hallucination-mechanisms|LLM Hallucinations — Types, Causes, and Current Mitigation Approaches]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **research-agenda**
-- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+- [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **research-drift**
-- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+- [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **research-loop**
-- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+- [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **research-methodology**
-- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **research-prompt**
-- [[2026-03-03-research-loop-quality-prompt-engineering|Evaluating and improving autonomous research loop quality: prompt engineering and output assessment]]
+- [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **retention**
-- [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
+- [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **risk-agents**
-- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 
 **risk-management**
-- [[2026-02-28-ai-control-testing-and-assurance|AI for Control Testing, Gap Identification, and Policies/Standards Reviews]]
-- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
-- [[2026-02-28-ai-strategy-risk-reduction-focus|AI Strategy Examples: Risk Reduction Focus]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 
 **rlhf**
-- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
 
 **rss**
-- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
+- [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
 
 **run-build**
-- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
-- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+- [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
+- [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
 
 **search**
-- [[2026-03-02-chat-conversational-interface|Conversational and chat interface for querying the research corpus]]
-- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
+- [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **security**
-- [[2026-03-01-agent-lsp-policy-enforcement|Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance]]
-- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
+- [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
+- [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
 
 **self**
-- [[2026-02-28-interoception-and-the-predictive-self|Interoception and the predictive self: selfhood as bodily inference]]
+- [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 
 **self-improvement**
-- [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **semantic-search**
-- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
+- [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **shortcuts**
-- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **siri**
-- [[2026-03-02-ios-shortcuts-research|iOS Shortcuts for research capture and query]]
+- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **skills**
-- [[2026-03-02-research-quality-assurance-methodology|Research Quality Assurance and Knowledge Integration Methodology]]
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **slack**
-- [[2026-03-02-slack-msteams-research-integration|Slack and MS Teams integration for research delivery and capture]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **software-engineering**
-- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
-- [[2026-02-28-ai-strategy-swe-focus|AI Strategy Examples: Software Engineering Focus]]
-- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
+- [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
+- [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **sources**
-- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
+- [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
 
 **spaced-repetition**
-- [[2026-03-03-knowledge-retention-active-recall|Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time]]
+- [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **specify**
-- [[2026-03-01-github-specify-ralph-loop-lisa-planning|GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents]]
+- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **sqlite**
-- [[2026-02-27-local-database|Local database: requirements and technology choice]]
+- [[Local database: requirements and technology choice|2026-02-27-local-database]]
 
 **statistics**
-- [[2026-03-03-ml-techniques-and-algorithms|ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams]]
+- [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **storage**
-- [[2026-02-27-local-database|Local database: requirements and technology choice]]
-- [[2026-02-27-local-index-vs-reference|Local index vs reference: what to store vs link]]
+- [[Local database: requirements and technology choice|2026-02-27-local-database]]
+- [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **strategy**
-- [[2026-03-03-research-agenda-curation-coverage|Research agenda curation: prioritisation, coverage analysis, and avoiding research drift]]
+- [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **swarm-intelligence**
-- [[2026-03-05-swarm-pca-genetic-reinforcement-learning|Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams]]
+- [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
 **swe**
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **sycophancy**
-- [[2026-03-05-h-neuron-over-compliance|Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 
 **synthesis**
-- [[2026-03-05-h-neurons-synthesis|H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering]]
-- [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
-- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
-- [[2026-02-27-information-synthesis-entropy|Information synthesis: non-lossy compression, entropy, and information theory]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
+- [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **synthetic-data**
-- [[2026-03-05-general-agent-optimization-framework|General Agent Optimization Framework]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **tbc-framework**
-- [[2026-03-07-run-vs-build-it-spending-allocation|RUN vs BUILD IT spending allocation in non-IT primary businesses]]
+- [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
 
 **tbm**
-- [[2026-03-07-run-build-it-allocation-implementation-how|How organisations practically implement IT RUN vs BUILD cost allocation]]
+- [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
 **technology-forecasting**
-- [[2026-02-28-jevons-paradox|Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production]]
+- [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **thematic-analysis**
-- [[2026-03-03-cross-item-synthesis-meta-insights|Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus]]
+- [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **thermodynamics**
-- [[2026-02-28-free-energy-entropy-and-life|Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 
 **threat-detection**
-- [[2026-02-28-ai-strategy-security-focus|AI Strategy Examples: Security Focus]]
+- [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
 
 **three-lines-model**
-- [[2026-02-28-ai-line-1-line-2-risk-agents|AI Line 1 and Line 2 Risk Agents: Who Is Building Them?]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 
 **tooling**
-- [[2026-03-01-context-mode-llm-context-compression|Context Mode: MCP tool output compression and the LLM context window management problem]]
-- [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
-- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
-- [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
-- [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
+- [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
+- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
+- [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
+- [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
+- [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
 
 **tracking**
-- [[2026-02-27-indexing-and-tracking-method|Indexing and tracking method for research content]]
+- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
 
 **training-dynamics**
-- [[2026-03-05-h-neuron-pretraining-origins|Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
 
 **transaction-costs**
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **transcripts**
-- [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
-- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
-- [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
+- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
+- [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
+- [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
 
 **use-cases**
-- [[2026-02-28-ai-strategy|AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **vector-search**
-- [[2026-03-02-semantic-full-text-search|Semantic and full-text search over the research corpus]]
+- [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **whisper**
-- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
+- [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
 
 **wiki**
-- [[2026-03-01-github-wiki-research-content|GitHub wiki for research content: approach and tooling]]
+- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
 **williamson**
-- [[2026-03-02-transaction-costs|Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering]]
+- [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **wisdom**
-- [[2026-03-02-integrative-framework-agent-decision-making|An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **workflow**
-- [[2026-02-27-research-backlog-vs-repo-improvement-backlog|Keeping research backlog separate from repo improvement backlog]]
-- [[2026-02-27-research-output-types|Research output types: skills, tools, agents, knowledge]]
-- [[2026-02-27-simple-process-for-adding-research-item|Simple process for adding a research item]]
+- [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
+- [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
+- [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
 
 **youtube**
-- [[2026-02-28-transcript-via-gemini-api|YouTube transcripts via Gemini API (native YouTube URL support)]]
-- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
-- [[2026-02-28-youtube-video-HYUoS0GkGCs-concepts|Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis]]
-- [[2026-02-27-sources-of-research|Sources of research: what to monitor and how]]
-- [[2026-02-27-youtube-transcript-fetcher|YouTube transcript fetcher for research]]
+- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
+- [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
+- [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
+- [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
 
 **yt-dlp**
-- [[2026-02-28-transcript-via-yt-dlp-whisper|YouTube transcripts via yt-dlp audio + Whisper transcription]]
+- [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
 
 **zero-trust**
-- [[2026-03-02-ai-not-a-data-problem|AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI]]
+- [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
 **zettelkasten**
-- [[2026-03-03-knowledge-linking-connected-corpus|Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
