@@ -425,6 +425,7 @@
 - [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
 **indexing**
+- [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 - [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
@@ -511,6 +512,9 @@
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
+**lancedb**
+- [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
+
 **life**
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 
@@ -575,6 +579,7 @@
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
+- [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 
 **meta-analysis**
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
@@ -662,6 +667,9 @@
 **perception**
 - [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
+
+**performance**
+- [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 
 **phenomenology**
 - [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
@@ -811,6 +819,9 @@
 
 **semantic-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
+
+**serverless**
+- [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 
 **servicenow**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
