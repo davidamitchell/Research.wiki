@@ -6,6 +6,7 @@ Completed research items, most recent first.
 |------|-------|------|
 | 2026-03-08 | [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools\|2026-03-08-ai-coding-harnesses-agent-philosophy]] | ai-agents, coding, ide, anthropic, openai, cursor, opencode, aider, cline, context-management, memory, state-management, oss |
 | 2026-03-08 | [[Claude for iOS: MCP remote integration for memory capture and retrieval\|2026-03-08-claude-ios-mcp-remote-integration]] | mobile, claude, ios, mcp, memory-system, self-hosted |
+| 2026-03-08 | [[Context engineering: first principles of steering LLM output without control\|2026-03-08-context-engineering-first-principles]] | context-engineering, prompt-engineering, llm, token-prediction, first-principles, steering, goal-alignment, rag, agent-instructions, compliance |
 | 2026-03-08 | [[Inbox folder pattern: frictionless capture without forced structure\|2026-03-08-inbox-folder-capture-triage-pattern]] | capture, ux, memory-system, triage, agent-automation |
 | 2026-03-08 | [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture\|2026-03-08-ios-shortcuts-github-api-memory-capture]] | mobile, ios, shortcuts, github-api, capture, memory-system |
 | 2026-03-08 | [[LanceDB index rebuild speed from git: enabling stateless deployment\|2026-03-08-lancedb-index-rebuild-from-git]] | lancedb, performance, indexing, serverless, memory-system |
