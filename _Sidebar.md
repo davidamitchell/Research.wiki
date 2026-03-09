@@ -47,6 +47,7 @@
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **ai**
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **ai-agents**
@@ -108,6 +109,7 @@
 
 **apm**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **application**
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
@@ -276,6 +278,7 @@
 
 **csdm**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **curation**
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
@@ -352,6 +355,7 @@
 
 **enterprise-architecture**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **entropy**
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
@@ -392,6 +396,7 @@
 
 **fso**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **full-text-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
@@ -433,6 +438,7 @@
 
 **grc**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
 **grounding**
@@ -516,6 +522,7 @@
 
 **irm**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **it-finance**
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
@@ -523,6 +530,7 @@
 
 **itsm**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **jevons-paradox**
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
@@ -736,6 +744,9 @@
 **pkm**
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
+**platform-strategy**
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+
 **policy**
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
@@ -765,6 +776,9 @@
 **process**
 - [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
 - [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
+
+**process-mapping**
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **productivity**
 - [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
@@ -892,6 +906,7 @@
 
 **servicenow**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **shortcuts**
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
@@ -923,6 +938,7 @@
 
 **spm**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **sqlite**
 - [[Local database: requirements and technology choice|2026-02-27-local-database]]
@@ -966,6 +982,9 @@
 
 **tbm**
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
+
+**tco**
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **technology-forecasting**
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
