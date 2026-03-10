@@ -21,6 +21,9 @@
 **adversarial-ai**
 - [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
 
+**adversarial-collaboration**
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
+
 **agent-automation**
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
 
@@ -235,6 +238,9 @@
 **coding**
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
+**competency-coverage**
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
+
 **compliance**
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 
@@ -419,6 +425,9 @@
 
 **first-principles**
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
+
+**fitness-functions**
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 
 **five-case-model**
 - [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
@@ -721,6 +730,9 @@
 **ms-teams**
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
+**multi-agent**
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
+
 **munger**
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
@@ -769,6 +781,7 @@
 - [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
 
 **organisational-design**
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 - [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
@@ -890,6 +903,7 @@
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **quality-assurance**
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **rag**
@@ -912,6 +926,9 @@
 
 **recall**
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
+
+**red-team**
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 
 **reference**
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
@@ -1112,6 +1129,9 @@
 **three-lines-model**
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 
+**time-horizons**
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
+
 **token-prediction**
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 
@@ -1153,6 +1173,9 @@
 **ux**
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
+
+**values-alignment**
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 
 **vector-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
