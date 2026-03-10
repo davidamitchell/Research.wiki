@@ -69,6 +69,7 @@ Completed research items, most recent first.
 | 2026-02-28 | [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis\|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]] | youtube, consciousness, predictive-processing, anil-seth, perception, interoception, beast-machine, free-energy, entropy |
 | 2026-02-27 | [[Indexing and tracking method for research content\|2026-02-27-indexing-and-tracking-method]] | indexing, tracking, database, organisation |
 | 2026-02-27 | [[Information synthesis: non-lossy compression, entropy, and information theory\|2026-02-27-information-synthesis-entropy]] | synthesis, information-theory, entropy, compression, ai |
+| 2026-02-27 | [[Interface and delivery: how to surface research outputs\|2026-02-27-interface-and-delivery]] | interface, delivery, output, ux |
 | 2026-02-27 | [[Local database: requirements and technology choice\|2026-02-27-local-database]] | database, sqlite, storage, local |
 | 2026-02-27 | [[Local index vs reference: what to store vs link\|2026-02-27-local-index-vs-reference]] | indexing, storage, local, reference |
 | 2026-02-27 | [[Keeping research backlog separate from repo improvement backlog\|2026-02-27-research-backlog-vs-repo-improvement-backlog]] | process, workflow, organisation |

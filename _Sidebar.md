@@ -330,6 +330,7 @@
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 - [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
+- [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
 
 **developer-productivity**
 - [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
@@ -541,6 +542,7 @@
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 - [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
+- [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
 
 **internal-audit**
 - [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
@@ -766,6 +768,7 @@
 
 **output**
 - [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
+- [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
 
 **outputs**
 - [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
@@ -1118,6 +1121,7 @@
 
 **ux**
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
+- [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
 
 **vector-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
