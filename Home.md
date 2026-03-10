@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-10 | [[Formal intent specification and language choice for AI alignment in agentic coding systems\|2026-03-10-formal-spec-intent-alignment-agentic-coding]] | formal-methods, intent-alignment, reward-hacking, agentic-systems, programming-languages, type-theory, out-of-the-tar-pit |
 | 2026-03-08 | [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools\|2026-03-08-ai-coding-harnesses-agent-philosophy]] | ai-agents, coding, ide, anthropic, openai, cursor, opencode, aider, cline, context-management, memory, state-management, oss |
 | 2026-03-08 | [[Better Business Cases: Five Case Model authoring and application\|2026-03-08-bbc-five-case-model]] | business-case, bbc, five-case-model, public-sector, strategy, economics, procurement |
 | 2026-03-08 | [[Claude for iOS: MCP remote integration for memory capture and retrieval\|2026-03-08-claude-ios-mcp-remote-integration]] | mobile, claude, ios, mcp, memory-system, self-hosted |
