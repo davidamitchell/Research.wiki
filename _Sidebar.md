@@ -149,6 +149,9 @@
 **backlog-management**
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
+**bbc**
+- [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
+
 **beast-machine**
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
@@ -164,6 +167,9 @@
 
 **bpm**
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
+
+**business-case**
+- [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 
 **business-efficiency**
 - [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
@@ -354,6 +360,7 @@
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **economics**
+- [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **embeddings**
@@ -393,6 +400,9 @@
 
 **first-principles**
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
+
+**five-case-model**
+- [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 
 **flow-designer**
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
@@ -809,6 +819,9 @@
 **process-mining**
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
 
+**procurement**
+- [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
+
 **productivity**
 - [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
 
@@ -826,6 +839,9 @@
 
 **prudential-regulation**
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
+
+**public-sector**
+- [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 
 **quality**
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
@@ -989,6 +1005,7 @@
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **strategy**
+- [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **swarm-intelligence**
