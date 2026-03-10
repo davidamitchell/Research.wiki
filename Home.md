@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-10 | [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains\|2026-03-10-ai-concept-classification-taxonomy]] | taxonomy, classification, prompt-engineering, context-engineering, intent-engineering, memory, failure-modes, guardrails, skills, tools, agents, agentic-systems |
 | 2026-03-10 | [[Formal intent specification and language choice for AI alignment in agentic coding systems\|2026-03-10-formal-spec-intent-alignment-agentic-coding]] | formal-methods, intent-alignment, reward-hacking, agentic-systems, programming-languages, type-theory, out-of-the-tar-pit |
 | 2026-03-08 | [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools\|2026-03-08-ai-coding-harnesses-agent-philosophy]] | ai-agents, coding, ide, anthropic, openai, cursor, opencode, aider, cline, context-management, memory, state-management, oss |
 | 2026-03-08 | [[Better Business Cases: Five Case Model authoring and application\|2026-03-08-bbc-five-case-model]] | business-case, bbc, five-case-model, public-sector, strategy, economics, procurement |

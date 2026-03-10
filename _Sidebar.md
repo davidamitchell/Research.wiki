@@ -41,9 +41,11 @@
 - [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
 
 **agentic-systems**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 
 **agents**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[AI capability is not a data problem — why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
@@ -206,6 +208,7 @@
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **classification**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 
 **claude**
@@ -258,6 +261,7 @@
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **context-engineering**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
@@ -401,6 +405,9 @@
 **exploit-explore**
 - [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 
+**failure-modes**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
+
 **fetching**
 - [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
 
@@ -485,6 +492,9 @@
 **grounding**
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
+**guardrails**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
+
 **h-neurons**
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
@@ -540,6 +550,9 @@
 **intent-alignment**
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
+
+**intent-engineering**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 
 **interface**
 - [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
@@ -673,6 +686,7 @@
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **memory**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
@@ -854,6 +868,7 @@
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 
 **prompt-engineering**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
@@ -1000,6 +1015,7 @@
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **skills**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **slack**
@@ -1066,6 +1082,9 @@
 **synthetic-data**
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
+**taxonomy**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
+
 **tbc-framework**
 - [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
 
@@ -1103,6 +1122,9 @@
 - [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
 - [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
 - [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
+
+**tools**
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 
 **tracking**
 - [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
