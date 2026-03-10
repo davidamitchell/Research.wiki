@@ -163,6 +163,7 @@
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **bot**
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **bpm**
@@ -177,6 +178,7 @@
 **capture**
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **case-studies**
@@ -666,6 +668,7 @@
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 - [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 - [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 
 **meta-analysis**
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
@@ -674,6 +677,7 @@
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 - [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **model-risk**
@@ -904,6 +908,9 @@
 **retention**
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
+**retrieval**
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
+
 **risk-agents**
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 
@@ -967,6 +974,7 @@
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **slack**
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **software-engineering**
