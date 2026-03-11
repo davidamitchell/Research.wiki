@@ -47,6 +47,7 @@
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **agents**
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
@@ -390,6 +391,9 @@
 **dora**
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
+**dsl**
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
+
 **dspy**
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
@@ -432,6 +436,7 @@
 
 **failure-modes**
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **fetching**
 - [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
@@ -459,6 +464,7 @@
 
 **formal-methods**
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **free-energy**
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
@@ -578,6 +584,7 @@
 
 **intent-alignment**
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **intent-engineering**
@@ -683,6 +690,9 @@
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
+
+**llm-code-generation**
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **local**
 - [[Local database: requirements and technology choice|2026-02-27-local-database]]
@@ -831,6 +841,9 @@
 - [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
 
+**output-language**
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
+
 **outputs**
 - [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 
@@ -912,6 +925,7 @@
 
 **programming-languages**
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **prompt-engineering**
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
@@ -1006,6 +1020,7 @@
 
 **reward-hacking**
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **risk-agents**
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
@@ -1113,6 +1128,9 @@
 **strategy**
 - [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
+
+**structured-output**
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **supadata**
 - [[YouTube transcripts via third-party transcript APIs (AssemblyAI / Supadata)|2026-02-28-transcript-via-third-party-apis]]
