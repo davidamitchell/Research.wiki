@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-13 | [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations\|2026-03-13-financial-forecasting-it-run-costs]] | financial-forecasting, it-run-costs, uncertainty-modelling, regulatory, error-bars, infrastructure-costing, assumptions |
 | 2026-03-12 | [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output\|2026-03-12-ai-force-multiplier-ambition-expansion]] | force-multiplier, ambition, organisational-design, ai-native, strategy, headcount, revenue-per-employee, cannot-do-now, capacity-expansion |
 | 2026-03-12 | [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era\|2026-03-12-ai-team-size-strike-team-thesis]] | team-size, ai, coordination-overhead, strike-team, organisational-design, productivity, ai-native |
 | 2026-03-12 | [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap\|2026-03-12-exploration-synthesis-gap]] | cognition, exploration, synthesis, knowledge-sharing, incentives, ego, agentic-systems, organisational-behaviour, psychology |
