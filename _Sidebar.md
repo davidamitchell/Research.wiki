@@ -539,6 +539,9 @@
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 
+**free-tier**
+- [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
+
 **fso**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
@@ -624,6 +627,9 @@
 **headless-agents**
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
+**hosting**
+- [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
+
 **ide**
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
@@ -647,6 +653,7 @@
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **infrastructure**
+- [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
 - [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
 
 **infrastructure-costing**
@@ -1196,6 +1203,7 @@
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
 
 **search**
+- [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
 - [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
@@ -1271,6 +1279,9 @@
 
 **state-management**
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
+
+**static-site**
+- [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
 
 **statistics**
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
@@ -1414,6 +1425,9 @@
 
 **values-alignment**
 - [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
+
+**vector-db**
+- [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
 
 **vector-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
