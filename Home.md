@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-12 | [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output\|2026-03-12-ai-force-multiplier-ambition-expansion]] | force-multiplier, ambition, organisational-design, ai-native, strategy, headcount, revenue-per-employee, cannot-do-now, capacity-expansion |
 | 2026-03-12 | [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos\|2026-03-12-superpowers-integration-analysis]] | superpowers, skills, claude-code, github-copilot, agent-tooling, tdd, workflow, inspiration |
 | 2026-03-10 | [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons\|2026-03-10-adversarial-agents-shared-goals-multi-perspective]] | multi-agent, adversarial-collaboration, competency-coverage, time-horizons, fitness-functions, organisational-design, red-team, quality-assurance, values-alignment |
 | 2026-03-10 | [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification\|2026-03-10-agent-evaluation-cross-repo-analysis]] | agents, evaluation, benchmarking, cross-repo-analysis, pattern-analysis, agentic-systems, metrics, regression, effectiveness, taxonomy |
