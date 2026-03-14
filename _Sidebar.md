@@ -48,6 +48,7 @@
 
 **agentic-systems**
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
@@ -108,6 +109,7 @@
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **alignment**
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
 - [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
@@ -468,6 +470,7 @@
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
 
 **failure-modes**
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
@@ -572,6 +575,9 @@
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
 - [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+
+**hallucination**
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 
 **hallucinations**
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
@@ -852,6 +858,9 @@
 **nz-specific**
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
+**observability**
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
+
 **obsidian**
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
@@ -919,6 +928,9 @@
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+
+**owasp**
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 
 **pattern-analysis**
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
@@ -1003,6 +1015,9 @@
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
+
+**prompt-injection**
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 
 **prompts**
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
@@ -1100,6 +1115,7 @@
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 
 **reward-hacking**
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
@@ -1123,6 +1139,9 @@
 **run-build**
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 - [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
+
+**safety**
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 
 **sdlc**
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
@@ -1247,6 +1266,7 @@
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **taxonomy**
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 
