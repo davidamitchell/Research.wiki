@@ -4,6 +4,9 @@
 
 **By Tag**
 
+**actions**
+- [[ChatGPT Actions and custom GPTs: external memory integration options|2026-03-08-chatgpt-actions-memory-integration]]
+
 **active-inference**
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
@@ -247,6 +250,9 @@
 
 **chat**
 - [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
+
+**chatgpt**
+- [[ChatGPT Actions and custom GPTs: external memory integration options|2026-03-08-chatgpt-actions-memory-integration]]
 
 **ci**
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
@@ -881,6 +887,7 @@
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **memory-system**
+- [[ChatGPT Actions and custom GPTs: external memory integration options|2026-03-08-chatgpt-actions-memory-integration]]
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
@@ -899,6 +906,7 @@
 - [[Three disciplines, one answer: Brooks, Dunbar, and network theory on why 5 is the coordination limit|2026-03-12-team-size-limits-brooks-dunbar-network-theory]]
 
 **mobile**
+- [[ChatGPT Actions and custom GPTs: external memory integration options|2026-03-08-chatgpt-actions-memory-integration]]
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 - [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
@@ -959,6 +967,7 @@
 
 **openai**
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
+- [[ChatGPT Actions and custom GPTs: external memory integration options|2026-03-08-chatgpt-actions-memory-integration]]
 
 **opencode**
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
