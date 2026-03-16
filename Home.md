@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-15 | [[Context Compression and RAG Techniques for Organisational Knowledge\|2026-03-15-context-compression-rag-enterprise-knowledge]] | rag, context-management, compression, llm, knowledge-architecture, enterprise-ai, context-window |
 | 2026-03-14 | [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?\|2026-03-14-organisational-intent-formal-specification]] | formal-methods, strategy, okrs, goal-modelling, normative-systems, hoshin-kanri, resource-allocation, consistency-checking, funding, intent |
 | 2026-03-14 | [[Ricardian Contract model: history, current state, and latest research\|2026-03-14-ricardian-contract-model]] | contracts, legal-technology, cryptography, blockchain, smart-contracts, fintech, ian-grigg, ricardian-contracts |
 | 2026-03-13 | [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations\|2026-03-13-financial-forecasting-it-run-costs]] | financial-forecasting, it-run-costs, uncertainty-modelling, regulatory, error-bars, infrastructure-costing, assumptions |
