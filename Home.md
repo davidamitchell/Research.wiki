@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-16 | [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code\|2026-03-16-adaptive-policy-authorization-compliance]] | authorization, policy-as-code, compliance, nist, iso-27001, ai, governance, least-privilege, access-control, iac |
 | 2026-03-15 | [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy\|2026-03-15-adam-smith-org-design-desire-paths-ai]] | economics, adam-smith, org-design, desire-paths, ai-strategy, moral-philosophy, human-nature, behaviour |
 | 2026-03-15 | [[Context Compression and RAG Techniques for Organisational Knowledge\|2026-03-15-context-compression-rag-enterprise-knowledge]] | rag, context-management, compression, llm, knowledge-architecture, enterprise-ai, context-window |
 | 2026-03-15 | [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations\|2026-03-15-context-layers-aligned-decisions-synthesis]] | context-architecture, alignment, decision-making, enterprise-ai, rag, knowledge-management, organisational-strategy, synthesis |
