@@ -56,6 +56,7 @@
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **agentic-coding**
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **agentic-swe**
@@ -185,6 +186,9 @@
 
 **architecture-governance**
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
+
+**artificial-intelligence**
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 
 **arxiv**
 - [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
@@ -383,6 +387,9 @@
 **context-injection**
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
+**context-layering**
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
+
 **context-management**
 - [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
@@ -487,6 +494,9 @@
 - [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
 
+**design-methodology**
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
+
 **desire-paths**
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 
@@ -494,6 +504,7 @@
 - [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
 
 **developer-tooling**
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
@@ -813,6 +824,7 @@
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **intent**
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
@@ -1492,6 +1504,7 @@
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
 
 **software-engineering**
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
 - [[Three disciplines, one answer: Brooks, Dunbar, and network theory on why 5 is the coordination limit|2026-03-12-team-size-limits-brooks-dunbar-network-theory]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
@@ -1504,6 +1517,9 @@
 
 **spaced-repetition**
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
+
+**specification-driven-development**
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 
 **specify**
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
@@ -1602,6 +1618,9 @@
 
 **telegram**
 - [[Telegram bot as mobile memory capture and retrieval channel|2026-03-08-telegram-bot-memory-capture-retrieval]]
+
+**test-driven-development**
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 
 **thematic-analysis**
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
