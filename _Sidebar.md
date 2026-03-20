@@ -505,6 +505,7 @@
 - [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 
 **decision-making**
+- [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
@@ -633,7 +634,11 @@
 **exploit-explore**
 - [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 
+**exploitation**
+- [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
+
 **exploration**
+- [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
 
 **failure-modes**
@@ -1230,6 +1235,9 @@
 **organisations**
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
 
+**organizational-learning**
+- [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
+
 **oss**
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
@@ -1298,6 +1306,9 @@
 
 **portability**
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+
+**portfolio**
+- [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 
 **portfolio-planning**
 - [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
@@ -1617,6 +1628,7 @@
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **strategy**
+- [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 - [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
@@ -1647,6 +1659,7 @@
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 
 **synthesis**
+- [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
@@ -1681,6 +1694,9 @@
 
 **team-topologies**
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
+
+**technology-adoption**
+- [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 
 **technology-forecasting**
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
