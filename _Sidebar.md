@@ -57,6 +57,7 @@
 
 **agentic-coding**
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **agentic-swe**
@@ -103,6 +104,9 @@
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
+
+**ai-architecture**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 
 **ai-coding**
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
@@ -311,6 +315,7 @@
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 
 **claude-code**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
@@ -356,6 +361,9 @@
 
 **concept-maps**
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
+
+**concept-prediction**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 
 **configuration-management**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
@@ -664,6 +672,9 @@
 **free-tier**
 - [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
 
+**frontier-models**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
+
 **fso**
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
@@ -702,6 +713,7 @@
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 
 **github-copilot**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
@@ -880,6 +892,9 @@
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
 
+**jepa**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
+
 **jevons-paradox**
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
@@ -995,6 +1010,7 @@
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **machine-learning**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 - [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
@@ -1030,6 +1046,9 @@
 - [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
 - [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[Telegram bot as mobile memory capture and retrieval channel|2026-03-08-telegram-bot-memory-capture-retrieval]]
+
+**meta**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 
 **meta-analysis**
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
@@ -1705,6 +1724,9 @@
 **verification**
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
 
+**vision-language**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
+
 **volume**
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
 
@@ -1731,6 +1753,9 @@
 - [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
 - [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 - [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
+
+**yann-lecun**
+- [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 
 **youtube**
 - [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
