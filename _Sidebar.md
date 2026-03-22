@@ -215,6 +215,7 @@
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
 **architecture**
+- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 - [[Invariants in Software as a Service (SaaS) Banking Software|2026-03-15-saas-banking-invariants]]
@@ -516,6 +517,9 @@
 **cost-allocation**
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 - [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
+
+**coupling**
+- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 
 **coverage**
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
@@ -854,6 +858,7 @@
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 
 **github-copilot**
+- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
@@ -1295,6 +1300,9 @@
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 - [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
+
+**multi-repo**
+- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 
 **multi-session**
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
@@ -1838,9 +1846,15 @@
 **sqlite**
 - [[Local database: requirements and technology choice|2026-02-27-local-database]]
 
+**standards**
+- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
+
 **state-management**
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
+
+**static-analysis**
+- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 
 **static-site**
 - [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
@@ -1976,6 +1990,7 @@
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 
 **tooling**
+- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 - [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
