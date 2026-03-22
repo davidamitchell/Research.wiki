@@ -410,6 +410,9 @@
 **cognitive-debt**
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
 
+**cognitive-science**
+- [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
+
 **competency-coverage**
 - [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 
@@ -444,6 +447,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **consciousness**
+- [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
 - [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
@@ -808,6 +812,7 @@
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **free-energy-principle**
+- [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 
@@ -1175,6 +1180,7 @@
 
 **llm**
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
+- [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
 - [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
@@ -1325,6 +1331,7 @@
 - [[Three disciplines, one answer: Brooks, Dunbar, and network theory on why 5 is the coordination limit|2026-03-12-team-size-limits-brooks-dunbar-network-theory]]
 
 **neuroscience**
+- [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
 - [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
@@ -1332,6 +1339,9 @@
 
 **new-zealand**
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
+
+**next-token-prediction**
+- [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
 
 **nist**
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
@@ -1507,7 +1517,11 @@
 - [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
 
+**predictive-coding**
+- [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
+
 **predictive-processing**
+- [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 - [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
@@ -2113,6 +2127,9 @@
 **working-memory**
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
+
+**world-models**
+- [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
 
 **yann-lecun**
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
