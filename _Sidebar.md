@@ -403,6 +403,7 @@
 
 **compliance**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
+- [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 
@@ -708,6 +709,9 @@
 **eventing**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 
+**evidence**
+- [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
+
 **evolutionary-computation**
 - [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
@@ -831,6 +835,7 @@
 
 **github-actions**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
+- [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **github-api**
@@ -852,6 +857,7 @@
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 
 **governance**
+- [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
@@ -1445,6 +1451,7 @@
 
 **policy-as-code**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
+- [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
 
 **policy-enforcement**
@@ -1618,6 +1625,9 @@
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
+**reporting**
+- [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
+
 **research-agenda**
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
@@ -1695,6 +1705,9 @@
 
 **salesforce**
 - [[Invariants in Software as a Service (SaaS) Banking Software|2026-03-15-saas-banking-invariants]]
+
+**sarif**
+- [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
 
 **sdlc**
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
@@ -2004,6 +2017,9 @@
 
 **volume**
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
+
+**waivers**
+- [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
 
 **web-search**
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
