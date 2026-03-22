@@ -237,6 +237,9 @@
 **assumptions**
 - [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations|2026-03-13-financial-forecasting-it-run-costs]]
 
+**attention**
+- [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
+
 **authorization**
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
 
@@ -392,6 +395,7 @@
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
 **cognition**
+- [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
 
@@ -463,6 +467,7 @@
 
 **context-management**
 - [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
+- [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
@@ -570,6 +575,7 @@
 **decision-making**
 - [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
+- [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **declarative-agent**
@@ -1291,6 +1297,7 @@
 
 **neuroscience**
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
+- [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
 - [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
 - [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 
@@ -1476,6 +1483,9 @@
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 - [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
+
+**prefrontal-cortex**
+- [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
 
 **prioritisation**
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
@@ -2051,6 +2061,7 @@
 
 **working-memory**
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
+- [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
 
 **yann-lecun**
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
