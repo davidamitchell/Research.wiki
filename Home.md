@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-21 | [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)\|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]] | dependency-mapping, dotnet, terraform, dynatrace, confluence, log-aggregation, csdm, architecture, discovery, agents, observability, infrastructure-as-code |
 | 2026-03-19 | [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs\|2026-03-19-layered-org-llm-architecture]] | llm, rag, fine-tuning, enterprise-ai, knowledge-management, organisational-context, architecture, feasibility, concept-generation, customisation, layered-llm, retrieval-augmented-generation, parameter-efficient-fine-tuning |
 | 2026-03-18 | [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs\|2026-03-18-api-context-hubs-rag-mcp]] | api-discovery, context-hub, rag, mcp, model-context-protocol, retrieval-augmented-generation, agents, tooling, ai-agents, api-integration |
 | 2026-03-18 | [[Explore to exploit: the synthesis step that makes exploitation pay off\|2026-03-18-explore-to-exploit-synthesis-gap]] | strategy, exploration, exploitation, synthesis, technology-adoption, portfolio, decision-making, organizational-learning |
