@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-22 | [[Applied context engineering: skills, workflows, and best practices for agent development\|2026-03-22-applied-context-engineering-agent-workflows]] | context-engineering, agent-skills, workflows, best-practices, multi-agent, memory-systems, tool-design, project-development, evaluation, production-agents |
 | 2026-03-22 | [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains\|2026-03-22-coding-ai-agent-skills-survey]] | ai-agents, copilot, skills, prompts, software-engineering, dotnet, python, ddd, cqrs, clean-architecture, solid, api-design, testing, security, kafka, airflow, data-pipelines, data-visualisation, jupyter |
 | 2026-03-21 | [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)\|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]] | dependency-mapping, dotnet, terraform, dynatrace, confluence, log-aggregation, csdm, architecture, discovery, agents, observability, infrastructure-as-code |
 | 2026-03-21 | [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping\|2026-03-21-technology-capability-models]] | capability-modelling, enterprise-architecture, togaf, sabsa, bian, tmf, csdm, business-capability-model, technical-capability-model, dependency-map, maturity-assessment, it-architecture, it-strategy |
