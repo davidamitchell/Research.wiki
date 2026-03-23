@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-22 | [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans\|2026-03-22-agents-as-finishers-and-synthesisers]] | agents, human-ai-collaboration, productivity, finishing, synthesis, orchestration, cognitive-styles |
 | 2026-03-22 | [[Applied context engineering: skills, workflows, and best practices for agent development\|2026-03-22-applied-context-engineering-agent-workflows]] | context-engineering, agent-skills, workflows, best-practices, multi-agent, memory-systems, tool-design, project-development, evaluation, production-agents |
 | 2026-03-22 | [[Code Architecture Inspection Across Repositories\|2026-03-22-code-architecture-inspection]] | architecture, static-analysis, multi-repo, coupling, standards, github-copilot, tooling |
 | 2026-03-22 | [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains\|2026-03-22-coding-ai-agent-skills-survey]] | ai-agents, copilot, skills, prompts, software-engineering, dotnet, python, ddd, cqrs, clean-architecture, solid, api-design, testing, security, kafka, airflow, data-pipelines, data-visualisation, jupyter |
