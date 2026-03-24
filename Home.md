@@ -5,6 +5,7 @@ Completed research items, most recent first.
 | Date | Title | Tags |
 |------|-------|------|
 | 2026-03-23 | [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist\|2026-03-23-agent-orchestration-anvil-max]] | agents, orchestration, personal-assistant, multi-model, copilot-sdk, verification, adversarial-review, skills |
+| 2026-03-23 | [[The Software Factory: Organisational Transformation When the Cost of Quality Software Approaches Zero\|2026-03-23-software-factory]] | software-factory, ai-native, organisations, theory-of-constraints, banking, cost-of-software |
 | 2026-03-22 | [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans\|2026-03-22-agents-as-finishers-and-synthesisers]] | agents, human-ai-collaboration, productivity, finishing, synthesis, orchestration, cognitive-styles |
 | 2026-03-22 | [[Applied context engineering: skills, workflows, and best practices for agent development\|2026-03-22-applied-context-engineering-agent-workflows]] | context-engineering, agent-skills, workflows, best-practices, multi-agent, memory-systems, tool-design, project-development, evaluation, production-agents |
 | 2026-03-22 | [[Code Architecture Inspection Across Repositories\|2026-03-22-code-architecture-inspection]] | architecture, static-analysis, multi-repo, coupling, standards, github-copilot, tooling |
