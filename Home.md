@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-26 | [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration\|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]] | bureaucracy, organisational-design, management, lean, value-creation, systems-thinking, self-management |
 | 2026-03-24 | [[Public sentiment on AI in banking and high-trust institutions\|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]] | ai, banking, customer-trust, apac, survey-data, architecture, financial-services, regulation |
 | 2026-03-23 | [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist\|2026-03-23-agent-orchestration-anvil-max]] | agents, orchestration, personal-assistant, multi-model, copilot-sdk, verification, adversarial-review, skills |
 | 2026-03-23 | [[The Software Factory: Organisational Transformation When the Cost of Quality Software Approaches Zero\|2026-03-23-software-factory]] | software-factory, ai-native, organisations, theory-of-constraints, banking, cost-of-software |
