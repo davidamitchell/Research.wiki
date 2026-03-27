@@ -204,6 +204,9 @@
 **anthropic**
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
+**anti-bureaucracy**
+- [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
+
 **apac**
 - [[Public sentiment on AI in banking and high-trust institutions|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]]
 
@@ -308,6 +311,7 @@
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
+- [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
 
 **behaviour**
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
@@ -606,6 +610,9 @@
 
 **customer-service**
 - [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
+
+**customer-thinking**
+- [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
 
 **customer-trust**
 - [[Public sentiment on AI in banking and high-trust institutions|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]]
@@ -1294,6 +1301,7 @@
 
 **marketing**
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
+- [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
 
 **maturity-assessment**
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
@@ -1845,6 +1853,7 @@
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
+- [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
 
 **rss**
 - [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
@@ -2012,6 +2021,7 @@
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
+- [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
 - [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
