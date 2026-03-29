@@ -413,6 +413,7 @@
 
 **claude**
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
+- [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 
@@ -556,6 +557,7 @@
 
 **copilot**
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
+- [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
@@ -564,6 +566,9 @@
 
 **copilot-sdk**
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
+
+**copilot-setup-steps**
+- [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 
 **corpus**
 - [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
@@ -693,6 +698,9 @@
 **desire-paths**
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 
+**devcontainer**
+- [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
+
 **developer-productivity**
 - [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
 
@@ -781,6 +789,9 @@
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 - [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
+
+**environment**
+- [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 
 **episodic-memory**
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
@@ -957,6 +968,7 @@
 
 **github-issues**
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
+- [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 
 **goal-alignment**
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
@@ -1134,6 +1146,7 @@
 
 **ios**
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
+- [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]

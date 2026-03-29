@@ -5,6 +5,7 @@ Completed research items, most recent first.
 | Date | Title | Tags |
 |------|-------|------|
 | 2026-03-28 | [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md\|2026-03-28-agent-instruction-loading-and-skills-access]] | copilot, claude, ios, agents-md, skills, instructions, github-issues |
+| 2026-03-28 | [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent\|2026-03-28-environment-setup-consistency]] | copilot, claude, ios, devcontainer, copilot-setup-steps, environment, github-issues |
 | 2026-03-26 | [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration\|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]] | bureaucracy, organisational-design, management, lean, value-creation, systems-thinking, self-management, rory-sutherland, behavioral-economics |
 | 2026-03-26 | [[Bureaucracy growth and the boomer generation hypothesis\|2026-03-26-bureaucracy-growth-and-the-boomer-generation-hypothesis]] | bureaucracy, demographics, baby-boomers, HR, organizational-theory, management, workforce |
 | 2026-03-26 | [[Cost reduction is not a strategy: the opportunity vs efficiency mindset\|2026-03-26-cost-reduction-is-not-strategy]] | strategy, cost-reduction, ai, marketing, opportunity-mindset, behavioral-economics, rory-sutherland |
