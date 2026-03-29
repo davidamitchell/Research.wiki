@@ -80,9 +80,11 @@
 
 **agentic-systems**
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
+- [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
@@ -94,10 +96,13 @@
 **agents**
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
+- [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
+- [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
@@ -311,6 +316,7 @@
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **behavioral-economics**
+- [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
@@ -428,6 +434,7 @@
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **coase**
+- [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
@@ -839,6 +846,7 @@
 - [[Public sentiment on AI in banking and high-trust institutions|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]]
 - [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
+- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
@@ -1077,6 +1085,8 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **institutional-economics**
+- [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
+- [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **institutions**
@@ -1194,6 +1204,7 @@
 
 **knowledge-integration**
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **knowledge-layering**
@@ -1206,6 +1217,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
 - [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
@@ -1860,6 +1872,7 @@
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
 
 **rory-sutherland**
+- [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
@@ -2074,6 +2087,7 @@
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 - [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 - [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **synthetic-data**
