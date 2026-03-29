@@ -113,6 +113,7 @@
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **agents-md**
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 
 **aggregation**
@@ -413,6 +414,7 @@
 - [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 
 **claude**
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
@@ -558,6 +560,7 @@
 - [[Three disciplines, one answer: Brooks, Dunbar, and network theory on why 5 is the coordination limit|2026-03-12-team-size-limits-brooks-dunbar-network-theory]]
 
 **copilot**
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
@@ -571,6 +574,9 @@
 
 **copilot-setup-steps**
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
+
+**copilot-spaces**
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 
 **corpus**
 - [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
@@ -975,6 +981,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **github-issues**
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 
@@ -1113,6 +1120,7 @@
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
 
 **instructions**
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
 
@@ -1153,6 +1161,7 @@
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
 
 **ios**
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
@@ -1437,6 +1446,7 @@
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **multi-agent**
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 - [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
@@ -1831,6 +1841,7 @@
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **repo-setup**
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
 
 **reporting**
