@@ -6,6 +6,7 @@ Completed research items, most recent first.
 |------|-------|------|
 | 2026-03-29 | [[Claude Code on the web: private submodule credential access and git submodule init mechanism\|2026-03-29-claude-code-web-submodule-credential]] | claude-code, submodules, credentials, environment-setup, agent-tooling |
 | 2026-03-29 | [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)\|2026-03-29-multi-agent-repo-setup]] | copilot, claude, ios, github-issues, multi-agent, copilot-spaces, repo-setup, instructions, agents-md |
+| 2026-03-29 | [[The Unknowability of the Universe\|2026-03-29-unknowability-of-the-universe]] | philosophy, physics, general-relativity, zen-buddhism, epistemology |
 | 2026-03-28 | [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md\|2026-03-28-agent-instruction-loading-and-skills-access]] | copilot, claude, ios, agents-md, skills, instructions, github-issues |
 | 2026-03-28 | [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source\|2026-03-28-agents-md-role-and-cross-agent-instructions]] | agents-md, copilot, claude, instructions, cross-agent, consistency |
 | 2026-03-28 | [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent\|2026-03-28-environment-setup-consistency]] | copilot, claude, ios, devcontainer, copilot-setup-steps, environment, github-issues |

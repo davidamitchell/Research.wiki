@@ -823,6 +823,7 @@
 - [[Latent Concept Extraction from Confluence: Embeddings, Knowledge Graphs, and Epistemic Evaluation|2026-03-15-latent-concept-extraction-confluence]]
 
 **epistemology**
+- [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
 
@@ -956,6 +957,9 @@
 
 **genai**
 - [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
+
+**general-relativity**
+- [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
 
 **genetic-algorithms**
 - [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
@@ -1649,8 +1653,14 @@
 **phenomenology**
 - [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
 
+**philosophy**
+- [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
+
 **philosophy-of-mind**
 - [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
+
+**physics**
+- [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
 
 **pkm**
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
@@ -2357,6 +2367,9 @@
 
 **yt-dlp**
 - [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
+
+**zen-buddhism**
+- [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
 
 **zero-trust**
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
