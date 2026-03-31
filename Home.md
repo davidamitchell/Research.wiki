@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-03-31 | [[Large Language Models as offensive security tools: autonomous 0-day discovery, exploit generation, and the emerging arms race\|2026-03-31-llm-offensive-security-0days]] | llm, security, offensive-security, zero-day, vulnerability-discovery, nicholas-carlini, anthropic, ctf, red-team, arms-race |
 | 2026-03-29 | [[Claude Code on the web: private submodule credential access and git submodule init mechanism\|2026-03-29-claude-code-web-submodule-credential]] | claude-code, submodules, credentials, environment-setup, agent-tooling |
 | 2026-03-29 | [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)\|2026-03-29-multi-agent-repo-setup]] | copilot, claude, ios, github-issues, multi-agent, copilot-spaces, repo-setup, instructions, agents-md |
 | 2026-03-29 | [[The Unknowability of the Universe\|2026-03-29-unknowability-of-the-universe]] | philosophy, physics, general-relativity, zen-buddhism, epistemology |
