@@ -95,6 +95,7 @@
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
 
 **agents**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
@@ -213,6 +214,7 @@
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 
 **anthropic**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Large Language Models as offensive security tools: autonomous 0-day discovery, exploit generation, and the emerging arms race|2026-03-31-llm-offensive-security-0days]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
@@ -246,6 +248,7 @@
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
 **architecture**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Public sentiment on AI in banking and high-trust institutions|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]]
 - [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
@@ -419,6 +422,7 @@
 - [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 
 **claude**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
@@ -427,6 +431,7 @@
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 
 **claude-code**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Claude Code on the web: private submodule credential access and git submodule init mechanism|2026-03-29-claude-code-web-submodule-credential]]
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
@@ -875,6 +880,9 @@
 **feasibility**
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 
+**feature-flags**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
+
 **fetching**
 - [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
 
@@ -1295,6 +1303,9 @@
 **layered-llm**
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 
+**leak**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
+
 **lean**
 - [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
@@ -1402,6 +1413,7 @@
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **memory**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
@@ -1525,6 +1537,9 @@
 
 **now-assist**
 - [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
+
+**npm**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 
 **nz-specific**
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
@@ -1768,6 +1783,9 @@
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
+
+**prompting**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 
 **prompting-techniques**
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
@@ -2259,6 +2277,7 @@
 - [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
 
 **tools**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 
 **total-cost-of-ownership**
@@ -2291,6 +2310,9 @@
 
 **type-theory**
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
+
+**typescript**
+- [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 
 **uncertainty-modelling**
 - [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations|2026-03-13-financial-forecasting-it-run-costs]]
