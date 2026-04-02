@@ -122,6 +122,7 @@
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **ai**
+- [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
 - [[Public sentiment on AI in banking and high-trust institutions|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]]
@@ -963,6 +964,7 @@
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **funding**
+- [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
 
 **gartner**
@@ -1126,6 +1128,7 @@
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **infrastructure**
+- [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
 - [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
 - [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
 
@@ -1193,6 +1196,9 @@
 
 **invariants**
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
+
+**investment**
+- [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
 
 **ios**
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
@@ -2138,6 +2144,7 @@
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **strategy**
+- [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
@@ -2346,6 +2353,9 @@
 
 **vector-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
+
+**venture-capital**
+- [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
 
 **verification**
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
