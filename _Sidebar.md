@@ -316,6 +316,9 @@
 **backlog-management**
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
+**backpressure**
+- [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
+
 **banking**
 - [[Public sentiment on AI in banking and high-trust institutions|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]]
 - [[The Software Factory: Organisational Transformation When the Cost of Quality Software Approaches Zero|2026-03-23-software-factory]]
@@ -1318,6 +1321,7 @@
 - [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 
 **lean**
+- [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
 - [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
 
@@ -1583,6 +1587,7 @@
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 
 **operations**
+- [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
 - [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
 
 **opportunity-cost**
@@ -2200,6 +2205,7 @@
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **systems-thinking**
+- [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
 - [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
 
 **taxonomy**
@@ -2253,6 +2259,7 @@
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 
 **theory-of-constraints**
+- [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
 - [[The Software Factory: Organisational Transformation When the Cost of Quality Software Approaches Zero|2026-03-23-software-factory]]
 
 **thermodynamics**
