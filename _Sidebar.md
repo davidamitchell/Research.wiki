@@ -114,6 +114,7 @@
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **agents-md**
+- [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
@@ -136,6 +137,7 @@
 - [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **ai-agents**
+- [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
@@ -466,6 +468,9 @@
 **codeql**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 
+**codex**
+- [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
+
 **coding**
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
@@ -580,6 +585,7 @@
 - [[Three disciplines, one answer: Brooks, Dunbar, and network theory on why 5 is the coordination limit|2026-03-12-team-size-limits-brooks-dunbar-network-theory]]
 
 **copilot**
+- [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
@@ -1165,6 +1171,7 @@
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
 
 **instructions**
+- [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
@@ -2079,6 +2086,7 @@
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **skills**
+- [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
@@ -2303,6 +2311,7 @@
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 
 **tooling**
+- [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
@@ -2417,6 +2426,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
