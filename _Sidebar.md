@@ -171,6 +171,7 @@
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
 **ai-strategy**
+- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 - [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
@@ -799,6 +800,9 @@
 **dunbar-number**
 - [[Three disciplines, one answer: Brooks, Dunbar, and network theory on why 5 is the coordination limit|2026-03-12-team-size-limits-brooks-dunbar-network-theory]]
 
+**duolingo**
+- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
+
 **dynatrace**
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 
@@ -1110,6 +1114,9 @@
 **headless-agents**
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
+**hiring**
+- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
+
 **hoshin-kanri**
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
 
@@ -1332,6 +1339,9 @@
 **large-language-model**
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 
+**large-language-model-proxy**
+- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
+
 **latent-concepts**
 - [[Latent Concept Extraction from Confluence: Embeddings, Knowledge Graphs, and Epistemic Evaluation|2026-03-15-latent-concept-extraction-confluence]]
 
@@ -1502,6 +1512,7 @@
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **model-context-protocol**
+- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
 
 **model-risk**
@@ -2055,6 +2066,9 @@
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 - [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
 
+**selection-pressure**
+- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
+
 **self**
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 
@@ -2090,6 +2104,9 @@
 
 **sharepoint**
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
+
+**shopify**
+- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
 
 **shortcuts**
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
@@ -2241,6 +2258,9 @@
 **systems-thinking**
 - [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
 - [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
+
+**talent-market**
+- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
 
 **taxonomy**
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
