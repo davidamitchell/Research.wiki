@@ -5,6 +5,7 @@ Completed research items, most recent first.
 | Date | Title | Tags |
 |------|-------|------|
 | 2026-04-18 | [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes\|2026-04-18-shopify-ai-strategy-red-queen-memo]] | shopify, ai-strategy, talent-market, selection-pressure, hiring, model-context-protocol, large-language-model-proxy, duolingo |
+| 2026-04-03 | [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management\|2026-04-03-ai-workflow-todo-digest]] | ai, productivity, automation, zapier, notion, slack, task-management, personal-assistant, memory-systems, messaging, ios, workflow |
 | 2026-04-03 | [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?\|2026-04-03-oh-my-codex-patterns]] | ai-agents, tooling, instructions, skills, workflow, codex, copilot, agents-md |
 | 2026-04-02 | [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction\|2026-04-02-ai-company-hiring-strategies]] | ai, hiring, strategy, competitive-intelligence, openai, anthropic, google-deepmind, meta-ai, xai, job-market, wayback-machine |
 | 2026-04-02 | [[AI Funding and Capital Investment Landscape\|2026-04-02-ai-funding-and-capital-investment-landscape]] | ai, funding, investment, venture-capital, infrastructure, strategy |
