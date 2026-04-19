@@ -6,6 +6,7 @@ Completed research items, most recent first.
 |------|-------|------|
 | 2026-04-18 | [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes\|2026-04-18-shopify-ai-strategy-red-queen-memo]] | shopify, ai-strategy, talent-market, selection-pressure, hiring, model-context-protocol, large-language-model-proxy, duolingo |
 | 2026-04-03 | [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?\|2026-04-03-oh-my-codex-patterns]] | ai-agents, tooling, instructions, skills, workflow, codex, copilot, agents-md |
+| 2026-04-02 | [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction\|2026-04-02-ai-company-hiring-strategies]] | ai, hiring, strategy, competitive-intelligence, openai, anthropic, google-deepmind, meta-ai, xai, job-market, wayback-machine |
 | 2026-04-02 | [[AI Funding and Capital Investment Landscape\|2026-04-02-ai-funding-and-capital-investment-landscape]] | ai, funding, investment, venture-capital, infrastructure, strategy |
 | 2026-04-02 | [[Anthropic Claude Code leak: architecture, prompting, and hidden features\|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]] | anthropic, claude, claude-code, leak, architecture, prompting, feature-flags, agents, npm, typescript, memory, tools |
 | 2026-04-02 | [[Claude Code npm Source Map Leak\|2026-04-02-claude-code-npm-source-map-leak]] | security, npm, release-engineering, intellectual-property, anthropic, claude |
