@@ -966,6 +966,7 @@
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 
 **forecasting**
+- [[Latest developments history: trends, themes, and forward scenarios|2026-04-18-latest-developments-trends-forecast]]
 - [[TimesFM and the Landscape of Time-Series Foundation Models|2026-04-01-timesfm-time-series-foundation-models]]
 
 **formal-methods**
@@ -1136,6 +1137,9 @@
 **hiring**
 - [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
+
+**history**
+- [[Latest developments history: trends, themes, and forward scenarios|2026-04-18-latest-developments-trends-forecast]]
 
 **hoshin-kanri**
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
@@ -2240,6 +2244,7 @@
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **strategy**
+- [[Latest developments history: trends, themes, and forward scenarios|2026-04-18-latest-developments-trends-forecast]]
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 - [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
@@ -2333,6 +2338,9 @@
 
 **technical-capability-model**
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
+
+**technology**
+- [[Latest developments history: trends, themes, and forward scenarios|2026-04-18-latest-developments-trends-forecast]]
 
 **technology-adoption**
 - [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
@@ -2428,6 +2436,9 @@
 
 **transformers**
 - [[TimesFM and the Landscape of Time-Series Foundation Models|2026-04-01-timesfm-time-series-foundation-models]]
+
+**trends**
+- [[Latest developments history: trends, themes, and forward scenarios|2026-04-18-latest-developments-trends-forecast]]
 
 **triage**
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]

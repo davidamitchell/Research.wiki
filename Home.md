@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-04-18 | [[Latest developments history: trends, themes, and forward scenarios\|2026-04-18-latest-developments-trends-forecast]] | trends, forecasting, technology, history, strategy |
 | 2026-04-18 | [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes\|2026-04-18-shopify-ai-strategy-red-queen-memo]] | shopify, ai-strategy, talent-market, selection-pressure, hiring, model-context-protocol, large-language-model-proxy, duolingo |
 | 2026-04-03 | [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management\|2026-04-03-ai-workflow-todo-digest]] | ai, productivity, automation, zapier, notion, slack, task-management, personal-assistant, memory-systems, messaging, ios, workflow |
 | 2026-04-03 | [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?\|2026-04-03-oh-my-codex-patterns]] | ai-agents, tooling, instructions, skills, workflow, codex, copilot, agents-md |
