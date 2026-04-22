@@ -520,6 +520,9 @@
 **competency-coverage**
 - [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 
+**competitive-analysis**
+- [[Recall competitive landscape and clone feasibility|2026-04-22-recall-competitive-landscape-and-clone-feasibility]]
+
 **competitive-intelligence**
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
@@ -1790,6 +1793,7 @@
 - [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 
 **personal-assistant**
+- [[Recall competitive landscape and clone feasibility|2026-04-22-recall-competitive-landscape-and-clone-feasibility]]
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
 
@@ -1872,6 +1876,9 @@
 
 **product-management**
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
+
+**product-strategy**
+- [[Recall competitive landscape and clone feasibility|2026-04-22-recall-competitive-landscape-and-clone-feasibility]]
 
 **production-agents**
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
@@ -1980,6 +1987,7 @@
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **recall**
+- [[Recall competitive landscape and clone feasibility|2026-04-22-recall-competitive-landscape-and-clone-feasibility]]
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **red-team**
