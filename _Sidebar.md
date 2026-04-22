@@ -289,6 +289,7 @@
 - [[Large Language Models as offensive security tools: autonomous 0-day discovery, exploit generation, and the emerging arms race|2026-03-31-llm-offensive-security-0days]]
 
 **artificial-intelligence**
+- [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 
 **artificial-intelligence-vendors**
@@ -1699,6 +1700,7 @@
 
 **operating-model**
 - [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
+- [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
 
 **operational-failures**
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
@@ -1836,6 +1838,9 @@
 
 **pkm**
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+
+**platform-governance**
+- [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
 
 **platform-strategy**
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
@@ -2107,6 +2112,9 @@
 - [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
+
+**risk-tiering**
+- [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
 
 **rlhf**
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
