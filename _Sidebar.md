@@ -129,6 +129,7 @@
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
 
 **ai**
+- [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 - [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
@@ -407,6 +408,9 @@
 
 **cannot-do-now**
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
+
+**capability-model**
+- [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 
 **capability-modelling**
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
@@ -849,6 +853,7 @@
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 
 **enterprise**
+- [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 - [[Invariants in Software as a Service (SaaS) Banking Software|2026-03-15-saas-banking-invariants]]
 
 **enterprise-ai**
@@ -1479,6 +1484,9 @@
 
 **maturity-assessment**
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
+
+**maturity-framework**
+- [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 
 **mbie**
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
@@ -2192,6 +2200,9 @@
 
 **software-cost**
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
+
+**software-delivery**
+- [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 
 **software-engineering**
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
