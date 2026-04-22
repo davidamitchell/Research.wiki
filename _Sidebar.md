@@ -164,6 +164,7 @@
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **ai-governance**
+- [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 - [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
@@ -431,6 +432,9 @@
 **chalmers**
 - [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
 
+**change-control**
+- [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
+
 **change-management**
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
@@ -527,6 +531,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **compliance**
+- [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 - [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
@@ -762,6 +767,9 @@
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 - [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
+
+**delivery-pipeline**
+- [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
 
 **demographics**
 - [[Bureaucracy growth and the boomer generation hypothesis|2026-03-26-bureaucracy-growth-and-the-boomer-generation-hypothesis]]

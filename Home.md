@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-04-22 | [[Automated governance assurance and change control verification patterns for AI-assisted delivery\|2026-04-22-ai-governance-assurance-change-control-verification]] | ai-governance, compliance, change-control, delivery-pipeline |
 | 2026-04-22 | [[Enterprise AI capability model for use-case maturity decisions\|2026-04-22-enterprise-ai-capability-model]] | ai, enterprise, capability-model, maturity-framework, software-delivery |
 | 2026-04-22 | [[Recall competitive landscape and clone feasibility\|2026-04-22-recall-competitive-landscape-and-clone-feasibility]] | recall, personal-assistant, competitive-analysis, product-strategy |
 | 2026-04-20 | [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files\|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]] | agent-harnesses, copilot, claude-code, codex, opencode, prompts, instructions, skills, tools, best-practices |
