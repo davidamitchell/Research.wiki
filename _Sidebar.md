@@ -290,6 +290,7 @@
 - [[Large Language Models as offensive security tools: autonomous 0-day discovery, exploit generation, and the emerging arms race|2026-03-31-llm-offensive-security-0days]]
 
 **artificial-intelligence**
+- [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 - [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 
@@ -461,6 +462,9 @@
 **ci**
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
+
+**citizen-development**
+- [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 
 **classification**
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
@@ -1118,6 +1122,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 - [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
 - [[Historical technology adoption patterns as analogues for enterprise Artificial Intelligence capability building|2026-04-22-historical-technology-adoption-enterprise-ai-capability-building]]
 - [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
@@ -1490,6 +1495,9 @@
 **loop-reliability**
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
 
+**low-code**
+- [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
+
 **lsa**
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
@@ -1708,6 +1716,7 @@
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
 **operating-model**
+- [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 - [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
 - [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
 - [[Historical technology adoption patterns as analogues for enterprise Artificial Intelligence capability building|2026-04-22-historical-technology-adoption-enterprise-ai-capability-building]]
@@ -1853,6 +1862,7 @@
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **platform-governance**
+- [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 - [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
 
 **platform-strategy**
@@ -2044,6 +2054,9 @@
 **regression**
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
+
+**regulated-environments**
+- [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 
 **regulation**
 - [[Public sentiment on AI in banking and high-trust institutions|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]]

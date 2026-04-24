@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-04-24 | [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments\|2026-04-24-business-led-low-code-agent-governance]] | artificial-intelligence, governance, low-code, citizen-development, regulated-environments, operating-model, platform-governance |
 | 2026-04-22 | [[Automated governance assurance and change control verification patterns for AI-assisted delivery\|2026-04-22-ai-governance-assurance-change-control-verification]] | ai-governance, compliance, change-control, delivery-pipeline |
 | 2026-04-22 | [[Enterprise AI capability model for use-case maturity decisions\|2026-04-22-enterprise-ai-capability-model]] | ai, enterprise, capability-model, maturity-framework, software-delivery |
 | 2026-04-22 | [[Enterprise AI platform operating models: organisational structure and ownership\|2026-04-22-enterprise-ai-platform-operating-models]] | ai-platforms, operating-model, organisation-design, governance, financial-services, conways-law, explore-exploit |
