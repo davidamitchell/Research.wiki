@@ -347,6 +347,9 @@
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
+**aws-bedrock**
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+
 **azure**
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
@@ -480,6 +483,7 @@
 
 **citizen-development**
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 
@@ -915,6 +919,9 @@
 **embodied-cognition**
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 
+**empirical-evidence**
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+
 **enterprise**
 - [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
 - [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
@@ -1174,6 +1181,7 @@
 
 **governance**
 - [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 - [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
@@ -1651,6 +1659,7 @@
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 
 **microsoft-365**
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
 **military**
@@ -1769,6 +1778,7 @@
 
 **nz-rbnz**
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 
 **nz-specific**
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
@@ -1808,6 +1818,7 @@
 **operational-risk**
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 
 **operations**
@@ -1916,6 +1927,7 @@
 
 **pci-dss**
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 
 **peer-review**
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
@@ -2148,6 +2160,7 @@
 **regulated-banking**
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 
 **regulated-environments**
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
@@ -2328,6 +2341,7 @@
 
 **shadow-it**
 - [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 
 **shared-context**
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
@@ -2494,6 +2508,7 @@
 
 **systems-capability-debt**
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
+- [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 
 **systems-thinking**
 - [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
