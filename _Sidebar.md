@@ -73,17 +73,17 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
-- [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
-- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
-- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
+- [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
+- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **agentic-coding**
-- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
+- [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **agentic-swe**
@@ -92,14 +92,14 @@
 **agentic-systems**
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
-- [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
-- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
-- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
+- [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
+- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
-- [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **agentic-tarpit**
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
@@ -108,26 +108,26 @@
 - [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
-- [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
+- [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
-- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
-- [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
-- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
+- [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
+- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
+- [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
-- [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
-- [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **agents-md**
 - [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
+- [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
-- [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
 
 **aggregation**
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
@@ -139,16 +139,16 @@
 - [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
-- [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
-- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
+- [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
 - [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
+- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Public sentiment on AI in banking and high-trust institutions|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
-- [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
+- [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
 - [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
@@ -156,11 +156,11 @@
 **ai-agents**
 - [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
-- [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
+- [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
-- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
@@ -172,16 +172,16 @@
 
 **ai-governance**
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
-- [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
+- [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
-- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 - [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 
 **ai-native**
 - [[The Software Factory: Organisational Transformation When the Cost of Quality Software Approaches Zero|2026-03-23-software-factory]]
-- [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 - [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
+- [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 
 **ai-platform**
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
@@ -196,22 +196,22 @@
 - [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
-- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
-- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
-- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
-- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
-- [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
-- [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
-- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
-- [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
+- [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
+- [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
+- [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
+- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **aider**
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
 **airflow**
-- [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
+- [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 
 **algorithms**
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
@@ -220,12 +220,12 @@
 - [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
-- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
-- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
-- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
-- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
-- [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
+- [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
+- [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **ambition**
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
@@ -238,20 +238,20 @@
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **anil-seth**
-- [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
-- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
-- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
+- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+- [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **ansible**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 
 **anthropic**
+- [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 - [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Claude Code npm Source Map Leak|2026-04-02-claude-code-npm-source-map-leak]]
-- [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
 - [[Large Language Models as offensive security tools: autonomous 0-day discovery, exploit generation, and the emerging arms race|2026-03-31-llm-offensive-security-0days]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
@@ -274,8 +274,8 @@
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
 **apm**
-- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **application**
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
@@ -298,8 +298,8 @@
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 - [[Invariants in Software as a Service (SaaS) Banking Software|2026-03-15-saas-banking-invariants]]
-- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **architecture-governance**
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
@@ -338,9 +338,9 @@
 **automation**
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
-- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 - [[YouTube transcripts via third-party transcript APIs (AssemblyAI / Supadata)|2026-02-28-transcript-via-third-party-apis]]
 - [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
+- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 
 **automation-risk**
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
@@ -391,11 +391,11 @@
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **behavioral-economics**
-- [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
-- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
-- [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
-- [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
 - [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
+- [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
+- [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
+- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
+- [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
 
 **behaviour**
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
@@ -422,8 +422,8 @@
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
 
 **bot**
-- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[Telegram bot as mobile memory capture and retrieval channel|2026-03-08-telegram-bot-memory-capture-retrieval]]
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
 **bpm**
@@ -461,10 +461,10 @@
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 
 **capture**
-- [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
-- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
-- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[Telegram bot as mobile memory capture and retrieval channel|2026-03-08-telegram-bot-memory-capture-retrieval]]
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
+- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
+- [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **case-studies**
@@ -496,10 +496,10 @@
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **citizen-development**
-- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
-- [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+- [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 
@@ -509,13 +509,13 @@
 
 **claude**
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
+- [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
 - [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Claude Code npm Source Map Leak|2026-04-02-claude-code-npm-source-map-leak]]
-- [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
-- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
-- [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
+- [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 
@@ -583,8 +583,8 @@
 
 **compliance**
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
-- [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 - [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
+- [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 
@@ -611,16 +611,16 @@
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **confluence**
+- [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 - [[Latent Concept Extraction from Confluence: Embeddings, Knowledge Graphs, and Epistemic Evaluation|2026-03-15-latent-concept-extraction-confluence]]
-- [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **consciousness**
 - [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
-- [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
-- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
-- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
+- [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+- [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **consistency**
@@ -651,8 +651,8 @@
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 
 **context-management**
-- [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 - [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
+- [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
@@ -687,17 +687,17 @@
 - [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
 
 **coordination-overhead**
-- [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
 - [[Three disciplines, one answer: Brooks, Dunbar, and network theory on why 5 is the coordination limit|2026-03-12-team-size-limits-brooks-dunbar-network-theory]]
+- [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
 
 **copilot**
 - [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
 - [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
-- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
-- [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
+- [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
+- [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
@@ -766,10 +766,10 @@
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
 
 **csdm**
-- [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
-- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+- [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **ctf**
 - [[Large Language Models as offensive security tools: autonomous 0-day discovery, exploit generation, and the emerging arms race|2026-03-31-llm-offensive-security-0days]]
@@ -813,8 +813,8 @@
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 
 **database**
-- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
 - [[Local database: requirements and technology choice|2026-02-27-local-database]]
+- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
 
 **dbt**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
@@ -827,9 +827,9 @@
 - [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 
 **decision-making**
+- [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
 - [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
-- [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **declarative-agent**
@@ -839,11 +839,11 @@
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **delivery**
-- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
-- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
-- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
-- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
+- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
+- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
 **delivery-pipeline**
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
@@ -885,8 +885,8 @@
 
 **dikw**
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
-- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **dimensionality-reduction**
 - [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
@@ -910,8 +910,8 @@
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **dotnet**
-- [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
+- [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 
 **dsl**
@@ -942,8 +942,8 @@
 
 **embeddings**
 - [[Latent Concept Extraction from Confluence: Embeddings, Knowledge Graphs, and Epistemic Evaluation|2026-03-15-latent-concept-extraction-confluence]]
-- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **embodied-cognition**
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
@@ -959,18 +959,18 @@
 **enterprise-ai**
 - [[Historical technology adoption patterns as analogues for enterprise Artificial Intelligence capability building|2026-04-22-historical-technology-adoption-enterprise-ai-capability-building]]
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
-- [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
+- [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 
 **enterprise-architecture**
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
-- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **entropy**
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
-- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 - [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **environment**
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
@@ -997,8 +997,8 @@
 
 **evaluation**
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
-- [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
+- [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
@@ -1030,8 +1030,8 @@
 **failure-modes**
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
-- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
+- [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 
 **fair-trading**
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
@@ -1053,15 +1053,15 @@
 
 **financial-services**
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
-- [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
 - [[Historical technology adoption patterns as analogues for enterprise Artificial Intelligence capability building|2026-04-22-historical-technology-adoption-enterprise-ai-capability-building]]
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
+- [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
 - [[Public sentiment on AI in banking and high-trust institutions|2026-03-24-public-sentiment-on-ai-in-banking-and-high-trust-institutions]]
-- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
-- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
-- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
-- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
+- [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
 **fine-tuning**
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
@@ -1079,8 +1079,8 @@
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 
 **fitness-functions**
-- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
+- [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 
 **five-case-model**
 - [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
@@ -1103,10 +1103,10 @@
 
 **formal-methods**
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
-- [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
-- [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
+- [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
+- [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 
 **formal-verification**
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
@@ -1130,8 +1130,8 @@
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 
 **fso**
-- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **full-text-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
@@ -1163,8 +1163,8 @@
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 
 **git**
-- [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
+- [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
 **gitagent**
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
@@ -1173,16 +1173,16 @@
 - [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
 **github-actions**
-- [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 - [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
+- [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **github-api**
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 
 **github-copilot**
-- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
+- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
@@ -1190,8 +1190,8 @@
 
 **github-issues**
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
-- [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
+- [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 
 **goal-alignment**
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
@@ -1209,17 +1209,17 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
-- [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+- [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
-- [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
 - [[Historical technology adoption patterns as analogues for enterprise Artificial Intelligence capability building|2026-04-22-historical-technology-adoption-enterprise-ai-capability-building]]
+- [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
 - [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
-- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
-- [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
+- [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **graph-api**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
@@ -1234,8 +1234,8 @@
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **grc**
-- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
 **grounding**
@@ -1247,20 +1247,20 @@
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 
 **h-neurons**
-- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
-- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 
 **hallucination**
-- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
+- [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 
 **hallucinations**
-- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
-- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **hard-problem**
@@ -1273,8 +1273,8 @@
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
 **hiring**
-- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
+- [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
 
 **history**
 - [[Latest developments history: trends, themes, and forward scenarios|2026-04-18-latest-developments-trends-forecast]]
@@ -1316,8 +1316,8 @@
 **indexing**
 - [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
-- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
+- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
 
 **information-theory**
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
@@ -1354,9 +1354,9 @@
 **instructions**
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
 - [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
+- [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
-- [[The role of AGENTS.md in a repo using .github/copilot-instructions.md as the sole instructions source|2026-03-28-agents-md-role-and-cross-agent-instructions]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
 
 **integration**
@@ -1371,19 +1371,19 @@
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 
 **intent-alignment**
-- [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
+- [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **intent-engineering**
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 
 **interface**
-- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
-- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
-- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
-- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
+- [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
+- [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
+- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
 **internal-audit**
 - [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
@@ -1404,15 +1404,15 @@
 **ios**
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
-- [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
-- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
+- [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **irm**
-- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **iso-27001**
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
@@ -1434,9 +1434,9 @@
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
 
 **itsm**
-- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
-- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **jepa**
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
@@ -1481,26 +1481,26 @@
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **knowledge-integration**
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 - [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
-- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **knowledge-layering**
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **knowledge-management**
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
+- [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
-- [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
 - [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
-- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
-- [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
-- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
+- [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
+- [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **knowledge-sharing**
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
@@ -1565,17 +1565,17 @@
 **llm**
 - [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
 - [[Large Language Models as offensive security tools: autonomous 0-day discovery, exploit generation, and the emerging arms race|2026-03-31-llm-offensive-security-0days]]
-- [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 - [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
-- [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
+- [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
-- [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
+- [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 - [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
-- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
+- [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
-- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
@@ -1586,8 +1586,8 @@
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **local**
-- [[Local database: requirements and technology choice|2026-02-27-local-database]]
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
+- [[Local database: requirements and technology choice|2026-02-27-local-database]]
 
 **log-aggregation**
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
@@ -1621,8 +1621,8 @@
 - [[Bureaucracy growth and the boomer generation hypothesis|2026-03-26-bureaucracy-growth-and-the-boomer-generation-hypothesis]]
 
 **marketing**
-- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
+- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 
 **maturity-assessment**
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
@@ -1635,20 +1635,20 @@
 
 **mcp**
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
-- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
-- [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
+- [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 - [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
 **measurement**
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
 
 **mechanistic-interpretability**
-- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
-- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **memory**
@@ -1656,18 +1656,18 @@
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
-- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
+- [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **memory-system**
 - [[ChatGPT Actions and custom GPTs: external memory integration options|2026-03-08-chatgpt-actions-memory-integration]]
-- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
-- [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
-- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
-- [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
-- [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
-- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[Telegram bot as mobile memory capture and retrieval channel|2026-03-08-telegram-bot-memory-capture-retrieval]]
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
+- [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
+- [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
+- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
+- [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 
 **memory-systems**
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
@@ -1689,8 +1689,8 @@
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 
 **microsoft**
-- [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
+- [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
 
 **microsoft-365**
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
@@ -1704,11 +1704,11 @@
 
 **mobile**
 - [[ChatGPT Actions and custom GPTs: external memory integration options|2026-03-08-chatgpt-actions-memory-integration]]
-- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
-- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
-- [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
-- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[Telegram bot as mobile memory capture and retrieval channel|2026-03-08-telegram-bot-memory-capture-retrieval]]
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
+- [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
+- [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 - [[iOS Shortcuts for research capture and query|2026-03-02-ios-shortcuts-research]]
 
 **model-context-protocol**
@@ -1716,8 +1716,8 @@
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
 
 **model-risk**
-- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
+- [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 
 **model-selection**
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
@@ -1760,8 +1760,8 @@
 
 **neuroscience**
 - [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
-- [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
+- [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
 - [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 
@@ -1812,8 +1812,8 @@
 - [[Claude Code npm Source Map Leak|2026-04-02-claude-code-npm-source-map-leak]]
 
 **nz-rbnz**
-- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
 **nz-specific**
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
@@ -1834,8 +1834,8 @@
 
 **openai**
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
-- [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 - [[ChatGPT Actions and custom GPTs: external memory integration options|2026-03-08-chatgpt-actions-memory-integration]]
+- [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
 **opencode**
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
@@ -1843,18 +1843,18 @@
 
 **operating-model**
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
-- [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
-- [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
 - [[Historical technology adoption patterns as analogues for enterprise Artificial Intelligence capability building|2026-04-22-historical-technology-adoption-enterprise-ai-capability-building]]
+- [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
+- [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
 
 **operational-failures**
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 
 **operational-risk**
-- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
-- [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+- [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
+- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 
 **operations**
@@ -1882,8 +1882,8 @@
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 
 **organisation**
-- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
 - [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
+- [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
 
 **organisation-design**
 - [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
@@ -1899,8 +1899,8 @@
 
 **organisational-design**
 - [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
-- [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 - [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
+- [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 - [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
@@ -1934,8 +1934,8 @@
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 
 **output**
-- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
+- [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
 **output-language**
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
@@ -1945,8 +1945,8 @@
 
 **over-compliance**
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
-- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 
 **owasp**
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
@@ -1962,8 +1962,8 @@
 - [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
 **pci-dss**
-- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
 **peer-review**
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
@@ -2010,8 +2010,8 @@
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **policy-as-code**
-- [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 - [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
+- [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
 
 **policy-enforcement**
@@ -2031,16 +2031,16 @@
 
 **pre-training**
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
-- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 
 **predictive-coding**
 - [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
 
 **predictive-processing**
 - [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
-- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
+- [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 - [[Predictive processing and active inference: the brain as prediction machine|2026-02-28-predictive-processing-active-inference]]
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
@@ -2054,12 +2054,12 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **process**
-- [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
 - [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
+- [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
 
 **process-mapping**
-- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **process-mining**
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
@@ -2082,13 +2082,13 @@
 **productivity**
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
-- [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
+- [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
 - [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
 
 **programming-languages**
-- [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
+- [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 
 **project-development**
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
@@ -2096,13 +2096,13 @@
 **prompt-engineering**
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
-- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
+- [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **prompt-injection**
-- [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
+- [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 
 **prompting**
@@ -2135,8 +2135,8 @@
 - [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 
 **python**
-- [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
+- [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 
 **quality**
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
@@ -2155,16 +2155,16 @@
 **rag**
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
-- [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
 - [[Latent Concept Extraction from Confluence: Embeddings, Knowledge Graphs, and Epistemic Evaluation|2026-03-15-latent-concept-extraction-confluence]]
+- [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
-- [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 - [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
+- [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
+- [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
-- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
-- [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **ralph-loop**
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
@@ -2174,8 +2174,8 @@
 
 **rbnz**
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
-- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
+- [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **rds**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
@@ -2199,16 +2199,16 @@
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **regression**
-- [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
+- [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 
 **regulated-banking**
-- [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
-- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
-- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
-- [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
+- [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+- [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
+- [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
 **regulated-environments**
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
@@ -2232,10 +2232,10 @@
 
 **reliability**
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
-- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
-- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+- [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
+- [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 - [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches|2026-03-05-llm-hallucination-mechanisms]]
 
 **repo-setup**
@@ -2271,8 +2271,8 @@
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **retrieval**
-- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 - [[Telegram bot as mobile memory capture and retrieval channel|2026-03-08-telegram-bot-memory-capture-retrieval]]
+- [[Slack as a mobile memory capture and retrieval channel|2026-03-08-slack-bot-memory-capture-retrieval]]
 
 **retrieval-augmented-generation**
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
@@ -2284,8 +2284,8 @@
 
 **reward-hacking**
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
-- [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
+- [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 
 **ricardian-contracts**
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
@@ -2294,9 +2294,9 @@
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 
 **risk-management**
-- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
-- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
+- [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
+- [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
 **risk-tiering**
 - [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
@@ -2305,11 +2305,11 @@
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
 
 **rory-sutherland**
-- [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
-- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
-- [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
-- [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
 - [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
+- [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
+- [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
+- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
+- [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
 
 **rss**
 - [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
@@ -2341,16 +2341,16 @@
 
 **search**
 - [[Hosting options for the Research repo|2026-03-12-hosting-options-for-the-research-repo]]
-- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
+- [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 
 **security**
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Claude Code npm Source Map Leak|2026-04-02-claude-code-npm-source-map-leak]]
 - [[Large Language Models as offensive security tools: autonomous 0-day discovery, exploit generation, and the emerging arms race|2026-03-31-llm-offensive-security-0days]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
-- [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
+- [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 - [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
 
@@ -2361,9 +2361,9 @@
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 
 **self-hosted**
-- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
-- [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
 - [[Telegram bot as mobile memory capture and retrieval channel|2026-03-08-telegram-bot-memory-capture-retrieval]]
+- [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
+- [[Claude for iOS: MCP remote integration for memory capture and retrieval|2026-03-08-claude-ios-mcp-remote-integration]]
 
 **self-improvement**
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
@@ -2378,18 +2378,18 @@
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **serverless**
-- [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 - [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
+- [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 
 **servicenow**
-- [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
-- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
-- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
+- [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
+- [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **shadow-it**
-- [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+- [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
 
 **shared-context**
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
@@ -2412,8 +2412,8 @@
 - [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Agent instruction loading and skills access: Copilot coding agent, Claude iOS code feature, and the role of AGENTS.md|2026-03-28-agent-instruction-loading-and-skills-access]]
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
-- [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
+- [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
@@ -2441,8 +2441,8 @@
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
 - [[Three disciplines, one answer: Brooks, Dunbar, and network theory on why 5 is the coordination limit|2026-03-12-team-size-limits-brooks-dunbar-network-theory]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
-- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 - [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
+- [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **software-factory**
@@ -2467,8 +2467,8 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **spm**
-- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
+- [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
 
 **sqlite**
 - [[Local database: requirements and technology choice|2026-02-27-local-database]]
@@ -2493,17 +2493,17 @@
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
 
 **storage**
-- [[Local database: requirements and technology choice|2026-02-27-local-database]]
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
+- [[Local database: requirements and technology choice|2026-02-27-local-database]]
 
 **strategy**
 - [[Latest developments history: trends, themes, and forward scenarios|2026-04-18-latest-developments-trends-forecast]]
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 - [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
-- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
-- [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
-- [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
 - [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
+- [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
+- [[Customer contact as strategic signal: why people call and whether they want self-service|2026-03-26-customer-contact-and-delight]]
+- [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 - [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
@@ -2545,18 +2545,18 @@
 - [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
+- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
 - [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
-- [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 - [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **synthetic-data**
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **systems-capability-debt**
-- [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
+- [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 
 **systems-thinking**
 - [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
@@ -2587,8 +2587,8 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **team-size**
-- [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
 - [[Three disciplines, one answer: Brooks, Dunbar, and network theory on why 5 is the coordination limit|2026-03-12-team-size-limits-brooks-dunbar-network-theory]]
+- [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
 
 **team-topologies**
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
@@ -2661,15 +2661,15 @@
 
 **tooling**
 - [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
-- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
+- [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
-- [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
-- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 - [[YouTube transcripts via third-party transcript APIs (AssemblyAI / Supadata)|2026-02-28-transcript-via-third-party-apis]]
 - [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
-- [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
+- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 - [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
+- [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
+- [[Context Mode: MCP tool output compression and the LLM context window management problem|2026-03-01-context-mode-llm-context-compression]]
 
 **tools**
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
@@ -2694,9 +2694,9 @@
 - [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering|2026-03-02-transaction-costs]]
 
 **transcripts**
-- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 - [[YouTube transcripts via third-party transcript APIs (AssemblyAI / Supadata)|2026-02-28-transcript-via-third-party-apis]]
 - [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
+- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 - [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
 
 **transformers**
@@ -2727,8 +2727,8 @@
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **ux**
-- [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
+- [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
 
 **value-creation**
 - [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
@@ -2791,20 +2791,20 @@
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
-- [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
 - [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 - [[Simple process for adding a research item|2026-02-27-simple-process-for-adding-research-item]]
+- [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
 
 **workflows**
-- [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
+- [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 
 **workforce**
 - [[Bureaucracy growth and the boomer generation hypothesis|2026-03-26-bureaucracy-growth-and-the-boomer-generation-hypothesis]]
 
 **working-memory**
-- [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 - [[Neurological Basis of Contextual Reasoning and Relevance Filtering|2026-03-15-neurological-context-management]]
+- [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
 
 **world-models**
 - [[Are Human Brains Just Prediction Machines? Comparing Predictive Processing and Large Language Model Next-Token Generation|2026-03-18-human-brain-prediction-machines]]
@@ -2816,12 +2816,12 @@
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 
 **youtube**
-- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 - [[YouTube transcripts via third-party transcript APIs (AssemblyAI / Supadata)|2026-02-28-transcript-via-third-party-apis]]
 - [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
-- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
+- [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 - [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
 - [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
+- [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
 
 **yt-dlp**
 - [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
