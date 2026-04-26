@@ -189,6 +189,7 @@
 - [[What are the primary failure modes in enterprise Artificial Intelligence (AI) and low-code deployments, and how can governance systems be designed to mitigate them?|2026-04-26-ai-lowcode-failure-modes-governance-mitigation]]
 - [[Where should governance enforcement points be implemented within enterprise architecture, and how should controls be applied consistently for AI and low-code systems?|2026-04-26-ai-lowcode-governance-enforcement-architecture]]
 - [[What observability and telemetry model is required to govern Artificial Intelligence (AI) and low-code systems at scale?|2026-04-26-ai-lowcode-observability-telemetry-governance]]
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
@@ -312,6 +313,7 @@
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
 **apra**
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **apra-cps-230**
@@ -361,6 +363,7 @@
 
 **audit**
 - [[What observability and telemetry model is required to govern Artificial Intelligence (AI) and low-code systems at scale?|2026-04-26-ai-lowcode-observability-telemetry-governance]]
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 
 **auditability**
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
@@ -973,6 +976,7 @@
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
 
 **dora**
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
@@ -1046,6 +1050,7 @@
 - [[What are the primary failure modes in enterprise Artificial Intelligence (AI) and low-code deployments, and how can governance systems be designed to mitigate them?|2026-04-26-ai-lowcode-failure-modes-governance-mitigation]]
 - [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 - [[What observability and telemetry model is required to govern Artificial Intelligence (AI) and low-code systems at scale?|2026-04-26-ai-lowcode-observability-telemetry-governance]]
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 
 **enterprise-iam**
 - [[What identity and access management model is required for Artificial Intelligence (AI) agents and low-code artefacts operating within enterprise systems?|2026-04-26-ai-agent-identity-access-management-enterprise]]
@@ -1079,6 +1084,7 @@
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 
 **eu-ai-act**
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
@@ -1140,6 +1146,9 @@
 
 **financial-forecasting**
 - [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations|2026-03-13-financial-forecasting-it-run-costs]]
+
+**financial-regulation**
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 
 **financial-services**
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
@@ -1238,6 +1247,9 @@
 
 **gartner**
 - [[RUN vs BUILD IT spending allocation in non-IT primary businesses|2026-03-07-run-vs-build-it-spending-allocation]]
+
+**gdpr**
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 
 **gemini**
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
@@ -1723,6 +1735,7 @@
 - [[Where should governance enforcement points be implemented within enterprise architecture, and how should controls be applied consistently for AI and low-code systems?|2026-04-26-ai-lowcode-governance-enforcement-architecture]]
 - [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 - [[What observability and telemetry model is required to govern Artificial Intelligence (AI) and low-code systems at scale?|2026-04-26-ai-lowcode-observability-telemetry-governance]]
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
@@ -2196,6 +2209,9 @@
 **prioritisation**
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
+**privacy**
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
+
 **privacy-act**
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
@@ -2375,6 +2391,7 @@
 - [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations|2026-03-13-financial-forecasting-it-run-costs]]
 
 **regulatory-compliance**
+- [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
 **reinforcement-learning**
