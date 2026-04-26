@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-04-26 | [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?\|2026-04-26-ms-copilot-cowork]] | microsoft, copilot, cowork, enterprise, governance, shadow-it, legal |
 | 2026-04-24 | [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls\|2026-04-24-ai-agent-regulation-global-financial-services]] | artificial-intelligence, regulation, financial-services, governance, low-code, citizen-development, non-functional-requirements, eu-ai-act, apra, rbnz, fma, privacy-act, fair-trading, new-zealand-legislation, concentration-risk |
 | 2026-04-24 | [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments\|2026-04-24-business-led-low-code-agent-governance]] | artificial-intelligence, governance, low-code, citizen-development, regulated-environments, operating-model, platform-governance |
 | 2026-04-22 | [[Automated governance assurance and change control verification patterns for AI-assisted delivery\|2026-04-22-ai-governance-assurance-change-control-verification]] | ai-governance, compliance, change-control, delivery-pipeline |
