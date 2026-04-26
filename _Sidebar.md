@@ -164,6 +164,7 @@
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **ai-governance**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
@@ -337,6 +338,7 @@
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
 
 **aws**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
 **azure**
@@ -476,6 +478,7 @@
 - [[Research output types: skills, tools, agents, knowledge|2026-02-27-research-output-types]]
 
 **claude**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 - [[Claude Code npm Source Map Leak|2026-04-02-claude-code-npm-source-map-leak]]
 - [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
@@ -518,6 +521,7 @@
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 
 **codex**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
 - [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 
@@ -631,6 +635,9 @@
 **contracts**
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
 
+**control-plane**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
+
 **control-testing**
 - [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews|2026-02-28-ai-control-testing-and-assurance]]
 
@@ -732,6 +739,7 @@
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **cursor**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
 **customer-delight**
@@ -1007,6 +1015,9 @@
 
 **finishing**
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
+
+**finops**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 
 **fintech**
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
@@ -1617,6 +1628,7 @@
 
 **microsoft**
 - [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 
 **microsoft-365**
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
@@ -1664,6 +1676,9 @@
 
 **multi-model**
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
+
+**multi-provider**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 
 **multi-repo**
 - [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
@@ -1732,6 +1747,7 @@
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
 **observability**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 
@@ -2229,6 +2245,7 @@
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 
 **security**
+- [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Claude Code npm Source Map Leak|2026-04-02-claude-code-npm-source-map-leak]]
 - [[Large Language Models as offensive security tools: autonomous 0-day discovery, exploit generation, and the emerging arms race|2026-03-31-llm-offensive-security-0days]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
