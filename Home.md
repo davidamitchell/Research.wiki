@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-04-26 | [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem\|2026-04-26-access-control-amplification-agentic-operations]] | access-control, agentic-ai, amplification, nist, apra-cps-230, dora, least-privilege, zero-trust, regulated-banking |
 | 2026-04-26 | [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?\|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]] | agentic-ai, regulatory-compliance, control-failure, access-control, data-governance, regulated-banking, nz-rbnz, pci-dss, apra-cps-230, dora, iso-42001, nist, basel-committee, operational-risk |
 | 2026-04-26 | [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?\|2026-04-26-ms-copilot-cowork]] | microsoft, copilot, cowork, enterprise, governance, shadow-it, legal |
 | 2026-04-26 | [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps\|2026-04-26-multi-ai-provider-control-planes]] | ai-governance, control-plane, multi-provider, microsoft, aws, cursor, codex, claude, finops, security, observability |
