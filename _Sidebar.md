@@ -75,6 +75,7 @@
 **agentic-ai**
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
@@ -488,6 +489,7 @@
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **citizen-development**
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
@@ -658,6 +660,9 @@
 **control-failure**
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
+**control-gate**
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
+
 **control-plane**
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 
@@ -699,6 +704,9 @@
 
 **copilot-spaces**
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
+
+**copilot-studio**
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
 **corpus**
 - [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
@@ -841,6 +849,9 @@
 **dependency-mapping**
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 
+**deployment-pipeline**
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
+
 **design-methodology**
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 
@@ -857,6 +868,9 @@
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
+
+**devops**
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
 **dia**
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
@@ -1571,6 +1585,7 @@
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
 
 **low-code**
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 
@@ -1968,6 +1983,9 @@
 **pkm**
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
+**platform-engineering**
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
+
 **platform-governance**
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
 - [[Enterprise AI use-case routing frameworks|2026-04-22-enterprise-ai-use-case-routing-frameworks]]
@@ -1995,6 +2013,9 @@
 
 **portfolio-planning**
 - [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
+
+**power-platform**
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
 **pre-training**
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
@@ -2169,6 +2190,7 @@
 **regulated-banking**
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
+- [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 
