@@ -157,6 +157,7 @@
 - [[Information synthesis: non-lossy compression, entropy, and information theory|2026-02-27-information-synthesis-entropy]]
 
 **ai-agents**
+- [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 - [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
@@ -174,6 +175,7 @@
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
 **ai-governance**
+- [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
@@ -678,6 +680,7 @@
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
 **control-plane**
+- [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 
 **control-testing**
@@ -901,6 +904,9 @@
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 - [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
 
+**distributed-systems**
+- [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
+
 **distribution**
 - [[Slack and MS Teams integration for research delivery and capture|2026-03-02-slack-msteams-research-integration]]
 
@@ -973,6 +979,7 @@
 - [[Context Compression and RAG Techniques for Organisational Knowledge|2026-03-15-context-compression-rag-enterprise-knowledge]]
 
 **enterprise-architecture**
+- [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
@@ -1051,6 +1058,9 @@
 
 **feature-flags**
 - [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
+
+**feedback-loops**
+- [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 
 **fetching**
 - [[YouTube transcript fetcher for research|2026-02-27-youtube-transcript-fetcher]]
@@ -1234,6 +1244,9 @@
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
+
+**governance-architecture**
+- [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 
 **graph-api**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
@@ -1616,6 +1629,7 @@
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
 
 **low-code**
+- [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
@@ -2043,6 +2057,9 @@
 
 **policy-enforcement**
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
+
+**policy-propagation**
+- [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 
 **portability**
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
