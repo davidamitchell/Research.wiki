@@ -8,6 +8,7 @@
 - [[Bureaucracy growth and the boomer generation hypothesis|2026-03-26-bureaucracy-growth-and-the-boomer-generation-hypothesis]]
 
 **access-control**
+- [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
 - [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
@@ -192,6 +193,7 @@
 - [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[How should Artificial Intelligence (AI) and low-code use cases be classified into risk tiers, and how should governance controls vary across those tiers?|2026-04-26-ai-lowcode-risk-tier-classification-controls]]
 - [[How should AI and low-code governance integrate with existing software development and platform engineering practices?|2026-04-26-ai-lowcode-sdlc-platform-engineering-integration]]
+- [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
@@ -855,7 +857,11 @@
 **data-access**
 - [[Where should governance enforcement points be implemented within enterprise architecture, and how should controls be applied consistently for AI and low-code systems?|2026-04-26-ai-lowcode-governance-enforcement-architecture]]
 
+**data-classification**
+- [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
+
 **data-governance**
+- [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
 **data-leakage**
@@ -1051,6 +1057,9 @@
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+
+**enterprise-data**
+- [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
 
 **enterprise-engineering**
 - [[How should AI and low-code governance integrate with existing software development and platform engineering practices?|2026-04-26-ai-lowcode-sdlc-platform-engineering-integration]]
@@ -1697,6 +1706,9 @@
 **line-2**
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 
+**lineage**
+- [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
+
 **linking**
 - [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph|2026-03-03-knowledge-linking-connected-corpus]]
 
@@ -1750,6 +1762,7 @@
 - [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[How should Artificial Intelligence (AI) and low-code use cases be classified into risk tiers, and how should governance controls vary across those tiers?|2026-04-26-ai-lowcode-risk-tier-classification-controls]]
 - [[How should AI and low-code governance integrate with existing software development and platform engineering practices?|2026-04-26-ai-lowcode-sdlc-platform-engineering-integration]]
+- [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
@@ -2396,6 +2409,7 @@
 
 **regulated-enterprise**
 - [[How should Artificial Intelligence (AI) and low-code use cases be classified into risk tiers, and how should governance controls vary across those tiers?|2026-04-26-ai-lowcode-risk-tier-classification-controls]]
+- [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
 
 **regulated-environments**
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
@@ -2580,6 +2594,9 @@
 
 **semantic-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
+
+**sensitive-data**
+- [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
 
 **serverless**
 - [[Self-hosted MCP server options: enabling mobile AI app integration|2026-03-08-self-hosted-mcp-server-options]]
