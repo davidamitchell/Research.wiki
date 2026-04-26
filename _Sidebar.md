@@ -195,6 +195,9 @@
 - [[AI Strategy Examples: Security Focus|2026-02-28-ai-strategy-security-focus]]
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 
+**ai-models**
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
+
 **ai-native**
 - [[The Software Factory: Organisational Transformation When the Cost of Quality Software Approaches Zero|2026-03-23-software-factory]]
 - [[AI amplified the coordination tax: the 5-person strike team as the structural unit of the AI era|2026-03-12-ai-team-size-strike-team-thesis]]
@@ -506,6 +509,7 @@
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
 
 **change-management**
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
 **character**
@@ -880,6 +884,9 @@
 **declarative-agent**
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
+**decommissioning**
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
+
 **deep-learning**
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
@@ -904,6 +911,9 @@
 
 **dependency-mapping**
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
+
+**deployment-controls**
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 
 **deployment-pipeline**
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
@@ -1027,6 +1037,7 @@
 **enterprise-governance**
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 - [[What are the primary failure modes in enterprise Artificial Intelligence (AI) and low-code deployments, and how can governance systems be designed to mitigate them?|2026-04-26-ai-lowcode-failure-modes-governance-mitigation]]
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 
 **enterprise-iam**
 - [[What identity and access management model is required for Artificial Intelligence (AI) agents and low-code artefacts operating within enterprise systems?|2026-04-26-ai-agent-identity-access-management-enterprise]]
@@ -1645,6 +1656,9 @@
 **life**
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
 
+**lifecycle-management**
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
+
 **line-1**
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 
@@ -1696,6 +1710,7 @@
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 - [[What are the primary failure modes in enterprise Artificial Intelligence (AI) and low-code deployments, and how can governance systems be designed to mitigate them?|2026-04-26-ai-lowcode-failure-modes-governance-mitigation]]
 - [[Where should governance enforcement points be implemented within enterprise architecture, and how should controls be applied consistently for AI and low-code systems?|2026-04-26-ai-lowcode-governance-enforcement-architecture]]
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 - [[Business-led low-code agent governance: conditions for durable value versus fragmentation in regulated environments|2026-04-24-business-led-low-code-agent-governance]]
@@ -2229,6 +2244,7 @@
 - [[SWAT technique in a fresh-context loop: reliability, drift, and the effect of web search and org RAG on blind-acceptance outcomes|2026-03-12-swat-technique-loop-fresh-context]]
 
 **prompts**
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
@@ -2429,6 +2445,9 @@
 
 **rlhf**
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
+
+**rollback**
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 
 **rory-sutherland**
 - [[Rory Sutherland's core tenets: anti-bureaucracy, customer thinking, and behavioral economics|2026-03-26-rory-sutherland-core-tenets]]
@@ -2875,6 +2894,9 @@
 **verification**
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
+
+**versioning**
+- [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 
 **vision-language**
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
