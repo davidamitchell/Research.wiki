@@ -9,6 +9,7 @@
 
 **access-control**
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
+- [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
 
@@ -76,6 +77,7 @@
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
+- [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
@@ -940,6 +942,9 @@
 **ego**
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
 
+**embedding-inference**
+- [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
+
 **embeddings**
 - [[Latent Concept Extraction from Confluence: Embeddings, Knowledge Graphs, and Epistemic Evaluation|2026-03-15-latent-concept-extraction-confluence]]
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
@@ -957,6 +962,7 @@
 - [[Invariants in Software as a Service (SaaS) Banking Software|2026-03-15-saas-banking-invariants]]
 
 **enterprise-ai**
+- [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Historical technology adoption patterns as analogues for enterprise Artificial Intelligence capability building|2026-04-22-historical-technology-adoption-enterprise-ai-capability-building]]
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
@@ -1318,6 +1324,9 @@
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 - [[Indexing and tracking method for research content|2026-02-27-indexing-and-tracking-method]]
+
+**information-architecture**
+- [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 
 **information-theory**
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
@@ -2153,6 +2162,7 @@
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
 
 **rag**
+- [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
@@ -2206,6 +2216,7 @@
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
+- [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
