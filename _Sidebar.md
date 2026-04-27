@@ -90,6 +90,7 @@
 **agentic-ai**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): canonical entity taxonomy and Confidentiality, Integrity, and Availability (CIA) classification system for determining governance intensity|2026-04-27-uelgf-entity-taxonomy-cia-classification]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): foundational definitions, formal principles, and the inseparability of governance and acceleration in the governed golden rail|2026-04-27-uelgf-foundational-definitions-principles]]
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
@@ -898,6 +899,9 @@
 **cross-repo-analysis**
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 
+**cryptographic-binding**
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
+
 **cryptography**
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
 
@@ -1077,6 +1081,7 @@
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **dikw**
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
 - [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks|2026-03-02-integrative-framework-agent-decision-making]]
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
@@ -1364,6 +1369,7 @@
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 
 **formal-specification**
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[Policy coherence as a machine-checkable prerequisite: policy-as-code, formal specification, and invariant registries for regulated financial institutions deploying agentic Artificial Intelligence (AI)|2026-04-26-policy-coherence-machine-checkable-prerequisite]]
 
 **formal-verification**
@@ -1686,8 +1692,14 @@
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
+**intent-driven-development**
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
+
 **intent-engineering**
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
+
+**intent-preservation**
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 
 **interface**
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
@@ -1897,6 +1909,7 @@
 - [[Universal Entity Lifecycle Governance Framework (UELGF): decommission lifecycle, trigger taxonomy, procedural requirements by confidentiality, integrity, and availability (CIA) tier, ghost-entity detection and remediation, and the dependency-elimination trigger as the formal connection to systems capability debt|2026-04-27-uelgf-decommission-lifecycle]]
 
 **lifecycle-governance**
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
 
@@ -2365,6 +2378,7 @@
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 
 **pbac**
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
@@ -2378,6 +2392,7 @@
 
 **pdp**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): policy architecture, Policy Administration Point, Policy Decision Point, Policy Enforcement Point, Policy Information Point component design, the 8-layer organisational context model, policy independence guarantee, scope boundary mechanism, and kill switch|2026-04-27-uelgf-policy-architecture-8-layer-context]]
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
 
@@ -2419,6 +2434,7 @@
 **pip**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): policy architecture, Policy Administration Point, Policy Decision Point, Policy Enforcement Point, Policy Information Point component design, the 8-layer organisational context model, policy independence guarantee, scope boundary mechanism, and kill switch|2026-04-27-uelgf-policy-architecture-8-layer-context]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): runtime feedback loop, signal taxonomy, automated response taxonomy, feedback closure to the rail system, and feedback closure to the systems capability debt programme as a structured demand signal|2026-04-27-uelgf-runtime-feedback-loop]]
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
 
 **pkm**
@@ -2801,6 +2817,9 @@
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 
+**ricardian-contract**
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
+
 **ricardian-contracts**
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
 
@@ -2920,6 +2939,9 @@
 
 **semantic-search**
 - [[Semantic and full-text search over the research corpus|2026-03-02-semantic-full-text-search]]
+
+**semantic-stability**
+- [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 
 **sensitive-data**
 - [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
