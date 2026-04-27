@@ -7,6 +7,9 @@
 **HR**
 - [[Bureaucracy growth and the boomer generation hypothesis|2026-03-26-bureaucracy-growth-and-the-boomer-generation-hypothesis]]
 
+**academic-publishing**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
+
 **access-control**
 - [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
@@ -277,6 +280,9 @@
 
 **ambition**
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
+
+**amendments**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 
 **amplification**
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
@@ -840,8 +846,14 @@
 **corpus-contamination**
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 
+**corrections**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
+
 **correctness**
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
+
+**corrigendum**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 
 **cost-allocation**
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
@@ -1088,6 +1100,9 @@
 **documentation**
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
 
+**doi**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
+
 **dora**
 - [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
@@ -1210,6 +1225,9 @@
 - [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
+
+**erratum**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 
 **error-bars**
 - [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations|2026-03-13-financial-forecasting-it-run-costs]]
@@ -1589,6 +1607,9 @@
 - [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
+**immutability**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
+
 **implicit-controls**
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
 
@@ -1794,6 +1815,7 @@
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **knowledge-management**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
@@ -2463,6 +2485,9 @@
 **portfolio-planning**
 - [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
 
+**post-publication**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
+
 **power-platform**
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
@@ -2645,6 +2670,9 @@
 **rebound-effect**
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
 
+**rebuttal**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
+
 **recall**
 - [[Recall competitive landscape and clone feasibility|2026-04-22-recall-competitive-landscape-and-clone-feasibility]]
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
@@ -2737,6 +2765,7 @@
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **research-methodology**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **research-prompt**
@@ -2750,6 +2779,9 @@
 
 **retention**
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
+
+**retractions**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 
 **retrieval**
 - [[Telegram bot as mobile memory capture and retrieval channel|2026-03-08-telegram-bot-memory-capture-retrieval]]
@@ -3311,6 +3343,7 @@
 - [[AI inverted the knowledge-work scarcity equation: volume is free, correctness is the scarce resource|2026-03-12-volume-vs-correctness-ai-era]]
 
 **versioning**
+- [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
 - [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 
