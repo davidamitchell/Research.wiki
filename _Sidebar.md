@@ -92,6 +92,7 @@
 - [[Universal Entity Lifecycle Governance Framework (UELGF): canonical entity taxonomy and Confidentiality, Integrity, and Availability (CIA) classification system for determining governance intensity|2026-04-27-uelgf-entity-taxonomy-cia-classification]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): foundational definitions, formal principles, and the inseparability of governance and acceleration in the governed golden rail|2026-04-27-uelgf-foundational-definitions-principles]]
 - [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
@@ -540,6 +541,9 @@
 **cannot-do-now**
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 
+**cap-theorem**
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
+
 **capability-model**
 - [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 
@@ -597,6 +601,7 @@
 
 **cia-classification**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): canonical entity taxonomy and Confidentiality, Integrity, and Availability (CIA) classification system for determining governance intensity|2026-04-27-uelgf-entity-taxonomy-cia-classification]]
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 
 **citizen-development**
@@ -741,6 +746,9 @@
 
 **consistency-checking**
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
+
+**consistency-model**
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 
 **content-addressing**
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
@@ -1096,6 +1104,7 @@
 - [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
 
 **distributed-systems**
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 
 **distribution**
@@ -1810,6 +1819,7 @@
 
 **kill-switch**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): policy architecture, Policy Administration Point, Policy Decision Point, Policy Enforcement Point, Policy Information Point component design, the 8-layer organisational context model, policy independence guarantee, scope boundary mechanism, and kill switch|2026-04-27-uelgf-policy-architecture-8-layer-context]]
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 
 **knowledge**
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
@@ -1923,6 +1933,7 @@
 
 **lifecycle-governance**
 - [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
 
@@ -2267,6 +2278,7 @@
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 
 **operational-risk**
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 - [[What are the primary failure modes in enterprise Artificial Intelligence (AI) and low-code deployments, and how can governance systems be designed to mitigate them?|2026-04-26-ai-lowcode-failure-modes-governance-mitigation]]
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
@@ -2381,6 +2393,7 @@
 
 **pap**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): policy architecture, Policy Administration Point, Policy Decision Point, Policy Enforcement Point, Policy Information Point component design, the 8-layer organisational context model, policy independence guarantee, scope boundary mechanism, and kill switch|2026-04-27-uelgf-policy-architecture-8-layer-context]]
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
 
@@ -2395,6 +2408,7 @@
 
 **pbac**
 - [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
@@ -2418,6 +2432,7 @@
 **pep**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): policy architecture, Policy Administration Point, Policy Decision Point, Policy Enforcement Point, Policy Information Point component design, the 8-layer organisational context model, policy independence guarantee, scope boundary mechanism, and kill switch|2026-04-27-uelgf-policy-architecture-8-layer-context]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): runtime feedback loop, signal taxonomy, automated response taxonomy, feedback closure to the rail system, and feedback closure to the systems capability debt programme as a structured demand signal|2026-04-27-uelgf-runtime-feedback-loop]]
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 
 **perception**
@@ -2498,6 +2513,9 @@
 
 **policy-independence**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): policy architecture, Policy Administration Point, Policy Decision Point, Policy Enforcement Point, Policy Information Point component design, the 8-layer organisational context model, policy independence guarantee, scope boundary mechanism, and kill switch|2026-04-27-uelgf-policy-architecture-8-layer-context]]
+
+**policy-invalidation**
+- [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 
 **policy-lsp**
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
