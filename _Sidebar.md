@@ -84,6 +84,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
 - [[What is the precise technical distinction between code generation and other Large Language Model outputs in terms of external verifiability, and what does this asymmetry imply for safe deployment boundaries in a regulated financial institution?|2026-04-26-llm-verifiability-asymmetry-code-world-action]]
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
@@ -512,6 +513,9 @@
 **capability-modelling**
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
 
+**capability-security**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
+
 **capacity-expansion**
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 
@@ -557,6 +561,9 @@
 
 **ci-cd**
 - [[How should AI and low-code governance integrate with existing software development and platform engineering practices?|2026-04-26-ai-lowcode-sdlc-platform-engineering-integration]]
+
+**cia-classification**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 
 **citizen-development**
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
@@ -1712,6 +1719,9 @@
 **latent-concepts**
 - [[Latent Concept Extraction from Confluence: Embeddings, Knowledge Graphs, and Epistemic Evaluation|2026-03-15-latent-concept-extraction-confluence]]
 
+**lattice-access-control**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
+
 **layer-5**
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 
@@ -1748,6 +1758,9 @@
 
 **life**
 - [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth|2026-02-28-free-energy-entropy-and-life]]
+
+**lifecycle-governance**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 
 **lifecycle-management**
 - [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
@@ -2188,11 +2201,17 @@
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
 
+**pap**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
+
 **parameter-efficient-fine-tuning**
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 
 **pattern-analysis**
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
+
+**pbac**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 
 **pca**
 - [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
@@ -2203,6 +2222,9 @@
 
 **peer-review**
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
+
+**pep**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 
 **perception**
 - [[Controlled hallucination: perception as active brain construction|2026-02-28-controlled-hallucination-perception-as-construction]]
@@ -2256,6 +2278,7 @@
 - [[Policy coherence as a machine-checkable prerequisite: policy-as-code, formal specification, and invariant registries for regulated financial institutions deploying agentic Artificial Intelligence (AI)|2026-04-26-policy-coherence-machine-checkable-prerequisite]]
 
 **policy-enforcement**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 - [[Where should governance enforcement points be implemented within enterprise architecture, and how should controls be applied consistently for AI and low-code systems?|2026-04-26-ai-lowcode-governance-enforcement-architecture]]
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
 
@@ -2373,6 +2396,9 @@
 
 **proof-engineering**
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
+
+**proportionality**
+- [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 
 **provenance**
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
