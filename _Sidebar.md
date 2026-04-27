@@ -213,6 +213,7 @@
 
 **ai-governance**
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
+- [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
 - [[What are the primary failure modes in enterprise Artificial Intelligence (AI) and low-code deployments, and how can governance systems be designed to mitigate them?|2026-04-26-ai-lowcode-failure-modes-governance-mitigation]]
 - [[Where should governance enforcement points be implemented within enterprise architecture, and how should controls be applied consistently for AI and low-code systems?|2026-04-26-ai-lowcode-governance-enforcement-architecture]]
 - [[What observability and telemetry model is required to govern Artificial Intelligence (AI) and low-code systems at scale?|2026-04-26-ai-lowcode-observability-telemetry-governance]]
@@ -573,6 +574,9 @@
 **causal-reasoning**
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
 - [[What is Yann LeCun's complete argument against Large Language Models as a path to autonomous machine intelligence, and what is the precise technical basis for each claim?|2026-04-26-lecun-llm-critique-primary-sources]]
+
+**centralised-governance**
+- [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
 
 **chalmers**
 - [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
@@ -1032,6 +1036,9 @@
 - [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 - [[GitHub wiki for research content: approach and tooling|2026-03-01-github-wiki-research-content]]
 
+**delivery-performance**
+- [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
+
 **delivery-pipeline**
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
 
@@ -1077,6 +1084,9 @@
 
 **devcontainer**
 - [[Environment setup consistency: what each agent sees when it starts work in this repo and how to make it consistent|2026-03-28-environment-setup-consistency]]
+
+**developer-friction**
+- [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
 
 **developer-productivity**
 - [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
@@ -1151,6 +1161,9 @@
 **dynatrace**
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 
+**economic-model**
+- [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
+
 **economics**
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 - [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
@@ -1207,6 +1220,7 @@
 - [[How should AI and low-code governance integrate with existing software development and platform engineering practices?|2026-04-26-ai-lowcode-sdlc-platform-engineering-integration]]
 
 **enterprise-governance**
+- [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 - [[What are the primary failure modes in enterprise Artificial Intelligence (AI) and low-code deployments, and how can governance systems be designed to mitigate them?|2026-04-26-ai-lowcode-failure-modes-governance-mitigation]]
 - [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
@@ -1314,6 +1328,9 @@
 
 **feature-flags**
 - [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
+
+**federated-governance**
+- [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
 
 **feedback-loops**
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
@@ -1527,6 +1544,9 @@
 **governance-architecture**
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
+
+**governance-cost**
+- [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
 
 **governance-decay**
 - [[Universal policy synchronisation and integrity: ensuring the Policy Decision Point (PDP) evaluates governed assets against logically identical policy across all lifecycle phases|2026-04-27-pdp-universal-policy-synchronisation-integrity]]
@@ -2008,6 +2028,7 @@
 - [[Universal Entity Lifecycle Governance Framework (UELGF): governed golden rail specifications: generative scaffold, persona-adapted interfaces, citizen development rails, and deviation handling|2026-04-27-uelgf-governed-golden-rails]]
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 - [[What identity and access management model is required for Artificial Intelligence (AI) agents and low-code artefacts operating within enterprise systems?|2026-04-26-ai-agent-identity-access-management-enterprise]]
+- [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 - [[What are the primary failure modes in enterprise Artificial Intelligence (AI) and low-code deployments, and how can governance systems be designed to mitigate them?|2026-04-26-ai-lowcode-failure-modes-governance-mitigation]]
 - [[Where should governance enforcement points be implemented within enterprise architecture, and how should controls be applied consistently for AI and low-code systems?|2026-04-26-ai-lowcode-governance-enforcement-architecture]]
