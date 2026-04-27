@@ -194,6 +194,7 @@
 - [[How should Artificial Intelligence (AI) and low-code use cases be classified into risk tiers, and how should governance controls vary across those tiers?|2026-04-26-ai-lowcode-risk-tier-classification-controls]]
 - [[How should AI and low-code governance integrate with existing software development and platform engineering practices?|2026-04-26-ai-lowcode-sdlc-platform-engineering-integration]]
 - [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
+- [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
@@ -377,6 +378,9 @@
 
 **automated-enforcement**
 - [[Policy coherence as a machine-checkable prerequisite: policy-as-code, formal specification, and invariant registries for regulated financial institutions deploying agentic Artificial Intelligence (AI)|2026-04-26-policy-coherence-machine-checkable-prerequisite]]
+
+**automated-workflows**
+- [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 
 **automation**
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
@@ -1071,6 +1075,7 @@
 - [[What observability and telemetry model is required to govern Artificial Intelligence (AI) and low-code systems at scale?|2026-04-26-ai-lowcode-observability-telemetry-governance]]
 - [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[How should Artificial Intelligence (AI) and low-code use cases be classified into risk tiers, and how should governance controls vary across those tiers?|2026-04-26-ai-lowcode-risk-tier-classification-controls]]
+- [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 
 **enterprise-iam**
 - [[What identity and access management model is required for Artificial Intelligence (AI) agents and low-code artefacts operating within enterprise systems?|2026-04-26-ai-agent-identity-access-management-enterprise]]
@@ -1102,6 +1107,7 @@
 
 **escalation**
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
+- [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 
 **eu-ai-act**
 - [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
@@ -1421,8 +1427,14 @@
 **human-ai-collaboration**
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
+**human-in-the-loop**
+- [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
+
 **human-nature**
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
+
+**human-oversight**
+- [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 
 **iac**
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
@@ -1532,6 +1544,9 @@
 **interoception**
 - [[Interoception and the predictive self: selfhood as bodily inference|2026-02-28-interoception-and-the-predictive-self]]
 - [[Reality Is A Controlled Hallucination — Anil Seth (Essentia Foundation): concept extraction and synthesis|2026-02-28-youtube-video-HYUoS0GkGCs-concepts]]
+
+**intervention**
+- [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 
 **interventions**
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
@@ -2125,6 +2140,9 @@
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
 - [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
+
+**override**
+- [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 
 **owasp**
 - [[Prompt injection threat landscape: exploits, defences, and active research in agentic artificial intelligence (AI) systems|2026-03-15-prompt-injection-threat-landscape]]
