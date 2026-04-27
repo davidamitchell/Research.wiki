@@ -10,6 +10,7 @@
 **access-control**
 - [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 - [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
@@ -94,6 +95,7 @@
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 - [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Policy coherence as a machine-checkable prerequisite: policy-as-code, formal specification, and invariant registries for regulated financial institutions deploying agentic Artificial Intelligence (AI)|2026-04-26-policy-coherence-machine-checkable-prerequisite]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
@@ -1012,6 +1014,9 @@
 **dependency-mapping**
 - [[Dependency Mapping Across .NET Codebases, Terraform, Dynatrace, Confluence, Log Aggregation, and the Configuration and Service Data Model (CSDM)|2026-03-21-dependency-mapping-dotnet-terraform-dynatrace]]
 
+**dependency-ordering**
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
+
 **deployment-boundary**
 - [[What is the precise technical distinction between code generation and other Large Language Model outputs in terms of external verifiability, and what does this asymmetry imply for safe deployment boundaries in a regulated financial institution?|2026-04-26-llm-verifiability-asymmetry-code-world-action]]
 
@@ -1020,6 +1025,7 @@
 
 **deployment-pipeline**
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 
 **design-methodology**
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
@@ -1336,6 +1342,9 @@
 
 **foundation-models**
 - [[TimesFM and the Landscape of Time-Series Foundation Models|2026-04-01-timesfm-time-series-foundation-models]]
+
+**foundational-conditions**
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 
 **framework-design**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): foundational definitions, formal principles, and the inseparability of governance and acceleration in the governed golden rail|2026-04-27-uelgf-foundational-definitions-principles]]
@@ -2197,6 +2206,7 @@
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 - [[What are the primary failure modes in enterprise Artificial Intelligence (AI) and low-code deployments, and how can governance systems be designed to mitigate them?|2026-04-26-ai-lowcode-failure-modes-governance-mitigation]]
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
@@ -2404,6 +2414,7 @@
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
 
 **policy-coherence**
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 - [[Policy coherence as a machine-checkable prerequisite: policy-as-code, formal specification, and invariant registries for regulated financial institutions deploying agentic Artificial Intelligence (AI)|2026-04-26-policy-coherence-machine-checkable-prerequisite]]
 
 **policy-enforcement**
@@ -2577,6 +2588,7 @@
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 
 **rag**
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 - [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 - [[Application Programming Interface (API) Context Hubs, Retrieval-Augmented Generation, and the Model Context Protocol: How Agents Discover and Use APIs|2026-03-18-api-context-hubs-rag-mcp]]
@@ -2642,6 +2654,7 @@
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 - [[Permission-safe Retrieval-Augmented Generation (RAG) in enterprise information architectures: technical constraints, architectural options, and failure modes at scale|2026-04-26-permission-safe-rag-enterprise-information-architecture]]
 - [[Policy coherence as a machine-checkable prerequisite: policy-as-code, formal specification, and invariant registries for regulated financial institutions deploying agentic Artificial Intelligence (AI)|2026-04-26-policy-coherence-machine-checkable-prerequisite]]
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
@@ -2669,6 +2682,7 @@
 
 **regulatory-compliance**
 - [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
 **reinforcement-learning**
@@ -3036,6 +3050,7 @@
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 
 **synthesis**
+- [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 - [[Explore to exploit: the synthesis step that makes exploitation pay off|2026-03-18-explore-to-exploit-synthesis-gap]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
