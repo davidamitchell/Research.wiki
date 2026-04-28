@@ -462,6 +462,12 @@
 **aws-bedrock**
 - [[Systems capability debt as the root cause of citizen development: empirical evidence and effective governance architectures|2026-04-26-systems-capability-debt-citizen-development-empirical-evidence]]
 
+**aws-codebuild**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
+
+**aws-codedeploy**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
+
 **azure**
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
@@ -623,6 +629,7 @@
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
 **ci-cd**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 - [[How should AI and low-code governance integrate with existing software development and platform engineering practices?|2026-04-26-ai-lowcode-sdlc-platform-engineering-integration]]
 
 **cia-classification**
@@ -631,6 +638,7 @@
 - [[Policy Administration Point (PAP) dynamic policy profiling and proportionality: mapping asset metadata to a lifecycle-aware Policy Enforcement Point (PEP) topology scaled by inherent risk|2026-04-27-pap-dynamic-policy-profiling-proportionality]]
 
 **citizen-development**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): canonical entity taxonomy and Confidentiality, Integrity, and Availability (CIA) classification system for determining governance intensity|2026-04-27-uelgf-entity-taxonomy-cia-classification]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): foundational definitions, formal principles, and the inseparability of governance and acceleration in the governed golden rail|2026-04-27-uelgf-foundational-definitions-principles]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): governed golden rail specifications: generative scaffold, persona-adapted interfaces, citizen development rails, and deviation handling|2026-04-27-uelgf-governed-golden-rails]]
@@ -884,6 +892,7 @@
 - [[Multi-agent repo setup: best practices for configuring a repository to be worked on by Claude (iOS and GitHub Issues) and Copilot (Spaces and GitHub Issues)|2026-03-29-multi-agent-repo-setup]]
 
 **copilot-studio**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
 **corpus**
@@ -1105,6 +1114,7 @@
 - [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 
 **deployment-pipeline**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 - [[Dependency ordering of foundational conditions for safe agentic Artificial Intelligence (AI) deployment: the prerequisite graph and the regulatory consequence of deploying at any layer before the layer below it is satisfied|2026-04-26-agentic-ai-foundational-conditions-dependency-ordering]]
 
@@ -1568,6 +1578,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[Enterprise data stack value-distribution frameworks: what frameworks - including the seven-layer stack and Software Repricing Matrix discussed in the April 2026 ServiceNow investment analysis - are most useful for understanding where durable value accumulates in enterprise technology stacks, especially at the governance layer?|2026-04-27-enterprise-stack-value-distribution-governance-frameworks]]
 - [[Governance-as-moat thesis and prior research implications: how does the argument that governance is the durable value layer in Artificial Intelligence (AI)-augmented enterprise stacks validate, challenge, or extend the AI governance architecture frameworks developed in the prior research programme?|2026-04-27-governance-moat-prior-research-implications]]
@@ -1661,6 +1672,9 @@
 
 **hard-problem**
 - [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
+
+**harness**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 
 **headcount**
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
@@ -1890,6 +1904,9 @@
 - [[ServiceNow Process Mapping: Maintainable Process Documentation in SNOW|2026-03-08-servicenow-process-mapping]]
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 - [[ServiceNow CSDM: Practical Data Modelling Across ITSM, APM, SPM, IRM, and FSO|2026-03-08-servicenow-csdm-data-modelling]]
+
+**jenkins**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 
 **jepa**
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
@@ -2432,6 +2449,7 @@
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **orchestration**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 - [[Where should governance enforcement points be implemented within enterprise architecture, and how should controls be applied consistently for AI and low-code systems?|2026-04-26-ai-lowcode-governance-enforcement-architecture]]
 - [[Agent orchestration patterns: lessons from Anvil, Max, and Burke Holland's multi-model orchestration gist|2026-03-23-agent-orchestration-anvil-max]]
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
@@ -2596,6 +2614,9 @@
 - [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
 
+**pipeline-platforms**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
+
 **pkm**
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
@@ -2676,6 +2697,7 @@
 - [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 
 **power-platform**
+- [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
 **pre-training**
