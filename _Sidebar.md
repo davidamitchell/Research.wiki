@@ -114,6 +114,9 @@
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
+**agentic-artificial-intelligence**
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
+
 **agentic-coding**
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
@@ -511,6 +514,7 @@
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 
 **benchmarking**
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 
 **benchmarks**
@@ -835,6 +839,9 @@
 **continuous-evaluation**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): runtime feedback loop, signal taxonomy, automated response taxonomy, feedback closure to the rail system, and feedback closure to the systems capability debt programme as a structured demand signal|2026-04-27-uelgf-runtime-feedback-loop]]
 
+**continuous-integration-continuous-delivery**
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
+
 **contracts**
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
 
@@ -893,6 +900,7 @@
 
 **copilot-studio**
 - [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
 **corpus**
@@ -1330,11 +1338,15 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
+
+**evaluations**
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
 
 **eventing**
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
@@ -1989,6 +2001,9 @@
 **large-language-model**
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 
+**large-language-model-as-judge**
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
+
 **large-language-model-proxy**
 - [[Shopify's Artificial Intelligence (AI) strategy after the Red Queen memo: selection pressure, talent-market effects, and copycat outcomes|2026-04-18-shopify-ai-strategy-red-queen-memo]]
 
@@ -2614,6 +2629,9 @@
 - [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
 
+**pipeline**
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
+
 **pipeline-platforms**
 - [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 
@@ -2836,6 +2854,9 @@
 
 **quality-gate**
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
+
+**quality-gates**
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
 
 **quint**
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
@@ -3566,6 +3587,9 @@
 **ux**
 - [[Interface and delivery: how to surface research outputs|2026-02-27-interface-and-delivery]]
 - [[Inbox folder pattern: frictionless capture without forced structure|2026-03-08-inbox-folder-capture-triage-pattern]]
+
+**validation**
+- [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
 
 **value-creation**
 - [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
