@@ -22,6 +22,7 @@
 - [[What identity and access management model is required for Artificial Intelligence (AI) agents and low-code artefacts operating within enterprise systems?|2026-04-26-ai-agent-identity-access-management-enterprise]]
 
 **accountability**
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 
 **actions**
@@ -89,6 +90,7 @@
 
 **agentic-ai**
 - [[Universal Entity Lifecycle Governance Framework (UELGF) extension: agentic Artificial Intelligence (AI)-specific risks and runtime monitoring for non-deterministic behaviour|2026-04-28-uelgf-agentic-ai-specific-risks-runtime-monitoring]]
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[Governance-as-moat thesis and prior research implications: how does the argument that governance is the durable value layer in Artificial Intelligence (AI)-augmented enterprise stacks validate, challenge, or extend the AI governance architecture frameworks developed in the prior research programme?|2026-04-27-governance-moat-prior-research-implications]]
 - [[ServiceNow workflow orchestration and agentic Artificial Intelligence (AI) roadmap: what does ServiceNow currently provide for AI agent orchestration and governance, and what does their public roadmap indicate about future agentic AI capabilities?|2026-04-27-servicenow-orchestration-agentic-ai-roadmap]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): canonical entity taxonomy and Confidentiality, Integrity, and Availability (CIA) classification system for determining governance intensity|2026-04-27-uelgf-entity-taxonomy-cia-classification]]
@@ -525,6 +527,7 @@
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
 
 **board-risk**
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): complete framework synthesis, formal specification suitable for adoption as an organisational standard in a regulated financial institution and presentation to a board risk committee|2026-04-27-uelgf-synthesis-complete-framework]]
 
 **bot**
@@ -1304,10 +1307,12 @@
 - [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations|2026-03-13-financial-forecasting-it-run-costs]]
 
 **escalation**
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[How should decision rights, accountability, and liability be structured for Artificial Intelligence (AI) systems and low-code applications in enterprise environments?|2026-04-26-ai-lowcode-decision-rights-accountability-liability]]
 - [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 
 **eu-ai-act**
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
@@ -1560,6 +1565,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[Enterprise data stack value-distribution frameworks: what frameworks - including the seven-layer stack and Software Repricing Matrix discussed in the April 2026 ServiceNow investment analysis - are most useful for understanding where durable value accumulates in enterprise technology stacks, especially at the governance layer?|2026-04-27-enterprise-stack-value-distribution-governance-frameworks]]
 - [[Governance-as-moat thesis and prior research implications: how does the argument that governance is the durable value layer in Artificial Intelligence (AI)-augmented enterprise stacks validate, challenge, or extend the AI governance architecture frameworks developed in the prior research programme?|2026-04-27-governance-moat-prior-research-implications]]
 - [[ServiceNow workflow orchestration and agentic Artificial Intelligence (AI) roadmap: what does ServiceNow currently provide for AI agent orchestration and governance, and what does their public roadmap indicate about future agentic AI capabilities?|2026-04-27-servicenow-orchestration-agentic-ai-roadmap]]
@@ -1684,7 +1690,11 @@
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 
 **human-oversight**
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
+
+**human-owner**
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 
 **iac**
 - [[Adaptive Policy-Based Authorization (APBA): compliance alignment with National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53 and International Organization for Standardization (ISO) / International Electrotechnical Commission (IEC) 27001, and impact on Policy as Code (PaC) and Artificial Intelligence (AI)-generated authorization code|2026-03-16-adaptive-policy-authorization-compliance]]
@@ -2367,6 +2377,9 @@
 - [[ChatGPT Actions and custom GPTs: external memory integration options|2026-03-08-chatgpt-actions-memory-integration]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
 
+**openai-practices**
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
+
 **opencode**
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
 - [[AI coding harnesses: agent execution model, memory, and context management across commercial and OSS tools|2026-03-08-ai-coding-harnesses-agent-philosophy]]
@@ -2857,6 +2870,7 @@
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 
 **regulated-banking**
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): decommission lifecycle, trigger taxonomy, procedural requirements by confidentiality, integrity, and availability (CIA) tier, ghost-entity detection and remediation, and the dependency-elimination trigger as the formal connection to systems capability debt|2026-04-27-uelgf-decommission-lifecycle]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): canonical entity taxonomy and Confidentiality, Integrity, and Availability (CIA) classification system for determining governance intensity|2026-04-27-uelgf-entity-taxonomy-cia-classification]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): foundational definitions, formal principles, and the inseparability of governance and acceleration in the governed golden rail|2026-04-27-uelgf-foundational-definitions-principles]]
@@ -3487,6 +3501,7 @@
 
 **uelgf**
 - [[Universal Entity Lifecycle Governance Framework (UELGF) extension: agentic Artificial Intelligence (AI)-specific risks and runtime monitoring for non-deterministic behaviour|2026-04-28-uelgf-agentic-ai-specific-risks-runtime-monitoring]]
+- [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
 - [[Governance-as-moat thesis and prior research implications: how does the argument that governance is the durable value layer in Artificial Intelligence (AI)-augmented enterprise stacks validate, challenge, or extend the AI governance architecture frameworks developed in the prior research programme?|2026-04-27-governance-moat-prior-research-implications]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): decommission lifecycle, trigger taxonomy, procedural requirements by confidentiality, integrity, and availability (CIA) tier, ghost-entity detection and remediation, and the dependency-elimination trigger as the formal connection to systems capability debt|2026-04-27-uelgf-decommission-lifecycle]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): canonical entity taxonomy and Confidentiality, Integrity, and Availability (CIA) classification system for determining governance intensity|2026-04-27-uelgf-entity-taxonomy-cia-classification]]
