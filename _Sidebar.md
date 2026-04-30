@@ -81,6 +81,7 @@
 
 **agentic-ai**
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
+- [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
 - [[Is knowledge scaffolding an established concept within context engineering for Large Language Models and AI agents, and how is it defined and implemented?|2026-04-29-knowledge-scaffolding-context-engineering]]
 - [[Which software categories face declining demand versus increasing demand as Artificial Intelligence (AI) coding agents make custom software generation cheap?|2026-04-28-software-demand-shift-ai-coding-era]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF) extension: agentic Artificial Intelligence (AI)-specific risks and runtime monitoring for non-deterministic behaviour|2026-04-28-uelgf-agentic-ai-specific-risks-runtime-monitoring]]
@@ -163,6 +164,7 @@
 **agentic-coding**
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
+- [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
 - [[Which software categories face declining demand versus increasing demand as Artificial Intelligence (AI) coding agents make custom software generation cheap?|2026-04-28-software-demand-shift-ai-coding-era]]
 - [[What is the strongest evidence-based argument that investing in software engineering capability rather than citizen development tooling is simultaneously the correct response to systems capability debt and the correct way to capture genuine Large Language Model value in a regulated financial institution?|2026-04-26-software-engineering-investment-case-llm]]
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
@@ -1319,6 +1321,7 @@
 **evaluation**
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
+- [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
 - [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
@@ -2064,6 +2067,7 @@
 **llm**
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
+- [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
 - [[Is knowledge scaffolding an established concept within context engineering for Large Language Models and AI agents, and how is it defined and implemented?|2026-04-29-knowledge-scaffolding-context-engineering]]
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
 - [[What is Yann LeCun's complete argument against Large Language Models as a path to autonomous machine intelligence, and what is the precise technical basis for each claim?|2026-04-26-lecun-llm-critique-primary-sources]]
@@ -3229,6 +3233,7 @@
 **software-engineering**
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
+- [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
 - [[What is the strongest evidence-based argument that investing in software engineering capability rather than citizen development tooling is simultaneously the correct response to systems capability debt and the correct way to capture genuine Large Language Model value in a regulated financial institution?|2026-04-26-software-engineering-investment-case-llm]]
 - [[Coding AI Agent Skills Survey: Existing Vendor and OSS Prompt Libraries for Software Engineering Domains|2026-03-22-coding-ai-agent-skills-survey]]
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
@@ -3392,6 +3397,7 @@
 - [[ServiceNow Platform Strategy: Holistic Integration of CSDM, Modules, Process, and AI|2026-03-08-servicenow-platform-strategy]]
 
 **tdd**
+- [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
@@ -3639,6 +3645,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
 - [[Is knowledge scaffolding an established concept within context engineering for Large Language Models and AI agents, and how is it defined and implemented?|2026-04-29-knowledge-scaffolding-context-engineering]]
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
 - [[oh-my-codex and AI Agent Workflow Patterns: What Can We Leverage?|2026-04-03-oh-my-codex-patterns]]
