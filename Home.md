@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-01 08:17:39+00:00 | [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?\|2026-05-01-appropriate-task-selection-coding-agents]] | agentic-ai, agentic-coding, software-engineering, governance, llm, evaluation |
 | 2026-05-01 06:58:37+00:00 | [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?\|2026-05-01-ai-coding-harness-quality-benchmarks]] | agentic-coding, evaluation, benchmarks, agentic-ai, llm, agent-tooling, developer-tooling |
 | 2026-05-01 04:16:09+00:00 | [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?\|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]] | agentic-ai, ai-strategy, organisational-design, strategy |
 | 2026-04-30 20:31:45+00:00 | [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?\|2026-04-30-ai-code-entropy-quality-metrics]] | agentic-coding, software-engineering, technical-debt, evaluation, llm |
