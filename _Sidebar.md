@@ -75,6 +75,7 @@
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 
 **agent-tooling**
+- [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
 - [[Claude Code on the web: private submodule credential access and git submodule init mechanism|2026-03-29-claude-code-web-submodule-credential]]
@@ -82,6 +83,7 @@
 
 **agentic-ai**
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
+- [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
@@ -176,6 +178,7 @@
 
 **agentic-coding**
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
+- [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
@@ -2123,6 +2126,7 @@
 
 **llm**
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
+- [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
@@ -3732,6 +3736,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
 - [[Grill-Me technique: iterative structured interviewing for human and Artificial Intelligence (AI) alignment in code generation|2026-04-30-grill-me-ai-alignment-shared-design]]
 - [[Ubiquitous Language in Artificial Intelligence (AI)-augmented development: domain glossaries, naming consistency, and long-term codebase coherence|2026-04-30-ubiquitous-language-ai-code-consistency]]
