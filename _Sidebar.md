@@ -75,11 +75,13 @@
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 
 **agent-tooling**
+- [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
 - [[Claude Code on the web: private submodule credential access and git submodule init mechanism|2026-03-29-claude-code-web-submodule-credential]]
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
 - [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
@@ -171,6 +173,7 @@
 - [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
 
 **agentic-coding**
+- [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
 - [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
@@ -516,6 +519,7 @@
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 
 **benchmarks**
+- [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[What maturity model best describes the evolution of governance capabilities for Artificial Intelligence (AI) and low-code in enterprises?|2026-04-26-ai-lowcode-governance-maturity-model]]
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
@@ -1145,6 +1149,7 @@
 - [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
 
 **developer-tooling**
+- [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
 - [[Guiding Headless Agents via LSP-Like Mechanisms for Org Policy Conformance|2026-03-01-agent-lsp-policy-enforcement]]
@@ -1343,6 +1348,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
 - [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
@@ -2107,6 +2113,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
 - [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
