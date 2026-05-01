@@ -86,6 +86,7 @@
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[How do errors compound in Artificial Intelligence (AI)-agent-heavy codebases, and what review strategies can manage this risk?|2026-05-01-compound-error-accumulation-ai-codebases]]
 - [[What is the evidence for human oversight as an effective quality gate in Artificial Intelligence (AI)-assisted software development?|2026-05-01-human-oversight-ai-software-development]]
+- [[What strategies are effective for open-source software maintainers dealing with Artificial Intelligence (AI)-generated low-quality contributions at scale?|2026-05-01-oss-sustainability-ai-generated-contributions]]
 - [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]]
 - [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases|2026-04-30-deep-modules-ai-augmented-codebases]]
@@ -1632,6 +1633,7 @@
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
 - [[How do errors compound in Artificial Intelligence (AI)-agent-heavy codebases, and what review strategies can manage this risk?|2026-05-01-compound-error-accumulation-ai-codebases]]
 - [[What is the evidence for human oversight as an effective quality gate in Artificial Intelligence (AI)-assisted software development?|2026-05-01-human-oversight-ai-software-development]]
+- [[What strategies are effective for open-source software maintainers dealing with Artificial Intelligence (AI)-generated low-quality contributions at scale?|2026-05-01-oss-sustainability-ai-generated-contributions]]
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[Anthropic Claude Teams or Enterprise vs Microsoft 365 Copilot Cowork: capability, pricing, experience, guardrails, and enterprise risk comparison|2026-04-30-claude-vs-m365-copilot-cowork-comparison]]
 - [[Human cognitive bias toward Artificial Intelligence (AI) correctness and explainability: automation bias, Reinforcement Learning from Human Feedback (RLHF) sycophancy, and mechanistic interpretability limits|2026-04-30-human-bias-ai-trust-rlhf-sycophancy]]
@@ -2482,6 +2484,9 @@
 
 **open-policy-agent**
 - [[Policy coherence as a machine-checkable prerequisite: policy-as-code, formal specification, and invariant registries for regulated financial institutions deploying agentic Artificial Intelligence (AI)|2026-04-26-policy-coherence-machine-checkable-prerequisite]]
+
+**open-source**
+- [[What strategies are effective for open-source software maintainers dealing with Artificial Intelligence (AI)-generated low-quality contributions at scale?|2026-05-01-oss-sustainability-ai-generated-contributions]]
 
 **openai**
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
@@ -3748,6 +3753,7 @@
 
 **workflow**
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
+- [[What strategies are effective for open-source software maintainers dealing with Artificial Intelligence (AI)-generated low-quality contributions at scale?|2026-05-01-oss-sustainability-ai-generated-contributions]]
 - [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
 - [[Grill-Me technique: iterative structured interviewing for human and Artificial Intelligence (AI) alignment in code generation|2026-04-30-grill-me-ai-alignment-shared-design]]
 - [[Ubiquitous Language in Artificial Intelligence (AI)-augmented development: domain glossaries, naming consistency, and long-term codebase coherence|2026-04-30-ubiquitous-language-ai-code-consistency]]
