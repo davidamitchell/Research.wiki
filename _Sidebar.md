@@ -92,6 +92,7 @@
 - [[Ubiquitous Language in Artificial Intelligence (AI)-augmented development: domain glossaries, naming consistency, and long-term codebase coherence|2026-04-30-ubiquitous-language-ai-code-consistency]]
 - [[Anthropic Claude Teams or Enterprise vs Microsoft 365 Copilot Cowork: capability, pricing, experience, guardrails, and enterprise risk comparison|2026-04-30-claude-vs-m365-copilot-cowork-comparison]]
 - [[Human cognitive bias toward Artificial Intelligence (AI) correctness and explainability: automation bias, Reinforcement Learning from Human Feedback (RLHF) sycophancy, and mechanistic interpretability limits|2026-04-30-human-bias-ai-trust-rlhf-sycophancy]]
+- [[The orthogonality thesis in Artificial Intelligence (AI) alignment: intelligence, goals, and the limits of interpretability|2026-04-30-orthogonality-thesis-ai-alignment-interpretability]]
 - [[Explainable Artificial Intelligence (XAI): current research state, leading institutions, and regulatory intersection in heavily regulated industries|2026-04-30-explainable-ai-xai-regulation-governance]]
 - [[Is knowledge scaffolding an established concept within context engineering for Large Language Models and AI agents, and how is it defined and implemented?|2026-04-29-knowledge-scaffolding-context-engineering]]
 - [[Which software categories face declining demand versus increasing demand as Artificial Intelligence (AI) coding agents make custom software generation cheap?|2026-04-28-software-demand-shift-ai-coding-era]]
@@ -252,6 +253,7 @@
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
 **ai-safety**
+- [[The orthogonality thesis in Artificial Intelligence (AI) alignment: intelligence, goals, and the limits of interpretability|2026-04-30-orthogonality-thesis-ai-alignment-interpretability]]
 - [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
 
 **ai-strategy**
@@ -284,6 +286,7 @@
 
 **alignment**
 - [[Human cognitive bias toward Artificial Intelligence (AI) correctness and explainability: automation bias, Reinforcement Learning from Human Feedback (RLHF) sycophancy, and mechanistic interpretability limits|2026-04-30-human-bias-ai-trust-rlhf-sycophancy]]
+- [[The orthogonality thesis in Artificial Intelligence (AI) alignment: intelligence, goals, and the limits of interpretability|2026-04-30-orthogonality-thesis-ai-alignment-interpretability]]
 - [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
 - [[Failure mode taxonomy: empirical frequency, causal mechanisms, detection signals, and cascade patterns in production agentic systems|2026-03-12-failure-mode-taxonomy-expansion]]
@@ -1381,6 +1384,7 @@
 **explainability**
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[Human cognitive bias toward Artificial Intelligence (AI) correctness and explainability: automation bias, Reinforcement Learning from Human Feedback (RLHF) sycophancy, and mechanistic interpretability limits|2026-04-30-human-bias-ai-trust-rlhf-sycophancy]]
+- [[The orthogonality thesis in Artificial Intelligence (AI) alignment: intelligence, goals, and the limits of interpretability|2026-04-30-orthogonality-thesis-ai-alignment-interpretability]]
 
 **exploit-explore**
 - [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning|2026-02-28-exploit-explore-ai-portfolio-framework]]
@@ -1617,6 +1621,7 @@
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[Anthropic Claude Teams or Enterprise vs Microsoft 365 Copilot Cowork: capability, pricing, experience, guardrails, and enterprise risk comparison|2026-04-30-claude-vs-m365-copilot-cowork-comparison]]
 - [[Human cognitive bias toward Artificial Intelligence (AI) correctness and explainability: automation bias, Reinforcement Learning from Human Feedback (RLHF) sycophancy, and mechanistic interpretability limits|2026-04-30-human-bias-ai-trust-rlhf-sycophancy]]
+- [[The orthogonality thesis in Artificial Intelligence (AI) alignment: intelligence, goals, and the limits of interpretability|2026-04-30-orthogonality-thesis-ai-alignment-interpretability]]
 - [[Explainable Artificial Intelligence (XAI): current research state, leading institutions, and regulatory intersection in heavily regulated industries|2026-04-30-explainable-ai-xai-regulation-governance]]
 - [[Alternative Continuous Integration and Continuous Delivery pipeline platforms for governing agents built with Microsoft Copilot Studio: Harness, Amazon Web Services CodeBuild and CodeDeploy, and Jenkins|2026-04-28-alternative-pipeline-platforms-copilot-studio-agents]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF) extension: human oversight and accountability layer, named owners, escalation paths, and accountability alignment with emerging agentic Artificial Intelligence (AI) governance standards|2026-04-28-uelgf-human-oversight-accountability-layer]]
@@ -2124,6 +2129,7 @@
 - [[Ubiquitous Language in Artificial Intelligence (AI)-augmented development: domain glossaries, naming consistency, and long-term codebase coherence|2026-04-30-ubiquitous-language-ai-code-consistency]]
 - [[Anthropic Claude Teams or Enterprise vs Microsoft 365 Copilot Cowork: capability, pricing, experience, guardrails, and enterprise risk comparison|2026-04-30-claude-vs-m365-copilot-cowork-comparison]]
 - [[Human cognitive bias toward Artificial Intelligence (AI) correctness and explainability: automation bias, Reinforcement Learning from Human Feedback (RLHF) sycophancy, and mechanistic interpretability limits|2026-04-30-human-bias-ai-trust-rlhf-sycophancy]]
+- [[The orthogonality thesis in Artificial Intelligence (AI) alignment: intelligence, goals, and the limits of interpretability|2026-04-30-orthogonality-thesis-ai-alignment-interpretability]]
 - [[Is knowledge scaffolding an established concept within context engineering for Large Language Models and AI agents, and how is it defined and implemented?|2026-04-29-knowledge-scaffolding-context-engineering]]
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
 - [[What is Yann LeCun's complete argument against Large Language Models as a path to autonomous machine intelligence, and what is the precise technical basis for each claim?|2026-04-26-lecun-llm-critique-primary-sources]]
@@ -2244,6 +2250,7 @@
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
 
 **mechanistic-interpretability**
+- [[The orthogonality thesis in Artificial Intelligence (AI) alignment: intelligence, goals, and the limits of interpretability|2026-04-30-orthogonality-thesis-ai-alignment-interpretability]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
 - [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering|2026-03-05-h-neurons-synthesis]]
