@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-01 04:16:09+00:00 | [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?\|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]] | agentic-ai, ai-strategy, organisational-design, strategy |
 | 2026-04-30 20:31:45+00:00 | [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?\|2026-04-30-ai-code-entropy-quality-metrics]] | agentic-coding, software-engineering, technical-debt, evaluation, llm |
 | 2026-04-30 20:31:45+00:00 | [[Deep modules in AI-augmented development: interface design, contract-first delegation, and architectural rescue of AI-generated codebases\|2026-04-30-deep-modules-ai-augmented-codebases]] | agentic-coding, software-engineering, llm, evaluation, agentic-ai |
 | 2026-04-30 20:31:45+00:00 | [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices\|2026-04-30-fundamentals-first-vs-specs-to-code]] | agentic-coding, software-engineering, tdd, evaluation, agentic-ai, llm, workflow |
