@@ -89,6 +89,7 @@
 - [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
 - [[What systematic review methodologies and Artificial Intelligence (AI)-assisted synthesis tool architectures are most appropriate for cross-item synthesis of a growing file-based research corpus, and what design prevents hallucination and claim conflation across source items?|2026-05-02-systematic-review-methodology-ai-synthesis]]
 - [[What security capabilities are required in an enterprise Artificial Intelligence (AI) system to address prompt injection, Retrieval-Augmented Generation (RAG)-based attacks, model supply chain compromise, and data exfiltration beyond basic Application Programming Interface (API) access controls and audit logging?|2026-05-02-ai-security-threat-model-prompt-injection-rag-supply-chain]]
+- [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 - [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
@@ -246,6 +247,7 @@
 
 **ai-governance**
 - [[What security capabilities are required in an enterprise Artificial Intelligence (AI) system to address prompt injection, Retrieval-Augmented Generation (RAG)-based attacks, model supply chain compromise, and data exfiltration beyond basic Application Programming Interface (API) access controls and audit logging?|2026-05-02-ai-security-threat-model-prompt-injection-rag-supply-chain]]
+- [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 - [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 - [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
@@ -471,6 +473,9 @@
 - [[YouTube transcripts via third-party transcript APIs (AssemblyAI / Supadata)|2026-02-28-transcript-via-third-party-apis]]
 - [[YouTube transcripts via yt-dlp audio + Whisper transcription|2026-02-28-transcript-via-yt-dlp-whisper]]
 - [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
+
+**automation-bias**
+- [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 
 **automation-risk**
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
@@ -1293,6 +1298,7 @@
 
 **enterprise**
 - [[What security capabilities are required in an enterprise Artificial Intelligence (AI) system to address prompt injection, Retrieval-Augmented Generation (RAG)-based attacks, model supply chain compromise, and data exfiltration beyond basic Application Programming Interface (API) access controls and audit logging?|2026-05-02-ai-security-threat-model-prompt-injection-rag-supply-chain]]
+- [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 - [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[Anthropic Claude Teams or Enterprise vs Microsoft 365 Copilot Cowork: capability, pricing, experience, guardrails, and enterprise risk comparison|2026-04-30-claude-vs-m365-copilot-cowork-comparison]]
 - [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
@@ -1798,6 +1804,7 @@
 - [[How do organisational incentives, culture, and behaviour influence adherence to governance in AI and low-code environments?|2026-04-26-ai-governance-culture-incentives-behaviour]]
 
 **human-in-the-loop**
+- [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 - [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 
 **human-nature**
@@ -3067,6 +3074,7 @@
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
 **regulated-enterprise**
+- [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 - [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What maturity model best describes the evolution of governance capabilities for Artificial Intelligence (AI) and low-code in enterprises?|2026-04-26-ai-lowcode-governance-maturity-model]]
 - [[How should Artificial Intelligence (AI) and low-code use cases be classified into risk tiers, and how should governance controls vary across those tiers?|2026-04-26-ai-lowcode-risk-tier-classification-controls]]
@@ -3815,6 +3823,7 @@
 **workflow**
 - [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
 - [[What systematic review methodologies and Artificial Intelligence (AI)-assisted synthesis tool architectures are most appropriate for cross-item synthesis of a growing file-based research corpus, and what design prevents hallucination and claim conflation across source items?|2026-05-02-systematic-review-methodology-ai-synthesis]]
+- [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[What strategies are effective for open-source software maintainers dealing with Artificial Intelligence (AI)-generated low-quality contributions at scale?|2026-05-01-oss-sustainability-ai-generated-contributions]]
 - [[Fundamentals-first versus specs-to-code: empirical patterns in Artificial Intelligence (AI)-augmented software projects and Return on Investment of Software Engineering practices|2026-04-30-fundamentals-first-vs-specs-to-code]]
