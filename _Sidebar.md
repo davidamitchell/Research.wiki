@@ -86,6 +86,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
 - [[What systematic review methodologies and Artificial Intelligence (AI)-assisted synthesis tool architectures are most appropriate for cross-item synthesis of a growing file-based research corpus, and what design prevents hallucination and claim conflation across source items?|2026-05-02-systematic-review-methodology-ai-synthesis]]
 - [[What security capabilities are required in an enterprise Artificial Intelligence (AI) system to address prompt injection, Retrieval-Augmented Generation (RAG)-based attacks, model supply chain compromise, and data exfiltration beyond basic Application Programming Interface (API) access controls and audit logging?|2026-05-02-ai-security-threat-model-prompt-injection-rag-supply-chain]]
 - [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
@@ -2047,6 +2048,7 @@
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **knowledge-graph**
+- [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
 - [[What systematic review methodologies and Artificial Intelligence (AI)-assisted synthesis tool architectures are most appropriate for cross-item synthesis of a growing file-based research corpus, and what design prevents hallucination and claim conflation across source items?|2026-05-02-systematic-review-methodology-ai-synthesis]]
 - [[Is knowledge scaffolding an established concept within context engineering for Large Language Models and AI agents, and how is it defined and implemented?|2026-04-29-knowledge-scaffolding-context-engineering]]
 - [[Latent Concept Extraction from Confluence: Embeddings, Knowledge Graphs, and Epistemic Evaluation|2026-03-15-latent-concept-extraction-confluence]]
@@ -2170,6 +2172,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
 - [[What systematic review methodologies and Artificial Intelligence (AI)-assisted synthesis tool architectures are most appropriate for cross-item synthesis of a growing file-based research corpus, and what design prevents hallucination and claim conflation across source items?|2026-05-02-systematic-review-methodology-ai-synthesis]]
 - [[What security capabilities are required in an enterprise Artificial Intelligence (AI) system to address prompt injection, Retrieval-Augmented Generation (RAG)-based attacks, model supply chain compromise, and data exfiltration beyond basic Application Programming Interface (API) access controls and audit logging?|2026-05-02-ai-security-threat-model-prompt-injection-rag-supply-chain]]
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
@@ -2326,6 +2329,7 @@
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **memory-system**
+- [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
 - [[Is knowledge scaffolding an established concept within context engineering for Large Language Models and AI agents, and how is it defined and implemented?|2026-04-29-knowledge-scaffolding-context-engineering]]
 - [[Artificial Intelligence (AI)-assisted daily productivity digest: patterns, tooling, and automation approaches for personal task management|2026-04-03-ai-workflow-todo-digest]]
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
@@ -3133,6 +3137,9 @@
 **research-prompt**
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
+**research-tooling**
+- [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
+
 **resource-allocation**
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
 
@@ -3806,6 +3813,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
 - [[What systematic review methodologies and Artificial Intelligence (AI)-assisted synthesis tool architectures are most appropriate for cross-item synthesis of a growing file-based research corpus, and what design prevents hallucination and claim conflation across source items?|2026-05-02-systematic-review-methodology-ai-synthesis]]
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[What strategies are effective for open-source software maintainers dealing with Artificial Intelligence (AI)-generated low-quality contributions at scale?|2026-05-01-oss-sustainability-ai-generated-contributions]]
