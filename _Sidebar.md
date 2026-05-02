@@ -76,6 +76,7 @@
 
 **agent-tooling**
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
+- [[What design patterns govern effective extension and plugin systems for Artificial Intelligence (AI) coding agent harnesses?|2026-05-01-extension-systems-ai-coding-agents]]
 - [[What does TerminalBench reveal about minimal toolsets and coding agent performance?|2026-05-01-terminal-bench-minimal-coding-agent-benchmarks]]
 - [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Harness-level selection and use of tools, agents, skills, prompts, and instruction files|2026-04-20-harness-selection-tools-agents-skills-prompts-instructions]]
@@ -86,6 +87,7 @@
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[How do errors compound in Artificial Intelligence (AI)-agent-heavy codebases, and what review strategies can manage this risk?|2026-05-01-compound-error-accumulation-ai-codebases]]
+- [[What design patterns govern effective extension and plugin systems for Artificial Intelligence (AI) coding agent harnesses?|2026-05-01-extension-systems-ai-coding-agents]]
 - [[What is the evidence for human oversight as an effective quality gate in Artificial Intelligence (AI)-assisted software development?|2026-05-01-human-oversight-ai-software-development]]
 - [[What strategies are effective for open-source software maintainers dealing with Artificial Intelligence (AI)-generated low-quality contributions at scale?|2026-05-01-oss-sustainability-ai-generated-contributions]]
 - [[What principles and governance practices enable sustainable, high-quality software development with Artificial Intelligence (AI) coding agents?|2026-05-01-sustainable-ai-software-development-synthesis]]
@@ -186,6 +188,7 @@
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[How do errors compound in Artificial Intelligence (AI)-agent-heavy codebases, and what review strategies can manage this risk?|2026-05-01-compound-error-accumulation-ai-codebases]]
+- [[What design patterns govern effective extension and plugin systems for Artificial Intelligence (AI) coding agent harnesses?|2026-05-01-extension-systems-ai-coding-agents]]
 - [[What is the evidence for human oversight as an effective quality gate in Artificial Intelligence (AI)-assisted software development?|2026-05-01-human-oversight-ai-software-development]]
 - [[What principles and governance practices enable sustainable, high-quality software development with Artificial Intelligence (AI) coding agents?|2026-05-01-sustainable-ai-software-development-synthesis]]
 - [[What does TerminalBench reveal about minimal toolsets and coding agent performance?|2026-05-01-terminal-bench-minimal-coding-agent-benchmarks]]
@@ -1170,6 +1173,7 @@
 - [[AI Strategy Examples: Software Engineering Focus|2026-02-28-ai-strategy-swe-focus]]
 
 **developer-tooling**
+- [[What design patterns govern effective extension and plugin systems for Artificial Intelligence (AI) coding agent harnesses?|2026-05-01-extension-systems-ai-coding-agents]]
 - [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Intent Driven Development: context and concept layering to bound the solution space|2026-03-16-intent-driven-development]]
 - [[Emergent Patterns in Software Engineering Prompts and SDLC Guidance|2026-03-04-sdlc-ai-prompt-patterns]]
@@ -2149,6 +2153,7 @@
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[How do errors compound in Artificial Intelligence (AI)-agent-heavy codebases, and what review strategies can manage this risk?|2026-05-01-compound-error-accumulation-ai-codebases]]
+- [[What design patterns govern effective extension and plugin systems for Artificial Intelligence (AI) coding agent harnesses?|2026-05-01-extension-systems-ai-coding-agents]]
 - [[What does TerminalBench reveal about minimal toolsets and coding agent performance?|2026-05-01-terminal-bench-minimal-coding-agent-benchmarks]]
 - [[Artificial Intelligence coding harness quality benchmarks: what measures are used to evaluate Artificial Intelligence coding tools and who scores highest?|2026-05-01-ai-coding-harness-quality-benchmarks]]
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
