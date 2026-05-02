@@ -85,6 +85,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[How do errors compound in Artificial Intelligence (AI)-agent-heavy codebases, and what review strategies can manage this risk?|2026-05-01-compound-error-accumulation-ai-codebases]]
@@ -240,6 +241,7 @@
 - [[What is Yann LeCun's complete argument against Large Language Models as a path to autonomous machine intelligence, and what is the precise technical basis for each claim?|2026-04-26-lecun-llm-critique-primary-sources]]
 
 **ai-governance**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 - [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
 - [[How do organisational incentives, culture, and behaviour influence adherence to governance in AI and low-code environments?|2026-04-26-ai-governance-culture-incentives-behaviour]]
@@ -484,6 +486,7 @@
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
 
 **aws**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[GitAgent and declarative agent definition: concepts, adoption, and cross-platform integration|2026-03-16-gitagent-declarative-agent-definition]]
 
@@ -601,6 +604,7 @@
 - [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 
 **capability-model**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What maturity model best describes the evolution of governance capabilities for Artificial Intelligence (AI) and low-code in enterprises?|2026-04-26-ai-lowcode-governance-maturity-model]]
 - [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 
@@ -884,6 +888,7 @@
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
 **control-plane**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 
@@ -1282,6 +1287,7 @@
 - [[What is the strongest evidence-based argument that investing in software engineering capability rather than citizen development tooling is simultaneously the correct response to systems capability debt and the correct way to capture genuine Large Language Model value in a regulated financial institution?|2026-04-26-software-engineering-investment-case-llm]]
 
 **enterprise**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[Anthropic Claude Teams or Enterprise vs Microsoft 365 Copilot Cowork: capability, pricing, experience, guardrails, and enterprise risk comparison|2026-04-30-claude-vs-m365-copilot-cowork-comparison]]
 - [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
 - [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
@@ -1485,6 +1491,7 @@
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
 **finops**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 
 **fintech**
@@ -1615,6 +1622,7 @@
 - [[iOS Shortcuts + GitHub API: zero-infrastructure mobile memory capture|2026-03-08-ios-shortcuts-github-api-memory-capture]]
 
 **github-copilot**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
 - [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 - [[Artificial Intelligence (AI) Memory Systems: Retrieval-Augmented Generation (RAG), Vendor Implementations, and Neuroscience Foundations|2026-03-17-ai-memory-systems-rag-neuroscience]]
@@ -1812,6 +1820,7 @@
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 
 **identity**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[Which software categories face declining demand versus increasing demand as Artificial Intelligence (AI) coding agents make custom software generation cheap?|2026-04-28-software-demand-shift-ai-coding-era]]
 - [[What identity and access management model is required for Artificial Intelligence (AI) agents and low-code artefacts operating within enterprise systems?|2026-04-26-ai-agent-identity-access-management-enterprise]]
 - [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
@@ -2335,6 +2344,7 @@
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 
 **microsoft**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[Anthropic Claude Teams or Enterprise vs Microsoft 365 Copilot Cowork: capability, pricing, experience, guardrails, and enterprise risk comparison|2026-04-30-claude-vs-m365-copilot-cowork-comparison]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[What is Microsoft 365 Copilot Cowork and what are its enterprise governance risks?|2026-04-26-ms-copilot-cowork]]
@@ -2479,6 +2489,7 @@
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
 **observability**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[Which software categories face declining demand versus increasing demand as Artificial Intelligence (AI) coding agents make custom software generation cheap?|2026-04-28-software-demand-shift-ai-coding-era]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF) extension: agentic Artificial Intelligence (AI)-specific risks and runtime monitoring for non-deterministic behaviour|2026-04-28-uelgf-agentic-ai-specific-risks-runtime-monitoring]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): runtime feedback loop, signal taxonomy, automated response taxonomy, feedback closure to the rail system, and feedback closure to the systems capability debt programme as a structured demand signal|2026-04-27-uelgf-runtime-feedback-loop]]
@@ -3040,6 +3051,7 @@
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
 **regulated-enterprise**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What maturity model best describes the evolution of governance capabilities for Artificial Intelligence (AI) and low-code in enterprises?|2026-04-26-ai-lowcode-governance-maturity-model]]
 - [[How should Artificial Intelligence (AI) and low-code use cases be classified into risk tiers, and how should governance controls vary across those tiers?|2026-04-26-ai-lowcode-risk-tier-classification-controls]]
 - [[How can enterprise data governance frameworks be consistently enforced within Artificial Intelligence (AI) and visual, minimal-code application environments?|2026-04-26-data-governance-ai-lowcode-enterprise-enforcement]]
@@ -3238,6 +3250,7 @@
 - [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 
 **security**
+- [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[Anthropic Claude Teams or Enterprise vs Microsoft 365 Copilot Cowork: capability, pricing, experience, guardrails, and enterprise risk comparison|2026-04-30-claude-vs-m365-copilot-cowork-comparison]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
 - [[Claude Code npm Source Map Leak|2026-04-02-claude-code-npm-source-map-leak]]

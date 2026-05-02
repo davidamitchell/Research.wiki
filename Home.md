@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-02 01:38:25+00:00 | [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem\|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]] | agentic-ai, enterprise, ai-governance, microsoft, aws, capability-model, control-plane, finops, observability, security, identity, github-copilot, regulated-enterprise |
 | 2026-05-01 08:17:39+00:00 | [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?\|2026-05-01-appropriate-task-selection-coding-agents]] | agentic-ai, agentic-coding, software-engineering, governance, llm, evaluation |
 | 2026-05-01 08:17:39+00:00 | [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?\|2026-05-01-coding-agent-context-management-transparency]] | agentic-ai, agentic-coding, llm, agent-tooling, workflow |
 | 2026-05-01 08:17:39+00:00 | [[How do errors compound in Artificial Intelligence (AI)-agent-heavy codebases, and what review strategies can manage this risk?\|2026-05-01-compound-error-accumulation-ai-codebases]] | agentic-ai, agentic-coding, llm, evaluation, technical-debt, governance |
