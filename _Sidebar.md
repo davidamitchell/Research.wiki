@@ -1427,6 +1427,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[What does the 2026 Harvard Business Review trendslop study and related empirical research reveal about the reliability of Large Language Model strategic and advisory recommendations, and what countermeasures can practitioners apply?|2026-05-03-hbr-ai-positional-bias-strategic-advice-reliability]]
 - [[What adversarial review and red-teaming methods are most effective for detecting shallow reasoning in Artificial Intelligence (AI)-generated research findings before finalisation, and how should they be implemented as prompt-only instructions?|2026-05-02-adversarial-review-methods-ai-research-quality]]
 - [[What automated claim verification approaches against scientific literature (arXiv) are used in research synthesis systems, and what is the minimum-viable verification workflow for an Artificial Intelligence (AI) research agent that must distinguish verified facts from inferences?|2026-05-02-automated-claim-verification-academic-literature]]
@@ -1804,6 +1805,7 @@
 - [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 
 **hallucinations**
+- [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[What does the 2026 Harvard Business Review trendslop study and related empirical research reveal about the reliability of Large Language Model strategic and advisory recommendations, and what countermeasures can practitioners apply?|2026-05-03-hbr-ai-positional-bias-strategic-advice-reliability]]
 - [[What automated claim verification approaches against scientific literature (arXiv) are used in research synthesis systems, and what is the minimum-viable verification workflow for an Artificial Intelligence (AI) research agent that must distinguish verified facts from inferences?|2026-05-02-automated-claim-verification-academic-literature]]
 - [[What structured approaches and Artificial Intelligence (AI) agent workflow patterns best convert synthesised research findings into polished papers and practical frameworks, and what are the critical failure modes of research-to-publication pipelines?|2026-05-02-research-to-publication-authoring-workflow]]
@@ -2238,6 +2240,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[How can a runtime-observed Artificial Intelligence Bill of Materials (AIBOM) be generated for an agentic Artificial Intelligence (AI) system, and how much does it diverge from the declared design-time AIBOM?|2026-05-06-aibom-runtime-generation-divergence-theory]]
 - [[Why does Software Bill of Materials (SBOM) fail as a complete inventory model for agentic Artificial Intelligence (AI) workloads, and what new conceptual abstractions are required?|2026-05-06-aibom-sbom-conceptual-gaps-theory]]
 - [[What is the minimal viable schema for an Artificial Intelligence bill of materials for prompt, retrieval, memory, and tool-using AI systems, how should it align with CycloneDX and Software Package Data Exchange (SPDX) standards, and what new property types are required?|2026-05-06-aibom-schema-design-standards-alignment]]
@@ -2994,6 +2997,7 @@
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 
 **prompt-engineering**
+- [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[Is knowledge scaffolding an established concept within context engineering for Large Language Models and AI agents, and how is it defined and implemented?|2026-04-29-knowledge-scaffolding-context-engineering]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 - [[Context engineering: first principles of steering LLM output without control|2026-03-08-context-engineering-first-principles]]
@@ -3192,6 +3196,7 @@
 - [[How should AI and low-code governance integrate with existing software development and platform engineering practices?|2026-04-26-ai-lowcode-sdlc-platform-engineering-integration]]
 
 **reliability**
+- [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
@@ -3217,6 +3222,7 @@
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **research-methodology**
+- [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[Meta-analysis standards and Artificial Intelligence (AI) skill evaluation: what do professional systematic-review frameworks require, and how do existing repository research workflows measure up?|2026-05-02-meta-analysis-standards-and-ai-skill-evaluation]]
 - [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
