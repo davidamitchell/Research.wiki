@@ -1449,6 +1449,7 @@
 
 **evaluation**
 - [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
+- [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[How does Factual precision Scoring (FActScore) operationalise atomic-level factual precision scoring for Large Language Model (LLM) outputs, and what are its precision/recall trade-offs and cross-domain performance characteristics?|2026-05-06-factscore-precision-scoring-atomic-claims]]
 - [[How do open-weight policy enforcement reasoning models, exemplified by OpenAI's gpt-oss-safeguard, classify text against customizable policies, and what are their deployment trade-offs compared to rule-based and closed Application Programming Interface (API) guardrail approaches?|2026-05-06-gpt-oss-safeguard-policy-enforcement-open-weight]]
 - [[What are the capabilities, architectural assumptions, and practical deployment constraints of Loki as an MIT-licensed automated fact-checking tool for journalists and content moderators?|2026-05-06-loki-fact-checking-journalists-moderation]]
@@ -1515,6 +1516,7 @@
 - [[What is the precise technical distinction between code generation and other Large Language Model outputs in terms of external verifiability, and what does this asymmetry imply for safe deployment boundaries in a regulated financial institution?|2026-04-26-llm-verifiability-asymmetry-code-world-action]]
 
 **fact-checking**
+- [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[How does Factual precision Scoring (FActScore) operationalise atomic-level factual precision scoring for Large Language Model (LLM) outputs, and what are its precision/recall trade-offs and cross-domain performance characteristics?|2026-05-06-factscore-precision-scoring-atomic-claims]]
 - [[What are the capabilities, architectural assumptions, and practical deployment constraints of Loki as an MIT-licensed automated fact-checking tool for journalists and content moderators?|2026-05-06-loki-fact-checking-journalists-moderation]]
 - [[What is the architecture and practical applicability of OpenFactCheck as an automated, claim-level fact-checking pipeline for Artificial Intelligence (AI)-generated content?|2026-05-06-openfactcheck-ai-fact-checking-pipeline]]
@@ -2284,6 +2286,7 @@
 
 **llm**
 - [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
+- [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[How does Factual precision Scoring (FActScore) operationalise atomic-level factual precision scoring for Large Language Model (LLM) outputs, and what are its precision/recall trade-offs and cross-domain performance characteristics?|2026-05-06-factscore-precision-scoring-atomic-claims]]
 - [[How do open-weight policy enforcement reasoning models, exemplified by OpenAI's gpt-oss-safeguard, classify text against customizable policies, and what are their deployment trade-offs compared to rule-based and closed Application Programming Interface (API) guardrail approaches?|2026-05-06-gpt-oss-safeguard-policy-enforcement-open-weight]]
 - [[What are the capabilities, architectural assumptions, and practical deployment constraints of Loki as an MIT-licensed automated fact-checking tool for journalists and content moderators?|2026-05-06-loki-fact-checking-journalists-moderation]]
@@ -3110,6 +3113,7 @@
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **quality-assurance**
+- [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[Adversarial agents with shared goals: multi-perspective coverage across competencies and time horizons|2026-03-10-adversarial-agents-shared-goals-multi-perspective]]
 - [[Research Quality Assurance and Knowledge Integration Methodology|2026-03-02-research-quality-assurance-methodology]]
 
@@ -3275,11 +3279,13 @@
 - [[Research agenda curation: prioritisation, coverage analysis, and avoiding research drift|2026-03-03-research-agenda-curation-coverage]]
 
 **research-loop**
+- [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[Research loop evaluation rubric: LLM-as-judge specification for this repository's research loop agent|2026-03-10-research-loop-evaluation-rubric]]
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **research-methodology**
 - [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
+- [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[How does Factual precision Scoring (FActScore) operationalise atomic-level factual precision scoring for Large Language Model (LLM) outputs, and what are its precision/recall trade-offs and cross-domain performance characteristics?|2026-05-06-factscore-precision-scoring-atomic-claims]]
 - [[Meta-analysis standards and Artificial Intelligence (AI) skill evaluation: what do professional systematic-review frameworks require, and how do existing repository research workflows measure up?|2026-05-02-meta-analysis-standards-and-ai-skill-evaluation]]
 - [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
@@ -3987,6 +3993,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[How do open-weight policy enforcement reasoning models, exemplified by OpenAI's gpt-oss-safeguard, classify text against customizable policies, and what are their deployment trade-offs compared to rule-based and closed Application Programming Interface (API) guardrail approaches?|2026-05-06-gpt-oss-safeguard-policy-enforcement-open-weight]]
 - [[What are the capabilities, architectural assumptions, and practical deployment constraints of Loki as an MIT-licensed automated fact-checking tool for journalists and content moderators?|2026-05-06-loki-fact-checking-journalists-moderation]]
 - [[What is the architecture and practical applicability of OpenFactCheck as an automated, claim-level fact-checking pipeline for Artificial Intelligence (AI)-generated content?|2026-05-06-openfactcheck-ai-fact-checking-pipeline]]
