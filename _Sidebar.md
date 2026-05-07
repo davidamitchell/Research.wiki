@@ -94,6 +94,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
 - [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[How do open-weight policy enforcement reasoning models, exemplified by OpenAI's gpt-oss-safeguard, classify text against customizable policies, and what are their deployment trade-offs compared to rule-based and closed Application Programming Interface (API) guardrail approaches?|2026-05-06-gpt-oss-safeguard-policy-enforcement-open-weight]]
 - [[How do you construct a declared design-time Artificial Intelligence Bill of Materials (AIBOM) for a real tool-using, stateful Artificial Intelligence (AI) workload? A worked example using Amazon Web Services (AWS) Bedrock Agents and LangGraph|2026-05-06-aibom-declared-construction-practice]]
@@ -312,6 +313,7 @@
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 
 **ai-platform**
+- [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
 - [[How do you construct a declared design-time Artificial Intelligence Bill of Materials (AIBOM) for a real tool-using, stateful Artificial Intelligence (AI) workload? A worked example using Amazon Web Services (AWS) Bedrock Agents and LangGraph|2026-05-06-aibom-declared-construction-practice]]
 - [[What introspection, export, and control surfaces actually exist across production agentic Artificial Intelligence (AI) platforms: a comparative analysis of Amazon Web Services (AWS) Bedrock Agents, Microsoft 365 Copilot, Salesforce Agentforce, and ServiceNow Now Assist?|2026-05-06-aibom-platform-observability-control-comparison]]
 - [[How do you capture a runtime-observed Artificial Intelligence Bill of Materials (AIBOM) in practice using OpenTelemetry tracing and platform-native observability tools?|2026-05-06-aibom-runtime-capture-opentelemetry-practice]]
@@ -1746,6 +1748,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
 - [[How do you construct a declared design-time Artificial Intelligence Bill of Materials (AIBOM) for a real tool-using, stateful Artificial Intelligence (AI) workload? A worked example using Amazon Web Services (AWS) Bedrock Agents and LangGraph|2026-05-06-aibom-declared-construction-practice]]
 - [[What security and governance risks can a declared and runtime-observed inventory of models, prompts, retrieval sources, tools, memory, and delegation artifacts realistically mitigate for tool-using, stateful Artificial Intelligence (AI) workloads, and where does it create false assurance?|2026-05-06-aibom-effectiveness-risk-mitigation-limits]]
 - [[How do OAuth 2.0, OpenID Connect, and SPIFFE token propagation work in real multi-agent pipelines, and where does end-to-end attribution break in practice?|2026-05-06-aibom-identity-attribution-multiagent-practice]]
@@ -2291,6 +2294,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
 - [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[How does Factual precision Scoring (FActScore) operationalise atomic-level factual precision scoring for Large Language Model (LLM) outputs, and what are its precision/recall trade-offs and cross-domain performance characteristics?|2026-05-06-factscore-precision-scoring-atomic-claims]]
