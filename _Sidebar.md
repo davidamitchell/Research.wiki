@@ -94,6 +94,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[How do open-weight policy enforcement reasoning models, exemplified by OpenAI's gpt-oss-safeguard, classify text against customizable policies, and what are their deployment trade-offs compared to rule-based and closed Application Programming Interface (API) guardrail approaches?|2026-05-06-gpt-oss-safeguard-policy-enforcement-open-weight]]
 - [[How do you construct a declared design-time Artificial Intelligence Bill of Materials (AIBOM) for a real tool-using, stateful Artificial Intelligence (AI) workload? A worked example using Amazon Web Services (AWS) Bedrock Agents and LangGraph|2026-05-06-aibom-declared-construction-practice]]
 - [[What security and governance risks can a declared and runtime-observed inventory of models, prompts, retrieval sources, tools, memory, and delegation artifacts realistically mitigate for tool-using, stateful Artificial Intelligence (AI) workloads, and where does it create false assurance?|2026-05-06-aibom-effectiveness-risk-mitigation-limits]]
@@ -273,6 +274,7 @@
 - [[What is Yann LeCun's complete argument against Large Language Models as a path to autonomous machine intelligence, and what is the precise technical basis for each claim?|2026-04-26-lecun-llm-critique-primary-sources]]
 
 **ai-governance**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[What security and governance risks can a declared and runtime-observed inventory of models, prompts, retrieval sources, tools, memory, and delegation artifacts realistically mitigate for tool-using, stateful Artificial Intelligence (AI) workloads, and where does it create false assurance?|2026-05-06-aibom-effectiveness-risk-mitigation-limits]]
 - [[How does the European Union (EU) AI Act and related international AI governance regulation intersect with machine-readable AI component-inventory requirements for high-risk multi-step tool-using Artificial Intelligence (AI) systems?|2026-05-06-aibom-regulatory-eu-ai-act-intersection]]
 - [[Why does Software Bill of Materials (SBOM) fail as a complete inventory model for agentic Artificial Intelligence (AI) workloads, and what new conceptual abstractions are required?|2026-05-06-aibom-sbom-conceptual-gaps-theory]]
@@ -656,6 +658,7 @@
 - [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 
 **capability-model**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What maturity model best describes the evolution of governance capabilities for Artificial Intelligence (AI) and low-code in enterprises?|2026-04-26-ai-lowcode-governance-maturity-model]]
 - [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
@@ -693,6 +696,7 @@
 - [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
 
 **change-control**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[Automated governance assurance and change control verification patterns for AI-assisted delivery|2026-04-22-ai-governance-assurance-change-control-verification]]
 
 **change-management**
@@ -1347,6 +1351,7 @@
 - [[What is the strongest evidence-based argument that investing in software engineering capability rather than citizen development tooling is simultaneously the correct response to systems capability debt and the correct way to capture genuine Large Language Model value in a regulated financial institution?|2026-04-26-software-engineering-investment-case-llm]]
 
 **enterprise**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[What introspection, export, and control surfaces actually exist across production agentic Artificial Intelligence (AI) platforms: a comparative analysis of Amazon Web Services (AWS) Bedrock Agents, Microsoft 365 Copilot, Salesforce Agentforce, and ServiceNow Now Assist?|2026-05-06-aibom-platform-observability-control-comparison]]
 - [[What security capabilities are required in an enterprise Artificial Intelligence (AI) system to address prompt injection, Retrieval-Augmented Generation (RAG)-based attacks, model supply chain compromise, and data exfiltration beyond basic Application Programming Interface (API) access controls and audit logging?|2026-05-02-ai-security-threat-model-prompt-injection-rag-supply-chain]]
 - [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
@@ -1448,6 +1453,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[How does Factual precision Scoring (FActScore) operationalise atomic-level factual precision scoring for Large Language Model (LLM) outputs, and what are its precision/recall trade-offs and cross-domain performance characteristics?|2026-05-06-factscore-precision-scoring-atomic-claims]]
@@ -3189,6 +3195,7 @@
 - [[Local index vs reference: what to store vs link|2026-02-27-local-index-vs-reference]]
 
 **reference-architecture**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF) extension: tooling specification and reference architecture for policy-as-code, observability, and Identity and Access Management (IAM) implementation|2026-04-28-uelgf-tooling-reference-architecture]]
 
 **regression**
@@ -3412,6 +3419,9 @@
 **sarif**
 - [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions|2026-03-22-cross-scanner-compliance-evidence-normalisation]]
 
+**sbom**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
+
 **scaffold-generation**
 - [[Universal Entity Lifecycle Governance Framework (UELGF): governed golden rail specifications: generative scaffold, persona-adapted interfaces, citizen development rails, and deviation handling|2026-04-27-uelgf-governed-golden-rails]]
 
@@ -3431,6 +3441,7 @@
 - [[Conversational and chat interface for querying the research corpus|2026-03-02-chat-conversational-interface]]
 
 **security**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[How do you construct a declared design-time Artificial Intelligence Bill of Materials (AIBOM) for a real tool-using, stateful Artificial Intelligence (AI) workload? A worked example using Amazon Web Services (AWS) Bedrock Agents and LangGraph|2026-05-06-aibom-declared-construction-practice]]
 - [[What security and governance risks can a declared and runtime-observed inventory of models, prompts, retrieval sources, tools, memory, and delegation artifacts realistically mitigate for tool-using, stateful Artificial Intelligence (AI) workloads, and where does it create false assurance?|2026-05-06-aibom-effectiveness-risk-mitigation-limits]]
 - [[How do OAuth 2.0, OpenID Connect, and SPIFFE token propagation work in real multi-agent pipelines, and where does end-to-end attribution break in practice?|2026-05-06-aibom-identity-attribution-multiagent-practice]]
@@ -3664,6 +3675,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **supply-chain**
+- [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[How do you construct a declared design-time Artificial Intelligence Bill of Materials (AIBOM) for a real tool-using, stateful Artificial Intelligence (AI) workload? A worked example using Amazon Web Services (AWS) Bedrock Agents and LangGraph|2026-05-06-aibom-declared-construction-practice]]
 - [[What security and governance risks can a declared and runtime-observed inventory of models, prompts, retrieval sources, tools, memory, and delegation artifacts realistically mitigate for tool-using, stateful Artificial Intelligence (AI) workloads, and where does it create false assurance?|2026-05-06-aibom-effectiveness-risk-mitigation-limits]]
 - [[Why does Software Bill of Materials (SBOM) fail as a complete inventory model for agentic Artificial Intelligence (AI) workloads, and what new conceptual abstractions are required?|2026-05-06-aibom-sbom-conceptual-gaps-theory]]
