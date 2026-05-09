@@ -96,6 +96,7 @@
 **agentic-ai**
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
+- [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
 - [[Updating the enterprise Artificial Intelligence ecosystem capability reference architecture using second-cycle 2026-05 completed items|2026-05-08-ai-capability-reference-architecture-second-cycle-update]]
 - [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
 - [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
@@ -226,6 +227,7 @@
 
 **agentic-coding**
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
+- [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
 - [[What are best practices for transparent, user-controlled context management in Artificial Intelligence coding agent harnesses?|2026-05-01-coding-agent-context-management-transparency]]
 - [[How do errors compound in Artificial Intelligence (AI)-agent-heavy codebases, and what review strategies can manage this risk?|2026-05-01-compound-error-accumulation-ai-codebases]]
@@ -1366,6 +1368,7 @@
 **enterprise**
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
+- [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
 - [[Updating the enterprise Artificial Intelligence ecosystem capability reference architecture using second-cycle 2026-05 completed items|2026-05-08-ai-capability-reference-architecture-second-cycle-update]]
 - [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[What introspection, export, and control surfaces actually exist across production agentic Artificial Intelligence (AI) platforms: a comparative analysis of Amazon Web Services (AWS) Bedrock Agents, Microsoft 365 Copilot, Salesforce Agentforce, and ServiceNow Now Assist?|2026-05-06-aibom-platform-observability-control-comparison]]
@@ -1813,6 +1816,7 @@
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 
 **governance-behaviour**
+- [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
 - [[What capability and control design is needed to mitigate incentive misalignment, shadow Artificial Intelligence (AI), rail bypass, and skill decay at enterprise scale?|2026-05-02-incentive-misalignment-shadow-ai-skill-decay-controls]]
 - [[How do organisational incentives, culture, and behaviour influence adherence to governance in AI and low-code environments?|2026-04-26-ai-governance-culture-incentives-behaviour]]
 
@@ -1974,6 +1978,7 @@
 - [[Implicit rate-limiting controls removed by agentic Artificial Intelligence (AI): blast radius amplification and the operational risk literature gap|2026-04-26-implicit-rate-limiting-controls-agentic-ai-removal]]
 
 **incentives**
+- [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
 - [[What capability and control design is needed to mitigate incentive misalignment, shadow Artificial Intelligence (AI), rail bypass, and skill decay at enterprise scale?|2026-05-02-incentive-misalignment-shadow-ai-skill-decay-controls]]
 - [[How do organisational incentives, culture, and behaviour influence adherence to governance in AI and low-code environments?|2026-04-26-ai-governance-culture-incentives-behaviour]]
 - [[Exploration-synthesis gap: why people in explore mode fail to synthesise others' work, and whether agent synthesis can close the gap|2026-03-12-exploration-synthesis-gap]]
@@ -2474,6 +2479,7 @@
 
 **measurement**
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
+- [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
 - [[What measurement systems and frameworks exist for quantifying Information Technology system legibility, the ability to reason about, understand, and comprehensively characterise a runtime ecosystem of interconnected applications, services, and systems, who is actively defining and applying them, and how?|2026-05-06-it-system-legibility-measurement-frameworks]]
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
 
@@ -3609,6 +3615,7 @@
 - [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 
 **software-engineering**
+- [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
 - [[What is the evidence for human oversight as an effective quality gate in Artificial Intelligence (AI)-assisted software development?|2026-05-01-human-oversight-ai-software-development]]
 - [[What are the design tradeoffs of self-modifying, malleable Artificial Intelligence (AI) agent architectures versus fixed-architecture agents?|2026-05-01-self-modifying-agent-architectures]]
@@ -3814,6 +3821,7 @@
 
 **technical-debt**
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
+- [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
 - [[How do errors compound in Artificial Intelligence (AI)-agent-heavy codebases, and what review strategies can manage this risk?|2026-05-01-compound-error-accumulation-ai-codebases]]
 - [[Artificial Intelligence code entropy and complexity: does repeated AI code generation without architectural guardrails increase software entropy over time?|2026-04-30-ai-code-entropy-quality-metrics]]
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
