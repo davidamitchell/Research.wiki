@@ -94,6 +94,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
@@ -283,6 +284,7 @@
 - [[What is Yann LeCun's complete argument against Large Language Models as a path to autonomous machine intelligence, and what is the precise technical basis for each claim?|2026-04-26-lecun-llm-critique-primary-sources]]
 
 **ai-governance**
+- [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
@@ -370,6 +372,7 @@
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
 **alignment**
+- [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[What does the 2026 Harvard Business Review trendslop study and related empirical research reveal about the reliability of Large Language Model strategic and advisory recommendations, and what countermeasures can practitioners apply?|2026-05-03-hbr-ai-positional-bias-strategic-advice-reliability]]
 - [[Human cognitive bias toward Artificial Intelligence (AI) correctness and explainability: automation bias, Reinforcement Learning from Human Feedback (RLHF) sycophancy, and mechanistic interpretability limits|2026-04-30-human-bias-ai-trust-rlhf-sycophancy]]
 - [[The orthogonality thesis in Artificial Intelligence (AI) alignment: intelligence, goals, and the limits of interpretability|2026-04-30-orthogonality-thesis-ai-alignment-interpretability]]
@@ -1371,6 +1374,7 @@
 - [[What is the strongest evidence-based argument that investing in software engineering capability rather than citizen development tooling is simultaneously the correct response to systems capability debt and the correct way to capture genuine Large Language Model value in a regulated financial institution?|2026-04-26-software-engineering-investment-case-llm]]
 
 **enterprise**
+- [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
@@ -2330,6 +2334,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
 - [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
@@ -2496,6 +2501,7 @@
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
 
 **mechanistic-interpretability**
+- [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[The orthogonality thesis in Artificial Intelligence (AI) alignment: intelligence, goals, and the limits of interpretability|2026-04-30-orthogonality-thesis-ai-alignment-interpretability]]
 - [[Pre-Training Origins of Hallucination-Associated Neurons — Implications for LLM Development|2026-03-05-h-neuron-pretraining-origins]]
 - [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible|2026-03-05-h-neuron-over-compliance]]
@@ -3453,6 +3459,7 @@
 - [[Universal Entity Lifecycle Governance Framework (UELGF): complete framework synthesis, formal specification suitable for adoption as an organisational standard in a regulated financial institution and presentation to a board risk committee|2026-04-27-uelgf-synthesis-complete-framework]]
 
 **runtime-monitoring**
+- [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[How do you capture a runtime-observed Artificial Intelligence Bill of Materials (AIBOM) in practice using OpenTelemetry tracing and platform-native observability tools?|2026-05-06-aibom-runtime-capture-opentelemetry-practice]]
 - [[How can a runtime-observed Artificial Intelligence Bill of Materials (AIBOM) be generated for an agentic Artificial Intelligence (AI) system, and how much does it diverge from the declared design-time AIBOM?|2026-05-06-aibom-runtime-generation-divergence-theory]]
 - [[What security capabilities are required in an enterprise Artificial Intelligence (AI) system to address prompt injection, Retrieval-Augmented Generation (RAG)-based attacks, model supply chain compromise, and data exfiltration beyond basic Application Programming Interface (API) access controls and audit logging?|2026-05-02-ai-security-threat-model-prompt-injection-rag-supply-chain]]
