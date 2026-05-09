@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-08 09:16:11+00:00 | [[Updating the enterprise Artificial Intelligence ecosystem capability reference architecture using second-cycle 2026-05 completed items\|2026-05-08-ai-capability-reference-architecture-second-cycle-update]] | agentic-ai, enterprise, capability-model, ai-governance, security, supply-chain, sbom, evaluation, reference-architecture, regulation |
 | 2026-05-07 12:05:05+00:00 | [[Production incidents linked to Artificial Intelligence systems\|2026-05-07-ai-production-incidents-deep-dive]] | agentic-ai, llm, ai-platform, governance |
 | 2026-05-07 12:03:49+00:00 | [[Artificial Intelligence (AI) regulatory guidance delta check: new advice, policy, and missed coverage since prior global financial-services review\|2026-05-07-ai-regulatory-guidance-update-gap-check]] | regulation, financial-services, governance, apra, rbnz, fma, osfi |
 | 2026-05-07 12:01:37+00:00 | [[Five Eyes stance on Artificial Intelligence risk and policy advice\|2026-05-07-five-eyes-ai-risks-and-advice]] | ai-governance, security, policy |
