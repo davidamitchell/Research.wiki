@@ -97,6 +97,7 @@
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
+- [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[Updating the enterprise Artificial Intelligence ecosystem capability reference architecture using second-cycle 2026-05 completed items|2026-05-08-ai-capability-reference-architecture-second-cycle-update]]
 - [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
 - [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
@@ -283,6 +284,7 @@
 **ai-governance**
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
+- [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[Updating the enterprise Artificial Intelligence ecosystem capability reference architecture using second-cycle 2026-05 completed items|2026-05-08-ai-capability-reference-architecture-second-cycle-update]]
 - [[Five Eyes stance on Artificial Intelligence risk and policy advice|2026-05-07-five-eyes-ai-risks-and-advice]]
 - [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
@@ -530,6 +532,7 @@
 - [[YouTube transcripts via Gemini API (native YouTube URL support)|2026-02-28-transcript-via-gemini-api]]
 
 **automation-bias**
+- [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 
 **automation-risk**
@@ -1369,6 +1372,7 @@
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
+- [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[Updating the enterprise Artificial Intelligence ecosystem capability reference architecture using second-cycle 2026-05 completed items|2026-05-08-ai-capability-reference-architecture-second-cycle-update]]
 - [[Integrating 2026-05 security and supply chain findings into the enterprise Artificial Intelligence capability reference architecture|2026-05-06-ai-capability-reference-architecture-security-supply-chain-update]]
 - [[What introspection, export, and control surfaces actually exist across production agentic Artificial Intelligence (AI) platforms: a comparative analysis of Amazon Web Services (AWS) Bedrock Agents, Microsoft 365 Copilot, Salesforce Agentforce, and ServiceNow Now Assist?|2026-05-06-aibom-platform-observability-control-comparison]]
@@ -1817,6 +1821,7 @@
 
 **governance-behaviour**
 - [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
+- [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[What capability and control design is needed to mitigate incentive misalignment, shadow Artificial Intelligence (AI), rail bypass, and skill decay at enterprise scale?|2026-05-02-incentive-misalignment-shadow-ai-skill-decay-controls]]
 - [[How do organisational incentives, culture, and behaviour influence adherence to governance in AI and low-code environments?|2026-04-26-ai-governance-culture-incentives-behaviour]]
 
@@ -1930,6 +1935,7 @@
 
 **human-in-the-loop**
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
+- [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 - [[When and how should human intervention be incorporated into Artificial Intelligence (AI)-driven and automated workflows?|2026-04-26-human-in-the-loop-ai-automated-workflows]]
 
@@ -2480,6 +2486,7 @@
 **measurement**
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
+- [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[What measurement systems and frameworks exist for quantifying Information Technology system legibility, the ability to reason about, understand, and comprehensively characterise a runtime ecosystem of interconnected applications, services, and systems, who is actively defining and applying them, and how?|2026-05-06-it-system-legibility-measurement-frameworks]]
 - [[The measurement asymmetry: why we cut costs but can't see lost opportunities|2026-03-26-measuring-opportunity-cost]]
 
@@ -3261,6 +3268,7 @@
 
 **regulated-enterprise**
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
+- [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[How should human-in-the-loop (HITL) design be adapted when AI review volume makes human reviewers a bottleneck or causes rubber-stamping?|2026-05-02-hitl-review-volume-bottleneck-rubber-stamp]]
 - [[What capability and control design is needed to mitigate incentive misalignment, shadow Artificial Intelligence (AI), rail bypass, and skill decay at enterprise scale?|2026-05-02-incentive-misalignment-shadow-ai-skill-decay-controls]]
 - [[What architectural capabilities and contractual conditions are required to maintain multi-platform portability and mitigate Artificial Intelligence (AI) vendor lock-in risk?|2026-05-02-vendor-lock-in-portability-multi-platform-ai]]
@@ -4057,6 +4065,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[How can findings from OpenFactCheck, Loki, FActScore, gpt-oss-safeguard, and Barnum statement research be synthesised into concrete improvements to the automated review process in this research repository?|2026-05-06-fact-checking-tools-research-quality-improvement]]
 - [[How do open-weight policy enforcement reasoning models, exemplified by OpenAI's gpt-oss-safeguard, classify text against customizable policies, and what are their deployment trade-offs compared to rule-based and closed Application Programming Interface (API) guardrail approaches?|2026-05-06-gpt-oss-safeguard-policy-enforcement-open-weight]]
 - [[What are the capabilities, architectural assumptions, and practical deployment constraints of Loki as an MIT-licensed automated fact-checking tool for journalists and content moderators?|2026-05-06-loki-fact-checking-journalists-moderation]]
