@@ -2813,6 +2813,7 @@
 
 **organisation**
 - [[Basel Committee on Banking Supervision (BCBS), International Organization for Standardization (ISO), and National Institute of Standards and Technology (NIST): classifying shadow workforce-system risk|2026-05-09-basel-iso-nist-shadow-workforce-risk-classification]]
+- [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[The Software Factory: Organisational Transformation When the Cost of Quality Software Approaches Zero|2026-03-23-software-factory]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
 - [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
@@ -2830,6 +2831,7 @@
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 
 **organisational-design**
+- [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]]
 - [[Strategic versus tactical roles in Artificial Intelligence (AI)-augmented software teams: division of labour, daily design investment, and the cost of bad code at scale|2026-04-30-strategic-tactical-division-ai-teams]]
 - [[Enterprise AI platform operating models: organisational structure and ownership|2026-04-22-enterprise-ai-platform-operating-models]]
@@ -4113,6 +4115,7 @@
 
 **workflow**
 - [[Basel Committee on Banking Supervision (BCBS), International Organization for Standardization (ISO), and National Institute of Standards and Technology (NIST): classifying shadow workforce-system risk|2026-05-09-basel-iso-nist-shadow-workforce-risk-classification]]
+- [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Hybrid Architecture Design: Probabilistic Large Language Models (LLMs) for Interpretation, Deterministic Layers for Governance Enforcement|2026-05-09-hybrid-architecture-probabilistic-llm-deterministic-governance]]
 - [[Implementation Patterns for Regulatory Compliance in Artificial Intelligence-Driven Data Governance: Policy-as-Code, Guardrails, and Output Validation|2026-05-09-policy-as-code-guardrails-regulatory-ai-governance]]
 - [[Build vs improve tradeoff: how should organisations allocate effort between feature delivery and throughput-improvement work, and what do theoretical models imply for velocity, quality, and Pareto-shaped outcomes?|2026-05-09-build-vs-improve-throughput-tradeoff]]
