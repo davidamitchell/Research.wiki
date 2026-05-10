@@ -95,6 +95,7 @@
 
 **agentic-ai**
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Hybrid Architecture Design: Probabilistic Large Language Models (LLMs) for Interpretation, Deterministic Layers for Governance Enforcement|2026-05-09-hybrid-architecture-probabilistic-llm-deterministic-governance]]
 - [[Implementation Patterns for Regulatory Compliance in Artificial Intelligence-Driven Data Governance: Policy-as-Code, Guardrails, and Output Validation|2026-05-09-policy-as-code-guardrails-regulatory-ai-governance]]
 - [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
@@ -289,6 +290,7 @@
 
 **ai-governance**
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Hybrid Architecture Design: Probabilistic Large Language Models (LLMs) for Interpretation, Deterministic Layers for Governance Enforcement|2026-05-09-hybrid-architecture-probabilistic-llm-deterministic-governance]]
 - [[Implementation Patterns for Regulatory Compliance in Artificial Intelligence-Driven Data Governance: Policy-as-Code, Guardrails, and Output Validation|2026-05-09-policy-as-code-guardrails-regulatory-ai-governance]]
 - [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
@@ -861,6 +863,7 @@
 
 **compliance**
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Implementation Patterns for Regulatory Compliance in Artificial Intelligence-Driven Data Governance: Policy-as-Code, Guardrails, and Output Validation|2026-05-09-policy-as-code-guardrails-regulatory-ai-governance]]
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[How do organisational incentives, culture, and behaviour influence adherence to governance in AI and low-code environments?|2026-04-26-ai-governance-culture-incentives-behaviour]]
@@ -1793,6 +1796,7 @@
 
 **governance**
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Implementation Patterns for Regulatory Compliance in Artificial Intelligence-Driven Data Governance: Policy-as-Code, Guardrails, and Output Validation|2026-05-09-policy-as-code-guardrails-regulatory-ai-governance]]
 - [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
 - [[Artificial Intelligence (AI) regulatory guidance delta check: new advice, policy, and missed coverage since prior global financial-services review|2026-05-07-ai-regulatory-guidance-update-gap-check]]
@@ -2355,6 +2359,7 @@
 
 **llm**
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Hybrid Architecture Design: Probabilistic Large Language Models (LLMs) for Interpretation, Deterministic Layers for Governance Enforcement|2026-05-09-hybrid-architecture-probabilistic-llm-deterministic-governance]]
 - [[Implementation Patterns for Regulatory Compliance in Artificial Intelligence-Driven Data Governance: Policy-as-Code, Guardrails, and Output Validation|2026-05-09-policy-as-code-guardrails-regulatory-ai-governance]]
 - [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
@@ -3343,6 +3348,7 @@
 - [[AI Strategy: global and NZ examples, policy frameworks, regulations, and use-case typologies|2026-02-28-ai-strategy]]
 
 **regulatory**
+- [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Implementation Patterns for Regulatory Compliance in Artificial Intelligence-Driven Data Governance: Policy-as-Code, Guardrails, and Output Validation|2026-05-09-policy-as-code-guardrails-regulatory-ai-governance]]
 - [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations|2026-03-13-financial-forecasting-it-run-costs]]
 
