@@ -700,6 +700,7 @@
 - [[Enterprise AI capability model for use-case maturity decisions|2026-04-22-enterprise-ai-capability-model]]
 
 **capability-modelling**
+- [[Language Server Protocol (LSP)-style policy surfaces and workforce taxonomies for automatic persistent capability-mismatch detection|2026-05-09-policy-lsp-capability-debt-detection]]
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
 
 **capability-security**
@@ -1801,6 +1802,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Language Server Protocol (LSP)-style policy surfaces and workforce taxonomies for automatic persistent capability-mismatch detection|2026-05-09-policy-lsp-capability-debt-detection]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
 - [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Governance Policy Application: Deterministic Requirements vs Stochastic Large Language Model (LLM) Elements|2026-05-09-governance-policy-determinism-vs-stochastic-llm]]
@@ -2801,6 +2803,7 @@
 - [[Basel Committee on Banking Supervision (BCBS), International Organization for Standardization (ISO), and National Institute of Standards and Technology (NIST): classifying shadow workforce-system risk|2026-05-09-basel-iso-nist-shadow-workforce-risk-classification]]
 - [[Key-person dependency and Basel execution, delivery, and process-management risk linkage|2026-05-09-key-person-dependency-basel-risk-linkage]]
 - [[National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53: provenance gaps in workforce shadow artifacts|2026-05-09-nist-800-53-provenance-gaps-in-shadow-artifacts]]
+- [[Language Server Protocol (LSP)-style policy surfaces and workforce taxonomies for automatic persistent capability-mismatch detection|2026-05-09-policy-lsp-capability-debt-detection]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[How do coupled enterprise risks manifest differently in agentic Artificial Intelligence (AI), meaning autonomous multi-step systems, versus generative AI deployments, and what integrated risk frameworks best predict cascading failures?|2026-05-08-integrated-cascading-failure-agentic-vs-generative-ai-risk]]
 - [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
@@ -2840,6 +2843,7 @@
 - [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Key-person dependency and Basel execution, delivery, and process-management risk linkage|2026-05-09-key-person-dependency-basel-risk-linkage]]
 - [[National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53: provenance gaps in workforce shadow artifacts|2026-05-09-nist-800-53-provenance-gaps-in-shadow-artifacts]]
+- [[Language Server Protocol (LSP)-style policy surfaces and workforce taxonomies for automatic persistent capability-mismatch detection|2026-05-09-policy-lsp-capability-debt-detection]]
 - [[The Software Factory: Organisational Transformation When the Cost of Quality Software Approaches Zero|2026-03-23-software-factory]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
 - [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
@@ -4147,6 +4151,7 @@
 - [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Key-person dependency and Basel execution, delivery, and process-management risk linkage|2026-05-09-key-person-dependency-basel-risk-linkage]]
 - [[National Institute of Standards and Technology (NIST) Special Publication (SP) 800-53: provenance gaps in workforce shadow artifacts|2026-05-09-nist-800-53-provenance-gaps-in-shadow-artifacts]]
+- [[Language Server Protocol (LSP)-style policy surfaces and workforce taxonomies for automatic persistent capability-mismatch detection|2026-05-09-policy-lsp-capability-debt-detection]]
 - [[Hybrid Architecture Design: Probabilistic Large Language Models (LLMs) for Interpretation, Deterministic Layers for Governance Enforcement|2026-05-09-hybrid-architecture-probabilistic-llm-deterministic-governance]]
 - [[Implementation Patterns for Regulatory Compliance in Artificial Intelligence-Driven Data Governance: Policy-as-Code, Guardrails, and Output Validation|2026-05-09-policy-as-code-guardrails-regulatory-ai-governance]]
 - [[Build vs improve tradeoff: how should organisations allocate effort between feature delivery and throughput-improvement work, and what do theoretical models imply for velocity, quality, and Pareto-shaped outcomes?|2026-05-09-build-vs-improve-throughput-tradeoff]]
