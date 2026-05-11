@@ -97,6 +97,7 @@
 **agentic-ai**
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Extending Traditional Data Governance Frameworks to Address Large Language Model (LLM) Non-Determinism and Uncertainty About Deployed Behavior|2026-05-09-data-governance-frameworks-llm-nondeterminism-extension]]
 - [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Governance Policy Application: Deterministic Requirements vs Stochastic Large Language Model (LLM) Elements|2026-05-09-governance-policy-determinism-vs-stochastic-llm]]
 - [[Hybrid Architecture Design: Probabilistic Large Language Models (LLMs) for Interpretation, Deterministic Layers for Governance Enforcement|2026-05-09-hybrid-architecture-probabilistic-llm-deterministic-governance]]
@@ -294,6 +295,7 @@
 
 **ai-governance**
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Extending Traditional Data Governance Frameworks to Address Large Language Model (LLM) Non-Determinism and Uncertainty About Deployed Behavior|2026-05-09-data-governance-frameworks-llm-nondeterminism-extension]]
 - [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Governance Policy Application: Deterministic Requirements vs Stochastic Large Language Model (LLM) Elements|2026-05-09-governance-policy-determinism-vs-stochastic-llm]]
 - [[Hybrid Architecture Design: Probabilistic Large Language Models (LLMs) for Interpretation, Deterministic Layers for Governance Enforcement|2026-05-09-hybrid-architecture-probabilistic-llm-deterministic-governance]]
@@ -871,6 +873,7 @@
 **compliance**
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Extending Traditional Data Governance Frameworks to Address Large Language Model (LLM) Non-Determinism and Uncertainty About Deployed Behavior|2026-05-09-data-governance-frameworks-llm-nondeterminism-extension]]
 - [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Governance Policy Application: Deterministic Requirements vs Stochastic Large Language Model (LLM) Elements|2026-05-09-governance-policy-determinism-vs-stochastic-llm]]
 - [[Implementation Patterns for Regulatory Compliance in Artificial Intelligence-Driven Data Governance: Policy-as-Code, Guardrails, and Output Validation|2026-05-09-policy-as-code-guardrails-regulatory-ai-governance]]
@@ -1810,6 +1813,7 @@
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[Language Server Protocol (LSP)-style policy surfaces and workforce taxonomies for automatic persistent capability-mismatch detection|2026-05-09-policy-lsp-capability-debt-detection]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Extending Traditional Data Governance Frameworks to Address Large Language Model (LLM) Non-Determinism and Uncertainty About Deployed Behavior|2026-05-09-data-governance-frameworks-llm-nondeterminism-extension]]
 - [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Governance Policy Application: Deterministic Requirements vs Stochastic Large Language Model (LLM) Elements|2026-05-09-governance-policy-determinism-vs-stochastic-llm]]
 - [[Practical Limits of Large Language Model (LLM) Determinism: Temperature Zero, Fixed Seeds, and Constrained Prompts|2026-05-09-llm-determinism-limits-temperature-zero]]
@@ -2376,6 +2380,7 @@
 **llm**
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
+- [[Extending Traditional Data Governance Frameworks to Address Large Language Model (LLM) Non-Determinism and Uncertainty About Deployed Behavior|2026-05-09-data-governance-frameworks-llm-nondeterminism-extension]]
 - [[Data Governance Standards and Regulations Applied to Artificial Intelligence (AI) Systems and Multi-Step Autonomous AI Deployments|2026-05-09-data-governance-standards-ai-agentic-applicability]]
 - [[Governance Policy Application: Deterministic Requirements vs Stochastic Large Language Model (LLM) Elements|2026-05-09-governance-policy-determinism-vs-stochastic-llm]]
 - [[Hybrid Architecture Design: Probabilistic Large Language Models (LLMs) for Interpretation, Deterministic Layers for Governance Enforcement|2026-05-09-hybrid-architecture-probabilistic-llm-deterministic-governance]]
@@ -2855,6 +2860,7 @@
 - [[Process-Risk-Control (PRC) scoring impacts from unstandardized workforce processes|2026-05-09-prc-risk-scoring-unstandardized-workforce-processes]]
 - [[Taxonomy criteria: process inefficiency versus hidden control and dependency risk in workforce workflows|2026-05-09-process-inefficiency-vs-latent-risk-taxonomy]]
 - [[Control deficiencies from bypassing designated workforce record platforms|2026-05-09-system-of-record-bypass-control-deficiencies]]
+- [[Extending Traditional Data Governance Frameworks to Address Large Language Model (LLM) Non-Determinism and Uncertainty About Deployed Behavior|2026-05-09-data-governance-frameworks-llm-nondeterminism-extension]]
 - [[The Software Factory: Organisational Transformation When the Cost of Quality Software Approaches Zero|2026-03-23-software-factory]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
 - [[Keeping research backlog separate from repo improvement backlog|2026-02-27-research-backlog-vs-repo-improvement-backlog]]
