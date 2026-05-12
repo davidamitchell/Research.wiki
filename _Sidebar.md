@@ -1815,6 +1815,7 @@
 
 **governance**
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
+- [[Data product ontology: definition, adoption, and current relevance|2026-05-12-data-product-ontology]]
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[Language Server Protocol (LSP)-style policy surfaces and workforce taxonomies for automatic persistent capability-mismatch detection|2026-05-09-policy-lsp-capability-debt-detection]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
@@ -2258,6 +2259,7 @@
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
+- [[Data product ontology: definition, adoption, and current relevance|2026-05-12-data-product-ontology]]
 - [[Hosted Software-as-a-Service (SaaS) graph database options for knowledge ontology|2026-05-12-graph-db-saas-knowledge-ontology]]
 - [[Why does Software Bill of Materials (SBOM) fail as a complete inventory model for agentic Artificial Intelligence (AI) workloads, and what new conceptual abstractions are required?|2026-05-06-aibom-sbom-conceptual-gaps-theory]]
 - [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
@@ -2864,6 +2866,7 @@
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
 **organisation**
+- [[Data product ontology: definition, adoption, and current relevance|2026-05-12-data-product-ontology]]
 - [[Basel Committee on Banking Supervision (BCBS), International Organization for Standardization (ISO), and National Institute of Standards and Technology (NIST): classifying shadow workforce-system risk|2026-05-09-basel-iso-nist-shadow-workforce-risk-classification]]
 - [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Key-person dependency and Basel execution, delivery, and process-management risk linkage|2026-05-09-key-person-dependency-basel-risk-linkage]]
