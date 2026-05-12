@@ -97,6 +97,7 @@
 
 **agentic-ai**
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
+- [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
 - [[Extending Traditional Data Governance Frameworks to Address Large Language Model (LLM) Non-Determinism and Uncertainty About Deployed Behavior|2026-05-09-data-governance-frameworks-llm-nondeterminism-extension]]
@@ -2253,6 +2254,7 @@
 
 **knowledge-graph**
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
+- [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
 - [[Hosted Software-as-a-Service (SaaS) graph database options for knowledge ontology|2026-05-12-graph-db-saas-knowledge-ontology]]
 - [[Why does Software Bill of Materials (SBOM) fail as a complete inventory model for agentic Artificial Intelligence (AI) workloads, and what new conceptual abstractions are required?|2026-05-06-aibom-sbom-conceptual-gaps-theory]]
 - [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
@@ -4174,6 +4176,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
 - [[Basel Committee on Banking Supervision (BCBS), International Organization for Standardization (ISO), and National Institute of Standards and Technology (NIST): classifying shadow workforce-system risk|2026-05-09-basel-iso-nist-shadow-workforce-risk-classification]]
 - [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Key-person dependency and Basel execution, delivery, and process-management risk linkage|2026-05-09-key-person-dependency-basel-risk-linkage]]
