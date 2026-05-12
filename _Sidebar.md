@@ -98,6 +98,7 @@
 **agentic-ai**
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
+- [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
 - [[Extending Traditional Data Governance Frameworks to Address Large Language Model (LLM) Non-Determinism and Uncertainty About Deployed Behavior|2026-05-09-data-governance-frameworks-llm-nondeterminism-extension]]
@@ -1813,6 +1814,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[Language Server Protocol (LSP)-style policy surfaces and workforce taxonomies for automatic persistent capability-mismatch detection|2026-05-09-policy-lsp-capability-debt-detection]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
@@ -2255,6 +2257,7 @@
 **knowledge-graph**
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
+- [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Hosted Software-as-a-Service (SaaS) graph database options for knowledge ontology|2026-05-12-graph-db-saas-knowledge-ontology]]
 - [[Why does Software Bill of Materials (SBOM) fail as a complete inventory model for agentic Artificial Intelligence (AI) workloads, and what new conceptual abstractions are required?|2026-05-06-aibom-sbom-conceptual-gaps-theory]]
 - [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
@@ -2385,6 +2388,7 @@
 
 **llm**
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
+- [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
 - [[Extending Traditional Data Governance Frameworks to Address Large Language Model (LLM) Non-Determinism and Uncertainty About Deployed Behavior|2026-05-09-data-governance-frameworks-llm-nondeterminism-extension]]
