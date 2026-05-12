@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-12 11:03:22+00:00 | [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?\|2026-05-12-rag-document-drift-agent-behavior]] | agentic-ai, llm, evaluation, workflow, organisation |
 | 2026-05-12 08:21:48+00:00 | [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes\|2026-05-12-knowledge-graph-agentic-runtime-dependency]] | knowledge-graph, agentic-ai, llm, agent-tooling, memory-system |
 | 2026-05-12 08:21:48+00:00 | [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness\|2026-05-12-knowledge-graph-lifecycle-management-agentic]] | knowledge-graph, agentic-ai, workflow |
 | 2026-05-12 08:21:48+00:00 | [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices\|2026-05-12-web-ontologies-production-knowledge-graph-agentic]] | knowledge-graph, agentic-ai, governance, llm |
