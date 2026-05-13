@@ -98,6 +98,7 @@
 **agentic-ai**
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
+- [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Hardware load and Large Language Model (LLM) inference performance: implications for agent reliability|2026-05-12-hardware-load-inference-performance]]
@@ -1821,6 +1822,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Data product ontology: definition, adoption, and current relevance|2026-05-12-data-product-ontology]]
 - [[International Organization for Standardization (ISO) and International Electrotechnical Commission (IEC) 42001:2023 controls, adoption, reputation, and evolution|2026-05-12-iso-iec-42001-aims-controls-adoption-history]]
@@ -2265,6 +2267,7 @@
 
 **knowledge-graph**
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
+- [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Data product ontology: definition, adoption, and current relevance|2026-05-12-data-product-ontology]]
@@ -2877,6 +2880,7 @@
 
 **organisation**
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
+- [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Data product ontology: definition, adoption, and current relevance|2026-05-12-data-product-ontology]]
 - [[Basel Committee on Banking Supervision (BCBS), International Organization for Standardization (ISO), and National Institute of Standards and Technology (NIST): classifying shadow workforce-system risk|2026-05-09-basel-iso-nist-shadow-workforce-risk-classification]]
 - [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
