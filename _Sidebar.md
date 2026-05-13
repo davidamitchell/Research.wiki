@@ -100,6 +100,7 @@
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
+- [[Open Digital Rights Language (ODRL) policies in Knowledge Graphs for software-agent access control and usage governance|2026-05-12-odrl-policies-knowledge-graph-agentic-access]]
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Hardware load and Large Language Model (LLM) inference performance: implications for agent reliability|2026-05-12-hardware-load-inference-performance]]
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
@@ -1823,6 +1824,7 @@
 
 **governance**
 - [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
+- [[Open Digital Rights Language (ODRL) policies in Knowledge Graphs for software-agent access control and usage governance|2026-05-12-odrl-policies-knowledge-graph-agentic-access]]
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Data product ontology: definition, adoption, and current relevance|2026-05-12-data-product-ontology]]
 - [[International Organization for Standardization (ISO) and International Electrotechnical Commission (IEC) 42001:2023 controls, adoption, reputation, and evolution|2026-05-12-iso-iec-42001-aims-controls-adoption-history]]
@@ -2269,6 +2271,7 @@
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
+- [[Open Digital Rights Language (ODRL) policies in Knowledge Graphs for software-agent access control and usage governance|2026-05-12-odrl-policies-knowledge-graph-agentic-access]]
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
 - [[Data product ontology: definition, adoption, and current relevance|2026-05-12-data-product-ontology]]
 - [[Hosted Software-as-a-Service (SaaS) graph database options for knowledge ontology|2026-05-12-graph-db-saas-knowledge-ontology]]
@@ -3514,6 +3517,7 @@
 - [[Formal intent specification and language choice for AI alignment in agentic coding systems|2026-03-10-formal-spec-intent-alignment-agentic-coding]]
 
 **ricardian-contracts**
+- [[Open Digital Rights Language (ODRL) policies in Knowledge Graphs for software-agent access control and usage governance|2026-05-12-odrl-policies-knowledge-graph-agentic-access]]
 - [[Cryptographic preservation and runtime evaluation of original intent: a representation formalism for Getting Started phase intent that is simultaneously verifiable and semantically stable across the full operational lifecycle|2026-04-27-cryptographic-intent-preservation-runtime-evaluation]]
 - [[Ricardian Contract model: history, current state, and latest research|2026-03-14-ricardian-contract-model]]
 
