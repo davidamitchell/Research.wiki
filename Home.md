@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-13 19:34:45+00:00 | [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems\|2026-05-13-agent-process-reliability-architecture]] | agentic-ai, workflow, organisation, evaluation, llm, memory-system |
 | 2026-05-12 11:03:22+00:00 | [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?\|2026-05-12-rag-document-drift-agent-behavior]] | agentic-ai, llm, evaluation, workflow, organisation |
 | 2026-05-12 08:21:48+00:00 | [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes\|2026-05-12-knowledge-graph-agentic-runtime-dependency]] | knowledge-graph, agentic-ai, llm, agent-tooling, memory-system |
 | 2026-05-12 08:21:48+00:00 | [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies\|2026-05-12-knowledge-graph-data-product-agentic]] | knowledge-graph, agentic-ai, governance, organisation |
