@@ -79,6 +79,7 @@
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 
 **agent-tooling**
+- [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[What is the architecture and practical applicability of OpenFactCheck as an automated, claim-level fact-checking pipeline for Artificial Intelligence (AI)-generated content?|2026-05-06-openfactcheck-ai-fact-checking-pipeline]]
 - [[What adversarial review and red-teaming methods are most effective for detecting shallow reasoning in Artificial Intelligence (AI)-generated research findings before finalisation, and how should they be implemented as prompt-only instructions?|2026-05-02-adversarial-review-methods-ai-research-quality]]
@@ -97,6 +98,7 @@
 
 **agentic-ai**
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
+- [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
@@ -1825,6 +1827,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Open Digital Rights Language (ODRL) policies in Knowledge Graphs for software-agent access control and usage governance|2026-05-12-odrl-policies-knowledge-graph-agentic-access]]
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
@@ -2406,6 +2409,7 @@
 
 **llm**
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
+- [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[Web ontologies in production Knowledge Graphs for multi-step Artificial Intelligence (AI) agents: Resource Description Framework (RDF), Web Ontology Language (OWL), RDF Schema (RDFS), Simple Knowledge Organization System (SKOS), and Schema.org best practices|2026-05-12-web-ontologies-production-knowledge-graph-agentic]]
@@ -4209,6 +4213,7 @@
 
 **workflow**
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
+- [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
 - [[Knowledge Graph lifecycle management for multi-step software agents: schema versioning, entity resolution, and knowledge freshness|2026-05-12-knowledge-graph-lifecycle-management-agentic]]
 - [[Basel Committee on Banking Supervision (BCBS), International Organization for Standardization (ISO), and National Institute of Standards and Technology (NIST): classifying shadow workforce-system risk|2026-05-09-basel-iso-nist-shadow-workforce-risk-classification]]
