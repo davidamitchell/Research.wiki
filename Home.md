@@ -5,6 +5,7 @@ Completed research items, most recent first.
 | Date | Title | Tags |
 |------|-------|------|
 | 2026-05-14 18:48:56+00:00 | [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers\|2026-05-14-org-failure-modes-accountability-gaps]] | organisation, organisational-design, organisational-theory |
+| 2026-05-14 18:48:56+00:00 | [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams\|2026-05-14-org-failure-modes-cohort-demand-domain-it]] | organisation, organisational-design, organisational-theory |
 | 2026-05-13 21:41:19+00:00 | [[What is Anthropic's '4D' framework for Artificial Intelligence (AI) fluency, what are its four components and their definitions, and how does it compare to other published frameworks for taxonomising and compartmentalising AI agent terminology and concepts?\|2026-05-13-anthropic-4d-framework-ai-agent-taxonomy]] | agentic-ai, llm, evaluation, workflow |
 | 2026-05-13 19:34:45+00:00 | [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems\|2026-05-13-agent-process-reliability-architecture]] | agentic-ai, workflow, organisation, evaluation, llm, memory-system |
 | 2026-05-13 19:07:27+00:00 | [[Graph database landscape: pricing, total cost of ownership, interoperability, support, and hiring\|2026-05-13-graph-db-landscape-tco-interoperability]] | knowledge-graph, ai-platform, organisation |

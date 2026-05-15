@@ -2896,6 +2896,7 @@
 
 **organisation**
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
+- [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
 - [[Graph database landscape: pricing, total cost of ownership, interoperability, support, and hiring|2026-05-13-graph-db-landscape-tco-interoperability]]
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
@@ -2928,6 +2929,7 @@
 
 **organisational-design**
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
+- [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Process-Risk-Control (PRC) scoring impacts from unstandardized workforce processes|2026-05-09-prc-risk-scoring-unstandardized-workforce-processes]]
 - [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]]
@@ -2954,6 +2956,7 @@
 
 **organisational-theory**
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
+- [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Build vs improve tradeoff: how should organisations allocate effort between feature delivery and throughput-improvement work, and what do theoretical models imply for velocity, quality, and Pareto-shaped outcomes?|2026-05-09-build-vs-improve-throughput-tradeoff]]
 - [[Bureaucracy growth and the boomer generation hypothesis|2026-03-26-bureaucracy-growth-and-the-boomer-generation-hypothesis]]
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
