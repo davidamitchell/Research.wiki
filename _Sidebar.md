@@ -1830,6 +1830,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 - [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Open Digital Rights Language (ODRL) policies in Knowledge Graphs for software-agent access control and usage governance|2026-05-12-odrl-policies-knowledge-graph-agentic-access]]
@@ -2897,6 +2898,7 @@
 **organisation**
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
 - [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
+- [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
 - [[Graph database landscape: pricing, total cost of ownership, interoperability, support, and hiring|2026-05-13-graph-db-landscape-tco-interoperability]]
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
@@ -2930,6 +2932,7 @@
 **organisational-design**
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
 - [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
+- [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 - [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Process-Risk-Control (PRC) scoring impacts from unstandardized workforce processes|2026-05-09-prc-risk-scoring-unstandardized-workforce-processes]]
 - [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]]
@@ -3221,6 +3224,7 @@
 - [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 
 **product-management**
+- [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
 
 **product-strategy**
@@ -3245,6 +3249,9 @@
 
 **project-development**
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
+
+**project-management**
+- [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 
 **prompt-engineering**
 - [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
