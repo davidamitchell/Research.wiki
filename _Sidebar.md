@@ -97,6 +97,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Endsley Model of Situational Awareness deep dive|2026-05-14-endsley-model-situational-awareness-deep-dive]]
 - [[What is Anthropic's '4D' framework for Artificial Intelligence (AI) fluency, what are its four components and their definitions, and how does it compare to other published frameworks for taxonomising and compartmentalising AI agent terminology and concepts?|2026-05-13-anthropic-4d-framework-ai-agent-taxonomy]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
 - [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
@@ -1529,6 +1530,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[Endsley Model of Situational Awareness deep dive|2026-05-14-endsley-model-situational-awareness-deep-dive]]
 - [[What is Anthropic's '4D' framework for Artificial Intelligence (AI) fluency, what are its four components and their definitions, and how does it compare to other published frameworks for taxonomising and compartmentalising AI agent terminology and concepts?|2026-05-13-anthropic-4d-framework-ai-agent-taxonomy]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
