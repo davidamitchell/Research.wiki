@@ -1639,6 +1639,9 @@
 **financial-forecasting**
 - [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations|2026-03-13-financial-forecasting-it-run-costs]]
 
+**financial-governance**
+- [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
+
 **financial-regulation**
 - [[How can enterprise Artificial Intelligence (AI) and low-code governance frameworks be aligned with regulatory and compliance requirements?|2026-04-26-ai-lowcode-regulatory-compliance-alignment]]
 
@@ -1831,6 +1834,7 @@
 
 **governance**
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
+- [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
 - [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Open Digital Rights Language (ODRL) policies in Knowledge Graphs for software-agent access control and usage governance|2026-05-12-odrl-policies-knowledge-graph-agentic-access]]
@@ -2899,6 +2903,7 @@
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
 - [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
+- [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
 - [[Graph database landscape: pricing, total cost of ownership, interoperability, support, and hiring|2026-05-13-graph-db-landscape-tco-interoperability]]
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
@@ -2933,6 +2938,7 @@
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
 - [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
+- [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
 - [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Process-Risk-Control (PRC) scoring impacts from unstandardized workforce processes|2026-05-09-prc-risk-scoring-unstandardized-workforce-processes]]
 - [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]]
@@ -3563,6 +3569,7 @@
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
 
 **risk-management**
+- [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]
 - [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?|2026-02-28-ai-line-1-line-2-risk-agents]]
