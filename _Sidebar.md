@@ -1835,6 +1835,7 @@
 **governance**
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 - [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
+- [[Organisational failure modes: vendor non-compliance with or absence of implementation standards|2026-05-14-org-failure-modes-vendor-standards-gaps]]
 - [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[Knowledge Graph as a data product: data mesh principles, contracts, and ownership for software-agent runtime dependencies|2026-05-12-knowledge-graph-data-product-agentic]]
 - [[Open Digital Rights Language (ODRL) policies in Knowledge Graphs for software-agent access control and usage governance|2026-05-12-odrl-policies-knowledge-graph-agentic-access]]
@@ -2904,6 +2905,7 @@
 - [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 - [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
+- [[Organisational failure modes: vendor non-compliance with or absence of implementation standards|2026-05-14-org-failure-modes-vendor-standards-gaps]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
 - [[Graph database landscape: pricing, total cost of ownership, interoperability, support, and hiring|2026-05-13-graph-db-landscape-tco-interoperability]]
 - [[When Retrieval-Augmented Generation source documents change after agent build and test, what failure modes and behavioral regressions arise, and what dependency and change management practices exist to detect, govern, and mitigate them?|2026-05-12-rag-document-drift-agent-behavior]]
@@ -2939,6 +2941,7 @@
 - [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 - [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
+- [[Organisational failure modes: vendor non-compliance with or absence of implementation standards|2026-05-14-org-failure-modes-vendor-standards-gaps]]
 - [[Control Objectives for Information and Related Technologies (COBIT) and Capability Maturity Model Integration (CMMI): process-definition requirements for risk mitigation|2026-05-09-cobit-cmmi-defined-process-risk-mitigation]]
 - [[Process-Risk-Control (PRC) scoring impacts from unstandardized workforce processes|2026-05-09-prc-risk-scoring-unstandardized-workforce-processes]]
 - [[Prof Suraj Srinivasan's automation and augmentation scores: which job roles will Artificial Intelligence replace entirely?|2026-05-01-srinivasan-ai-automation-augmentation-role-replacement]]
@@ -3999,6 +4002,7 @@
 - [[Technology Capability Models: Survey, Comparison, and Recommendation for Multi-Level IT Capability Mapping|2026-03-21-technology-capability-models]]
 
 **technical-debt**
+- [[Organisational failure modes: vendor non-compliance with or absence of implementation standards|2026-05-14-org-failure-modes-vendor-standards-gaps]]
 - [[Build vs improve tradeoff: how should organisations allocate effort between feature delivery and throughput-improvement work, and what do theoretical models imply for velocity, quality, and Pareto-shaped outcomes?|2026-05-09-build-vs-improve-throughput-tradeoff]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
@@ -4186,6 +4190,9 @@
 **vendor-governance**
 - [[What architectural capabilities and contractual conditions are required to maintain multi-platform portability and mitigate Artificial Intelligence (AI) vendor lock-in risk?|2026-05-02-vendor-lock-in-portability-multi-platform-ai]]
 - [[What constraints do vendor platforms impose on governance, and how should enterprises design compensating controls for Artificial Intelligence (AI) and low-code systems?|2026-04-26-vendor-platform-governance-constraints-compensating-controls]]
+
+**vendor-management**
+- [[Organisational failure modes: vendor non-compliance with or absence of implementation standards|2026-05-14-org-failure-modes-vendor-standards-gaps]]
 
 **venture-capital**
 - [[AI Funding and Capital Investment Landscape|2026-04-02-ai-funding-and-capital-investment-landscape]]
