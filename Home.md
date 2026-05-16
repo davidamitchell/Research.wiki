@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-15 19:59:47+00:00 | [[Universal Entity Lifecycle Governance Framework (UELGF) 8-layer organisational context model: evolution from static classification to a live, queryable knowledge graph for policy coherence and Confidentiality, Integrity, and Availability (CIA)-tiered enforcement\|2026-05-15-uelgf-live-queryable-knowledge-graph]] | uelgf, knowledge-graph, ontology, policy-coherence, cia-classification, regulated-banking |
 | 2026-05-15 19:57:36+00:00 | [[Ontology landscape for curated lexical and structured enterprise context\|2026-05-15-ontology-landscape-for-curated-enterprise-context]] | knowledge-graph, llm, organisation, workflow |
 | 2026-05-14 19:05:57+00:00 | [[Empirical evidence on rollout of organisation-wide low-code and no-code programs\|2026-05-14-citizen-development-rollout-empirical-evidence]] | citizen-development, organisation, governance, workflow |
 | 2026-05-14 18:48:56+00:00 | [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers\|2026-05-14-org-failure-modes-accountability-gaps]] | organisation, organisational-design, organisational-theory |
