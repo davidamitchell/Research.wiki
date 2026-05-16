@@ -80,6 +80,7 @@
 
 **agent-tooling**
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
+- [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
 - [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[What is the architecture and practical applicability of OpenFactCheck as an automated, claim-level fact-checking pipeline for Artificial Intelligence (AI)-generated content?|2026-05-06-openfactcheck-ai-fact-checking-pipeline]]
@@ -101,6 +102,7 @@
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
+- [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
 - [[Declaration of the Independence of Cyberspace: origins, impacts, and Artificial Intelligence-era implications|2026-05-15-declaration-independence-cyberspace-ai-risk]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
 - [[Endsley Model of Situational Awareness deep dive|2026-05-14-endsley-model-situational-awareness-deep-dive]]
@@ -1545,6 +1547,7 @@
 **evaluation**
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
+- [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
 - [[Endsley Model of Situational Awareness deep dive|2026-05-14-endsley-model-situational-awareness-deep-dive]]
 - [[What is Anthropic's '4D' framework for Artificial Intelligence (AI) fluency, what are its four components and their definitions, and how does it compare to other published frameworks for taxonomising and compartmentalising AI agent terminology and concepts?|2026-05-13-anthropic-4d-framework-ai-agent-taxonomy]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
@@ -2443,6 +2446,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
 - [[What is Anthropic's '4D' framework for Artificial Intelligence (AI) fluency, what are its four components and their definitions, and how does it compare to other published frameworks for taxonomising and compartmentalising AI agent terminology and concepts?|2026-05-13-anthropic-4d-framework-ai-agent-taxonomy]]
@@ -4286,6 +4290,7 @@
 **workflow**
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
+- [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
 - [[Empirical evidence on rollout of organisation-wide low-code and no-code programs|2026-05-14-citizen-development-rollout-empirical-evidence]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
