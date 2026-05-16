@@ -6,6 +6,7 @@ Completed research items, most recent first.
 |------|-------|------|
 | 2026-05-16 05:29:48+00:00 | [[Decommission Trigger Design for Temporary Bridge Agents\|2026-05-16-decommission-trigger-design-for-do-mode-agents]] | agentic-ai, workflow, organisation, agent-tooling, systems-capability-debt |
 | 2026-05-16 05:29:48+00:00 | [[IT Throughput Constraint Magnitude and Debt Accumulation Rate\|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]] | organisation, workflow, evaluation, agentic-coding |
+| 2026-05-16 05:29:48+00:00 | [[Variance Control Comparison Across Delivery Modes\|2026-05-16-variance-control-comparison-across-delivery-modes]] | agentic-ai, agentic-coding, evaluation, workflow |
 | 2026-05-16 05:29:47+00:00 | [[Agent Operational Cost vs Gap Closure Cost\|2026-05-16-agent-operational-cost-vs-gap-closure-cost]] | agentic-ai, agentic-coding, organisation, evaluation |
 | 2026-05-16 05:29:47+00:00 | [[Temporary Automation Demand Persistence and Core Capability Investment Displacement\|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]] | agentic-ai, organisation, workflow, evaluation |
 | 2026-05-16 05:29:47+00:00 | [[External Dependency Surface Taxonomy for Production LLM Agents\|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]] | agentic-ai, llm, agent-tooling, workflow, evaluation |

@@ -100,6 +100,7 @@
 
 **agentic-ai**
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
+- [[Variance Control Comparison Across Delivery Modes|2026-05-16-variance-control-comparison-across-delivery-modes]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
 - [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
@@ -261,6 +262,7 @@
 
 **agentic-coding**
 - [[IT Throughput Constraint Magnitude and Debt Accumulation Rate|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]]
+- [[Variance Control Comparison Across Delivery Modes|2026-05-16-variance-control-comparison-across-delivery-modes]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
@@ -1547,6 +1549,7 @@
 
 **evaluation**
 - [[IT Throughput Constraint Magnitude and Debt Accumulation Rate|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]]
+- [[Variance Control Comparison Across Delivery Modes|2026-05-16-variance-control-comparison-across-delivery-modes]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
 - [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
@@ -4293,6 +4296,7 @@
 **workflow**
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[IT Throughput Constraint Magnitude and Debt Accumulation Rate|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]]
+- [[Variance Control Comparison Across Delivery Modes|2026-05-16-variance-control-comparison-across-delivery-modes]]
 - [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
 - [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
