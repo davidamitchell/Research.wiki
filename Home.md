@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-16 05:29:48+00:00 | [[Decommission Trigger Design for Temporary Bridge Agents\|2026-05-16-decommission-trigger-design-for-do-mode-agents]] | agentic-ai, workflow, organisation, agent-tooling, systems-capability-debt |
 | 2026-05-16 05:29:47+00:00 | [[Agent Operational Cost vs Gap Closure Cost\|2026-05-16-agent-operational-cost-vs-gap-closure-cost]] | agentic-ai, agentic-coding, organisation, evaluation |
 | 2026-05-15 19:59:47+00:00 | [[Universal Entity Lifecycle Governance Framework (UELGF) 8-layer organisational context model: evolution from static classification to a live, queryable knowledge graph for policy coherence and Confidentiality, Integrity, and Availability (CIA)-tiered enforcement\|2026-05-15-uelgf-live-queryable-knowledge-graph]] | uelgf, knowledge-graph, ontology, policy-coherence, cia-classification, regulated-banking |
 | 2026-05-15 19:57:36+00:00 | [[Ontology landscape for curated lexical and structured enterprise context\|2026-05-15-ontology-landscape-for-curated-enterprise-context]] | knowledge-graph, llm, organisation, workflow |

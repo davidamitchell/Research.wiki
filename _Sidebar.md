@@ -79,6 +79,7 @@
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 
 **agent-tooling**
+- [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[What is the architecture and practical applicability of OpenFactCheck as an automated, claim-level fact-checking pipeline for Artificial Intelligence (AI)-generated content?|2026-05-06-openfactcheck-ai-fact-checking-pipeline]]
@@ -97,6 +98,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[Declaration of the Independence of Cyberspace: origins, impacts, and Artificial Intelligence-era implications|2026-05-15-declaration-independence-cyberspace-ai-risk]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
@@ -2927,6 +2929,7 @@
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
 **organisation**
+- [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
 - [[Empirical evidence on rollout of organisation-wide low-code and no-code programs|2026-05-14-citizen-development-rollout-empirical-evidence]]
@@ -3979,6 +3982,7 @@
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **systems-capability-debt**
+- [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[How do coupled enterprise risks manifest differently in agentic Artificial Intelligence (AI), meaning autonomous multi-step systems, versus generative AI deployments, and what integrated risk frameworks best predict cascading failures?|2026-05-08-integrated-cascading-failure-agentic-vs-generative-ai-risk]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF): decommission lifecycle, trigger taxonomy, procedural requirements by confidentiality, integrity, and availability (CIA) tier, ghost-entity detection and remediation, and the dependency-elimination trigger as the formal connection to systems capability debt|2026-04-27-uelgf-decommission-lifecycle]]
@@ -4277,6 +4281,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
 - [[Empirical evidence on rollout of organisation-wide low-code and no-code programs|2026-05-14-citizen-development-rollout-empirical-evidence]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
