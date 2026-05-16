@@ -100,6 +100,7 @@
 **agentic-ai**
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
+- [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
 - [[Declaration of the Independence of Cyberspace: origins, impacts, and Artificial Intelligence-era implications|2026-05-15-declaration-independence-cyberspace-ai-risk]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
 - [[Endsley Model of Situational Awareness deep dive|2026-05-14-endsley-model-situational-awareness-deep-dive]]
@@ -1543,6 +1544,7 @@
 
 **evaluation**
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
+- [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
 - [[Endsley Model of Situational Awareness deep dive|2026-05-14-endsley-model-situational-awareness-deep-dive]]
 - [[What is Anthropic's '4D' framework for Artificial Intelligence (AI) fluency, what are its four components and their definitions, and how does it compare to other published frameworks for taxonomising and compartmentalising AI agent terminology and concepts?|2026-05-13-anthropic-4d-framework-ai-agent-taxonomy]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
@@ -2931,6 +2933,7 @@
 **organisation**
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
+- [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
 - [[Empirical evidence on rollout of organisation-wide low-code and no-code programs|2026-05-14-citizen-development-rollout-empirical-evidence]]
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
@@ -4282,6 +4285,7 @@
 
 **workflow**
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
+- [[Temporary Automation Demand Persistence and Core Capability Investment Displacement|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
 - [[Empirical evidence on rollout of organisation-wide low-code and no-code programs|2026-05-14-citizen-development-rollout-empirical-evidence]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
