@@ -97,6 +97,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[Declaration of the Independence of Cyberspace: origins, impacts, and Artificial Intelligence-era implications|2026-05-15-declaration-independence-cyberspace-ai-risk]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
 - [[Endsley Model of Situational Awareness deep dive|2026-05-14-endsley-model-situational-awareness-deep-dive]]
@@ -254,6 +255,7 @@
 - [[Large Language Model (LLM)-as-judge as pipeline validation checkpoints: who is defining and operationalising this pattern|2026-04-28-llm-as-judge-pipeline-validation-checkpoints]]
 
 **agentic-coding**
+- [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[What metrics beyond code acceptance rates best capture net organisational value when Artificial Intelligence (AI) coding tools are adopted with productivity mandates, and how do speed-focused incentives create hidden quality costs in high-volume agentic AI workflows?|2026-05-08-productivity-incentive-metrics-quality-review-agentic-ai]]
 - [[What criteria define tasks where Artificial Intelligence (AI) coding agents reliably add value versus where they introduce systemic risk?|2026-05-01-appropriate-task-selection-coding-agents]]
@@ -1538,6 +1540,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[Endsley Model of Situational Awareness deep dive|2026-05-14-endsley-model-situational-awareness-deep-dive]]
 - [[What is Anthropic's '4D' framework for Artificial Intelligence (AI) fluency, what are its four components and their definitions, and how does it compare to other published frameworks for taxonomising and compartmentalising AI agent terminology and concepts?|2026-05-13-anthropic-4d-framework-ai-agent-taxonomy]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
@@ -2924,6 +2927,7 @@
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
 **organisation**
+- [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
 - [[Empirical evidence on rollout of organisation-wide low-code and no-code programs|2026-05-14-citizen-development-rollout-empirical-evidence]]
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
