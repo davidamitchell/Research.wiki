@@ -103,6 +103,7 @@
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
+- [[Kona and Aleph at their core, with Lean and unifying concepts|2026-05-17-kona-aleph-lean-unifying-concepts]]
 - [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
 - [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
@@ -1767,6 +1768,7 @@
 **formal-methods**
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
+- [[Kona and Aleph at their core, with Lean and unifying concepts|2026-05-17-kona-aleph-lean-unifying-concepts]]
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
 - [[Reliable Software in the LLM Era|2026-03-14-reliable-software-llm-era]]
 - [[Can organisational intent be expressed as a formally structured specification from which artefacts are derived and consistency is machine-checked?|2026-03-14-organisational-intent-formal-specification]]
@@ -2438,6 +2440,7 @@
 - [[Anthropic Claude Code leak: architecture, prompting, and hidden features|2026-04-02-anthropic-claude-code-leak-architecture-prompting-and-hidden-features]]
 
 **lean**
+- [[Kona and Aleph at their core, with Lean and unifying concepts|2026-05-17-kona-aleph-lean-unifying-concepts]]
 - [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
 - [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
 - [[More formal proof engineering: Leanstral and Artificial Intelligence (AI)-assisted formal verification|2026-03-18-formal-proof-engineering-leanstral]]
@@ -4155,6 +4158,9 @@
 
 **thematic-analysis**
 - [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus|2026-03-03-cross-item-synthesis-meta-insights]]
+
+**theorem-proving**
+- [[Kona and Aleph at their core, with Lean and unifying concepts|2026-05-17-kona-aleph-lean-unifying-concepts]]
 
 **theory-of-constraints**
 - [[Backpressure Infrastructure and the Theory of Constraints|2026-04-01-backpressure-theory-of-constraints]]
