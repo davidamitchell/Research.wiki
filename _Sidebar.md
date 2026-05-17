@@ -107,6 +107,7 @@
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
 - [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Microsoft Copilot Studio: full feature and capability survey|2026-05-17-ms-copilot-studio-capabilities]]
+- [[ServiceNow Artificial Intelligence (AI) Control Tower: full feature and capability survey|2026-05-17-servicenow-ai-control-tower-capabilities]]
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Variance Control Comparison Across Delivery Modes|2026-05-16-variance-control-comparison-across-delivery-modes]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
@@ -331,6 +332,7 @@
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
 - [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Microsoft Copilot Studio: full feature and capability survey|2026-05-17-ms-copilot-studio-capabilities]]
+- [[ServiceNow Artificial Intelligence (AI) Control Tower: full feature and capability survey|2026-05-17-servicenow-ai-control-tower-capabilities]]
 - [[Declaration of the Independence of Cyberspace: origins, impacts, and Artificial Intelligence-era implications|2026-05-15-declaration-independence-cyberspace-ai-risk]]
 - [[International Organization for Standardization (ISO) and International Electrotechnical Commission (IEC) 42001:2023 controls, adoption, reputation, and evolution|2026-05-12-iso-iec-42001-aims-controls-adoption-history]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
@@ -390,6 +392,7 @@
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
 - [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Microsoft Copilot Studio: full feature and capability survey|2026-05-17-ms-copilot-studio-capabilities]]
+- [[ServiceNow Artificial Intelligence (AI) Control Tower: full feature and capability survey|2026-05-17-servicenow-ai-control-tower-capabilities]]
 - [[Graph database landscape: pricing, total cost of ownership, interoperability, support, and hiring|2026-05-13-graph-db-landscape-tco-interoperability]]
 - [[Hardware load and Large Language Model (LLM) inference performance: implications for agent reliability|2026-05-12-hardware-load-inference-performance]]
 - [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
@@ -1465,6 +1468,7 @@
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
 - [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Microsoft Copilot Studio: full feature and capability survey|2026-05-17-ms-copilot-studio-capabilities]]
+- [[ServiceNow Artificial Intelligence (AI) Control Tower: full feature and capability survey|2026-05-17-servicenow-ai-control-tower-capabilities]]
 - [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
@@ -2866,6 +2870,7 @@
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 
 **now-assist**
+- [[ServiceNow Artificial Intelligence (AI) Control Tower: full feature and capability survey|2026-05-17-servicenow-ai-control-tower-capabilities]]
 - [[What introspection, export, and control surfaces actually exist across production agentic Artificial Intelligence (AI) platforms: a comparative analysis of Amazon Web Services (AWS) Bedrock Agents, Microsoft 365 Copilot, Salesforce Agentforce, and ServiceNow Now Assist?|2026-05-06-aibom-platform-observability-control-comparison]]
 - [[ServiceNow workflow orchestration and agentic Artificial Intelligence (AI) roadmap: what does ServiceNow currently provide for AI agent orchestration and governance, and what does their public roadmap indicate about future agentic AI capabilities?|2026-04-27-servicenow-orchestration-agentic-ai-roadmap]]
 - [[ServiceNow AI: Knowledge Management, RAG Pipelines, and Agent Frameworks|2026-03-08-servicenow-ai-knowledge-rag-agents]]
@@ -2884,6 +2889,7 @@
 **observability**
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
+- [[ServiceNow Artificial Intelligence (AI) Control Tower: full feature and capability survey|2026-05-17-servicenow-ai-control-tower-capabilities]]
 - [[What are the primary behavioural and structural drivers of unsanctioned AI adoption after official tool rollout, and how effective are current governance mechanisms at containing unsanctioned AI systems that can call tools or take multi-step actions compared to earlier shadow IT waves?|2026-05-08-shadow-ai-behavioral-drivers-governance-effectiveness]]
 - [[What security and governance risks can a declared and runtime-observed inventory of models, prompts, retrieval sources, tools, memory, and delegation artifacts realistically mitigate for tool-using, stateful Artificial Intelligence (AI) workloads, and where does it create false assurance?|2026-05-06-aibom-effectiveness-risk-mitigation-limits]]
 - [[What introspection, export, and control surfaces actually exist across production agentic Artificial Intelligence (AI) platforms: a comparative analysis of Amazon Web Services (AWS) Bedrock Agents, Microsoft 365 Copilot, Salesforce Agentforce, and ServiceNow Now Assist?|2026-05-06-aibom-platform-observability-control-comparison]]
@@ -3828,6 +3834,7 @@
 - [[LanceDB index rebuild speed from git: enabling stateless deployment|2026-03-08-lancedb-index-rebuild-from-git]]
 
 **servicenow**
+- [[ServiceNow Artificial Intelligence (AI) Control Tower: full feature and capability survey|2026-05-17-servicenow-ai-control-tower-capabilities]]
 - [[Enterprise data stack value-distribution frameworks: what frameworks - including the seven-layer stack and Software Repricing Matrix discussed in the April 2026 ServiceNow investment analysis - are most useful for understanding where durable value accumulates in enterprise technology stacks, especially at the governance layer?|2026-04-27-enterprise-stack-value-distribution-governance-frameworks]]
 - [[Governance-as-moat thesis and prior research implications: how does the argument that governance is the durable value layer in Artificial Intelligence (AI)-augmented enterprise stacks validate, challenge, or extend the AI governance architecture frameworks developed in the prior research programme?|2026-04-27-governance-moat-prior-research-implications]]
 - [[ServiceNow workflow orchestration and agentic Artificial Intelligence (AI) roadmap: what does ServiceNow currently provide for AI agent orchestration and governance, and what does their public roadmap indicate about future agentic AI capabilities?|2026-04-27-servicenow-orchestration-agentic-ai-roadmap]]
