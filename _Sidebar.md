@@ -104,6 +104,7 @@
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
+- [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Variance Control Comparison Across Delivery Modes|2026-05-16-variance-control-comparison-across-delivery-modes]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
@@ -326,6 +327,7 @@
 **ai-governance**
 - [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
+- [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Declaration of the Independence of Cyberspace: origins, impacts, and Artificial Intelligence-era implications|2026-05-15-declaration-independence-cyberspace-ai-risk]]
 - [[International Organization for Standardization (ISO) and International Electrotechnical Commission (IEC) 42001:2023 controls, adoption, reputation, and evolution|2026-05-12-iso-iec-42001-aims-controls-adoption-history]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
@@ -383,6 +385,7 @@
 **ai-platform**
 - [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
+- [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Graph database landscape: pricing, total cost of ownership, interoperability, support, and hiring|2026-05-13-graph-db-landscape-tco-interoperability]]
 - [[Hardware load and Large Language Model (LLM) inference performance: implications for agent reliability|2026-05-12-hardware-load-inference-performance]]
 - [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
@@ -1455,6 +1458,7 @@
 **enterprise**
 - [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
+- [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
@@ -1568,6 +1572,7 @@
 
 **evaluation**
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
+- [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[IT Throughput Constraint Magnitude and Debt Accumulation Rate|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]]
 - [[Variance Control Comparison Across Delivery Modes|2026-05-16-variance-control-comparison-across-delivery-modes]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
@@ -2480,6 +2485,7 @@
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
+- [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
@@ -2716,6 +2722,7 @@
 - [[Agent evaluation framework: cross-repo pattern analysis, commonality detection, and regression identification|2026-03-10-agent-evaluation-cross-repo-analysis]]
 
 **microsoft**
+- [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Security, Compliance, and Governance Risks of Using Generative AI (GenAI) Tools Such as Microsoft 365 (M365) Copilot on Sensitive, Confidential, or Classified Data in Regulated Environments|2026-05-10-m365-copilot-sensitive-data-security-governance-risks]]
 - [[What architectural capabilities and contractual conditions are required to maintain multi-platform portability and mitigate Artificial Intelligence (AI) vendor lock-in risk?|2026-05-02-vendor-lock-in-portability-multi-platform-ai]]
 - [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
@@ -3510,6 +3517,7 @@
 **regulated-enterprise**
 - [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
+- [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[What are the primary behavioural and structural drivers of unsanctioned AI adoption after official tool rollout, and how effective are current governance mechanisms at containing unsanctioned AI systems that can call tools or take multi-step actions compared to earlier shadow IT waves?|2026-05-08-shadow-ai-behavioral-drivers-governance-effectiveness]]
@@ -4338,6 +4346,7 @@
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
+- [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[IT Throughput Constraint Magnitude and Debt Accumulation Rate|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]]
 - [[Variance Control Comparison Across Delivery Modes|2026-05-16-variance-control-comparison-across-delivery-modes]]
