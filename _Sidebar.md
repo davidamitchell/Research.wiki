@@ -100,6 +100,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
@@ -2497,6 +2498,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
@@ -2998,6 +3000,7 @@
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
 **organisation**
+- [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[IT Throughput Constraint Magnitude and Debt Accumulation Rate|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]]
@@ -4369,6 +4372,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]

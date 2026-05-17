@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-17 20:33:05+00:00 | [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation\|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]] | agentic-ai, llm, organisation, workflow |
 | 2026-05-17 11:18:46+00:00 | [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks\|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]] | agentic-ai, llm, observability, workflow, invariants |
 | 2026-05-17 11:18:46+00:00 | [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols\|2026-05-17-layered-reasoning-state-abstraction-interfaces]] | agentic-ai, llm, invariants, workflow, formal-methods |
 | 2026-05-17 11:18:46+00:00 | [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals\|2026-05-17-policy-enforcement-formal-verification-energy-functions]] | policy, formal-methods, verification, governance, agentic-ai |
