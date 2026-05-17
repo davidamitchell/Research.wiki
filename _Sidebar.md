@@ -79,6 +79,7 @@
 - [[Applied context engineering: skills, workflows, and best practices for agent development|2026-03-22-applied-context-engineering-agent-workflows]]
 
 **agent-tooling**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[External Dependency Surface Taxonomy for Production LLM Agents|2026-05-16-external-dependency-surface-taxonomy-for-production-llm-agents]]
 - [[Agent-to-Agent (A2A)-to-tool-calling unification: impact on orchestration overhead and reasoning accuracy in hierarchical multi-agent systems|2026-05-13-a2a-tool-calling-orchestration-overhead]]
@@ -99,6 +100,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[Variance Control Comparison Across Delivery Modes|2026-05-16-variance-control-comparison-across-delivery-modes]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
@@ -319,6 +321,7 @@
 - [[What is Yann LeCun's complete argument against Large Language Models as a path to autonomous machine intelligence, and what is the precise technical basis for each claim?|2026-04-26-lecun-llm-critique-primary-sources]]
 
 **ai-governance**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[Declaration of the Independence of Cyberspace: origins, impacts, and Artificial Intelligence-era implications|2026-05-15-declaration-independence-cyberspace-ai-risk]]
 - [[International Organization for Standardization (ISO) and International Electrotechnical Commission (IEC) 42001:2023 controls, adoption, reputation, and evolution|2026-05-12-iso-iec-42001-aims-controls-adoption-history]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
@@ -374,6 +377,7 @@
 - [[Force multiplier, not cost reducer: expanding organisational ambition when AI multiplies per-person output|2026-03-12-ai-force-multiplier-ambition-expansion]]
 
 **ai-platform**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[Graph database landscape: pricing, total cost of ownership, interoperability, support, and hiring|2026-05-13-graph-db-landscape-tco-interoperability]]
 - [[Hardware load and Large Language Model (LLM) inference performance: implications for agent reliability|2026-05-12-hardware-load-inference-performance]]
 - [[Production incidents linked to Artificial Intelligence systems|2026-05-07-ai-production-incidents-deep-dive]]
@@ -607,6 +611,7 @@
 - [[How to best use awesome-copilot in this repo and across personal repos|2026-03-22-using-awesome-copilot-across-repos]]
 
 **aws**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[What architectural capabilities and contractual conditions are required to maintain multi-platform portability and mitigate Artificial Intelligence (AI) vendor lock-in risk?|2026-05-02-vendor-lock-in-portability-multi-platform-ai]]
 - [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[Multi-provider AI control planes: capabilities, vendors, and coverage gaps|2026-04-26-multi-ai-provider-control-planes]]
@@ -1031,6 +1036,7 @@
 - [[Deployment pipeline as the only enforceable control gate for citizen-developed agents: DevOps literature support, low-code platform hook points, and architectural enforceability|2026-04-26-deployment-pipeline-citizen-development-governed-gate]]
 
 **control-plane**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[What architectural capabilities and contractual conditions are required to maintain multi-platform portability and mitigate Artificial Intelligence (AI) vendor lock-in risk?|2026-05-02-vendor-lock-in-portability-multi-platform-ai]]
 - [[Vendor-agnostic enterprise Artificial Intelligence (AI) capability model: Microsoft Copilot and GitHub families vs AWS Bedrock ecosystem|2026-05-02-ms-copilot-vs-aws-bedrock-enterprise-ai-capability-model]]
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
@@ -1441,6 +1447,7 @@
 - [[What is the strongest evidence-based argument that investing in software engineering capability rather than citizen development tooling is simultaneously the correct response to systems capability debt and the correct way to capture genuine Large Language Model value in a regulated financial institution?|2026-04-26-software-engineering-investment-case-llm]]
 
 **enterprise**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[Orthogonality thesis under modern Large Language Model (LLM) training and post-training: implications for enterprise tool-using workload risk|2026-05-09-orthogonality-thesis-llm-training-posttraining-enterprise-risk]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
@@ -2086,6 +2093,7 @@
 - [[Stateless-agent assumption failure: causes, detection, and recovery patterns for orphaned state in multi-session agentic workflows|2026-03-18-stateless-agent-assumption-failure]]
 
 **identity**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[How do OAuth 2.0, OpenID Connect, and SPIFFE token propagation work in real multi-agent pipelines, and where does end-to-end attribution break in practice?|2026-05-06-aibom-identity-attribution-multiagent-practice]]
 - [[How should identity, delegation chains, and permission scopes be formally modelled in an Artificial Intelligence Bill of Materials (AIBOM) schema to enable end-to-end attribution across agentic Artificial Intelligence (AI) systems?|2026-05-06-aibom-identity-delegation-trust-theory]]
 - [[What architectural capabilities and contractual conditions are required to maintain multi-platform portability and mitigate Artificial Intelligence (AI) vendor lock-in risk?|2026-05-02-vendor-lock-in-portability-multi-platform-ai]]
@@ -2661,6 +2669,7 @@
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **memory-system**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
 - [[What technical architecture best supports cross-item synthesis, knowledge mapping, and active insight generation for a file-based research corpus of ~200 items managed by Artificial Intelligence (AI) agents?|2026-05-02-cross-item-synthesis-knowledge-map-architecture]]
@@ -2842,6 +2851,7 @@
 - [[RBNZ AI Supervisory Expectations: What Do Regulated Entities Need to Know?|2026-02-28-rbnz-ai-supervisory-expectations]]
 
 **observability**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[What are the primary behavioural and structural drivers of unsanctioned AI adoption after official tool rollout, and how effective are current governance mechanisms at containing unsanctioned AI systems that can call tools or take multi-step actions compared to earlier shadow IT waves?|2026-05-08-shadow-ai-behavioral-drivers-governance-effectiveness]]
 - [[What security and governance risks can a declared and runtime-observed inventory of models, prompts, retrieval sources, tools, memory, and delegation artifacts realistically mitigate for tool-using, stateful Artificial Intelligence (AI) workloads, and where does it create false assurance?|2026-05-06-aibom-effectiveness-risk-mitigation-limits]]
 - [[What introspection, export, and control surfaces actually exist across production agentic Artificial Intelligence (AI) platforms: a comparative analysis of Amazon Web Services (AWS) Bedrock Agents, Microsoft 365 Copilot, Salesforce Agentforce, and ServiceNow Now Assist?|2026-05-06-aibom-platform-observability-control-comparison]]
@@ -3482,6 +3492,7 @@
 - [[Regulatory and standards preconditions for deployment of Artificial Intelligence (AI) systems that can take multi-step actions: does incomplete access control and data governance constitute a control failure?|2026-04-26-agentic-ai-regulatory-preconditions-control-failure-assessment]]
 
 **regulated-enterprise**
+- [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[How can organisational capability debt be rigorously defined and measured as a leading indicator of Artificial Intelligence (AI)-related enterprise risk, and how does pre-existing capability debt amplify risks from autonomous AI systems when human rate limits are removed?|2026-05-08-capability-debt-definition-measurement-ai-risk-amplification]]
 - [[What tiered human oversight models maintain meaningful human-in-the-loop (HITL) control at scale under high-volume multi-step Artificial Intelligence (AI) adoption, and how should organisations measure oversight quality when productivity mandates exist without explicit quality Key Performance Indicators (KPIs)?|2026-05-08-scaled-hitl-oversight-quality-measurement-productivity-mandates]]
 - [[What are the primary behavioural and structural drivers of unsanctioned AI adoption after official tool rollout, and how effective are current governance mechanisms at containing unsanctioned AI systems that can call tools or take multi-step actions compared to earlier shadow IT waves?|2026-05-08-shadow-ai-behavioral-drivers-governance-effectiveness]]

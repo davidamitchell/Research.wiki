@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-17 10:17:56+00:00 | [[Amazon Bedrock AgentCore and related suite: full feature and capability survey\|2026-05-17-aws-bedrock-agentcore-suite-capabilities]] | aws, agentic-ai, ai-platform, enterprise, agent-tooling, ai-governance, regulated-enterprise, identity, memory-system, observability, control-plane |
 | 2026-05-16 18:40:17+00:00 | [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits\|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]] | organisation, organisational-design, governance, risk-management, financial-governance, product-management |
 | 2026-05-16 05:29:48+00:00 | [[Decommission Trigger Design for Temporary Bridge Agents\|2026-05-16-decommission-trigger-design-for-do-mode-agents]] | agentic-ai, workflow, organisation, agent-tooling, systems-capability-debt |
 | 2026-05-16 05:29:48+00:00 | [[IT Throughput Constraint Magnitude and Debt Accumulation Rate\|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]] | organisation, workflow, evaluation, agentic-coding |
