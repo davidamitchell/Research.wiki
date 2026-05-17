@@ -101,6 +101,7 @@
 
 **agentic-ai**
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
+- [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
@@ -1583,6 +1584,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
 - [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey|2026-05-17-ms-azure-ai-foundry-capabilities]]
 - [[IT Throughput Constraint Magnitude and Debt Accumulation Rate|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]]
@@ -2499,6 +2501,7 @@
 
 **llm**
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
+- [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[AWS Bedrock: full feature and capability survey|2026-05-17-aws-bedrock-capabilities]]
@@ -3001,6 +3004,7 @@
 
 **organisation**
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
+- [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[IT Throughput Constraint Magnitude and Debt Accumulation Rate|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]]
