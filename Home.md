@@ -5,6 +5,7 @@ Completed research items, most recent first.
 | Date | Title | Tags |
 |------|-------|------|
 | 2026-05-17 11:18:46+00:00 | [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks\|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]] | agentic-ai, llm, observability, workflow, invariants |
+| 2026-05-17 11:18:46+00:00 | [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols\|2026-05-17-layered-reasoning-state-abstraction-interfaces]] | agentic-ai, llm, invariants, workflow, formal-methods |
 | 2026-05-17 10:17:56+00:00 | [[Amazon Bedrock AgentCore and related suite: full feature and capability survey\|2026-05-17-aws-bedrock-agentcore-suite-capabilities]] | aws, agentic-ai, ai-platform, enterprise, agent-tooling, ai-governance, regulated-enterprise, identity, memory-system, observability, control-plane |
 | 2026-05-17 10:17:56+00:00 | [[AWS Bedrock: full feature and capability survey\|2026-05-17-aws-bedrock-capabilities]] | aws, agentic-ai, ai-platform, enterprise, llm, rag, ai-governance, regulated-enterprise, evaluation, workflow |
 | 2026-05-16 18:40:17+00:00 | [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits\|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]] | organisation, organisational-design, governance, risk-management, financial-governance, product-management |
