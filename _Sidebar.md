@@ -1671,6 +1671,7 @@
 - [[Best practices in financial forecasting for IT operational run costs: assumptions, uncertainty, and regulatory considerations|2026-03-13-financial-forecasting-it-run-costs]]
 
 **financial-governance**
+- [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
 - [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
 
 **financial-regulation**
@@ -1864,6 +1865,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
 - [[Empirical evidence on rollout of organisation-wide low-code and no-code programs|2026-05-14-citizen-development-rollout-empirical-evidence]]
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 - [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
@@ -2945,6 +2947,7 @@
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
 **organisation**
+- [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
 - [[Decommission Trigger Design for Temporary Bridge Agents|2026-05-16-decommission-trigger-design-for-do-mode-agents]]
 - [[IT Throughput Constraint Magnitude and Debt Accumulation Rate|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]]
 - [[Agent Operational Cost vs Gap Closure Cost|2026-05-16-agent-operational-cost-vs-gap-closure-cost]]
@@ -2987,6 +2990,7 @@
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 
 **organisational-design**
+- [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
 - [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
@@ -3284,6 +3288,7 @@
 - [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 
 **product-management**
+- [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
 
@@ -3625,6 +3630,7 @@
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
 
 **risk-management**
+- [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
 - [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]]
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[AI Strategy Examples: Risk Reduction Focus|2026-02-28-ai-strategy-risk-reduction-focus]]

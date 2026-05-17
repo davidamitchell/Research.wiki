@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-16 18:40:17+00:00 | [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits\|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]] | organisation, organisational-design, governance, risk-management, financial-governance, product-management |
 | 2026-05-16 05:29:48+00:00 | [[Decommission Trigger Design for Temporary Bridge Agents\|2026-05-16-decommission-trigger-design-for-do-mode-agents]] | agentic-ai, workflow, organisation, agent-tooling, systems-capability-debt |
 | 2026-05-16 05:29:48+00:00 | [[IT Throughput Constraint Magnitude and Debt Accumulation Rate\|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]] | organisation, workflow, evaluation, agentic-coding |
 | 2026-05-16 05:29:48+00:00 | [[Variance Control Comparison Across Delivery Modes\|2026-05-16-variance-control-comparison-across-delivery-modes]] | agentic-ai, agentic-coding, evaluation, workflow |
