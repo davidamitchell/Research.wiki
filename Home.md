@@ -5,6 +5,7 @@ Completed research items, most recent first.
 | Date | Title | Tags |
 |------|-------|------|
 | 2026-05-17 20:40:49+00:00 | [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents\|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]] | organisation, workflow, analytics |
+| 2026-05-17 20:40:49+00:00 | [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits\|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]] | organisation, governance, organisational-design, workflow |
 | 2026-05-17 20:40:49+00:00 | [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items\|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]] | organisation, workflow, analytics |
 | 2026-05-17 20:40:49+00:00 | [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents\|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]] | organisation, workflow, analytics, agentic-ai |
 | 2026-05-17 20:40:49+00:00 | [[Visibility and exit outcomes: vendor-supplied versus internally governed temporary operational automation\|2026-05-17-vendor-vs-internal-do-mode-automation-visibility-exit-outcomes]] | organisation, workflow, agentic-ai |
