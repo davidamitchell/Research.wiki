@@ -101,6 +101,7 @@
 
 **agentic-ai**
 - [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
+- [[Visibility and exit outcomes: vendor-supplied versus internally governed temporary operational automation|2026-05-17-vendor-vs-internal-do-mode-automation-visibility-exit-outcomes]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
@@ -3027,6 +3028,7 @@
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]]
 - [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
+- [[Visibility and exit outcomes: vendor-supplied versus internally governed temporary operational automation|2026-05-17-vendor-vs-internal-do-mode-automation-visibility-exit-outcomes]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
@@ -4410,6 +4412,7 @@
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]]
 - [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
+- [[Visibility and exit outcomes: vendor-supplied versus internally governed temporary operational automation|2026-05-17-vendor-vs-internal-do-mode-automation-visibility-exit-outcomes]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
 - [[Pressure for quick closure and confirmation-bias risks in Artificial Intelligence (AI) policy interpretation|2026-05-17-ai-policy-ambiguity-cognitive-closure-confirmation-bias-risk]]
