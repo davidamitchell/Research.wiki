@@ -100,6 +100,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
@@ -473,6 +474,7 @@
 **analytics**
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]]
+- [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
 - [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
@@ -3024,6 +3026,7 @@
 **organisation**
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]]
+- [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
@@ -4406,6 +4409,7 @@
 **workflow**
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]]
+- [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
 - [[Pressure for quick closure and confirmation-bias risks in Artificial Intelligence (AI) policy interpretation|2026-05-17-ai-policy-ambiguity-cognitive-closure-confirmation-bias-risk]]
