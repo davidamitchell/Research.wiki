@@ -471,6 +471,7 @@
 - [[Access control amplification under agentic operations: whether existing frameworks address the worst-case permission inheritance problem|2026-04-26-access-control-amplification-agentic-operations]]
 
 **analytics**
+- [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 - [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams|2026-03-03-ml-techniques-and-algorithms]]
 
@@ -3020,6 +3021,7 @@
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
 **organisation**
+- [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
@@ -4400,6 +4402,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
 - [[Pressure for quick closure and confirmation-bias risks in Artificial Intelligence (AI) policy interpretation|2026-05-17-ai-policy-ambiguity-cognitive-closure-confirmation-bias-risk]]
