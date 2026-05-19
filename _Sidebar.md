@@ -106,6 +106,7 @@
 - [[Research Question 4.2: Adversarial inputs and error propagation through multi-step tool-using verification and strategy phases|2026-05-18-rq4-2-adversarial-error-propagation]]
 - [[Research Question 4.3: Formal bounds on generalisation outside the training distribution for tool-using Large Language Model systems under non-deterministic tool outputs|2026-05-18-rq4-3-ood-generalization-agentic]]
 - [[RQ 5.1: Stochastic versus Deterministic Failure Modes on Identical Unvalidated Inputs|2026-05-18-rq5-1-stochastic-vs-deterministic-failures]]
+- [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
 - [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
 - [[Visibility and exit outcomes: vendor-supplied versus internally governed temporary operational automation|2026-05-17-vendor-vs-internal-do-mode-automation-visibility-exit-outcomes]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
@@ -1821,6 +1822,7 @@
 - [[Research Question 2.3: Structural Stability vs. Predictive Fragility, Dynamical Systems Theory and the Cost of Noise|2026-05-18-rq2-3-predictive-model-fragility]]
 - [[Research Question 2.4: Pearl's Causal Hierarchy and the formal limits of observational data for intervention and counterfactual reasoning|2026-05-18-rq2-4-causal-hierarchy-formal-limits]]
 - [[RQ 5.1: Stochastic versus Deterministic Failure Modes on Identical Unvalidated Inputs|2026-05-18-rq5-1-stochastic-vs-deterministic-failures]]
+- [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
 - [[Kona and Aleph at their core, with Lean and unifying concepts|2026-05-17-kona-aleph-lean-unifying-concepts]]
@@ -2572,6 +2574,7 @@
 - [[Research Question 4.2: Adversarial inputs and error propagation through multi-step tool-using verification and strategy phases|2026-05-18-rq4-2-adversarial-error-propagation]]
 - [[Research Question 4.3: Formal bounds on generalisation outside the training distribution for tool-using Large Language Model systems under non-deterministic tool outputs|2026-05-18-rq4-3-ood-generalization-agentic]]
 - [[RQ 5.1: Stochastic versus Deterministic Failure Modes on Identical Unvalidated Inputs|2026-05-18-rq5-1-stochastic-vs-deterministic-failures]]
+- [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
@@ -4486,6 +4489,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
 - [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]]
