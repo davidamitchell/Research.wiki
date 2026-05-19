@@ -796,6 +796,7 @@
 - [[Research Question 2.3: Structural Stability vs. Predictive Fragility, Dynamical Systems Theory and the Cost of Noise|2026-05-18-rq2-3-predictive-model-fragility]]
 - [[Research Question 2.4: Pearl's Causal Hierarchy and the formal limits of observational data for intervention and counterfactual reasoning|2026-05-18-rq2-4-causal-hierarchy-formal-limits]]
 - [[RQ 3.1: Large Language Models as Statistical Optimisers, Token Distribution vs. Invariant Causal Models of Reality|2026-05-18-rq3-1-llm-statistical-vs-causal]]
+- [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
 
 **causal-reasoning**
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
@@ -1612,6 +1613,7 @@
 
 **evaluation**
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
+- [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
 - [[Pressure for quick closure and confirmation-bias risks in Artificial Intelligence (AI) policy interpretation|2026-05-17-ai-policy-ambiguity-cognitive-closure-confirmation-bias-risk]]
@@ -2070,6 +2072,7 @@
 - [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins|2026-03-05-h-neurons-in-llms]]
 
 **hallucinations**
+- [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
 - [[Context mismatch and hallucination risks in Artificial Intelligence (AI) policy interpretation|2026-05-17-ai-policy-ambiguity-context-synthesis-hallucination-risk]]
 - [[Compliance Risks of Relying on Stochastic Large Language Model (LLM) Outputs for Governance, Privacy, and Regulatory Decisions|2026-05-09-compliance-risks-stochastic-llm-governance-decisions]]
 - [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
@@ -2549,6 +2552,7 @@
 **llm**
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[RQ 3.1: Large Language Models as Statistical Optimisers, Token Distribution vs. Invariant Causal Models of Reality|2026-05-18-rq3-1-llm-statistical-vs-causal]]
+- [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
@@ -2706,6 +2710,7 @@
 - [[Research Question 2.3: Structural Stability vs. Predictive Fragility, Dynamical Systems Theory and the Cost of Noise|2026-05-18-rq2-3-predictive-model-fragility]]
 - [[Research Question 2.4: Pearl's Causal Hierarchy and the formal limits of observational data for intervention and counterfactual reasoning|2026-05-18-rq2-4-causal-hierarchy-formal-limits]]
 - [[RQ 3.1: Large Language Models as Statistical Optimisers, Token Distribution vs. Invariant Causal Models of Reality|2026-05-18-rq3-1-llm-statistical-vs-causal]]
+- [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[TimesFM and the Landscape of Time-Series Foundation Models|2026-04-01-timesfm-time-series-foundation-models]]
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
