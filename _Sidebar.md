@@ -1573,6 +1573,7 @@
 - [[Latent Concept Extraction from Confluence: Embeddings, Knowledge Graphs, and Epistemic Evaluation|2026-03-15-latent-concept-extraction-confluence]]
 
 **epistemology**
+- [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation|2026-05-18-rq1-1-popper-falsifiability]]
 - [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
@@ -1786,6 +1787,7 @@
 - [[TimesFM and the Landscape of Time-Series Foundation Models|2026-04-01-timesfm-time-series-foundation-models]]
 
 **formal-methods**
+- [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation|2026-05-18-rq1-1-popper-falsifiability]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
 - [[Kona and Aleph at their core, with Lean and unifying concepts|2026-05-17-kona-aleph-lean-unifying-concepts]]
@@ -2670,6 +2672,7 @@
 - [[What identity and access management model is required for Artificial Intelligence (AI) agents and low-code artefacts operating within enterprise systems?|2026-04-26-ai-agent-identity-access-management-enterprise]]
 
 **machine-learning**
+- [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation|2026-05-18-rq1-1-popper-falsifiability]]
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[TimesFM and the Landscape of Time-Series Foundation Models|2026-04-01-timesfm-time-series-foundation-models]]
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
@@ -3229,6 +3232,9 @@
 
 **philosophy-of-mind**
 - [[The hard problem vs. the real problem of consciousness|2026-02-28-hard-problem-vs-real-problem-consciousness]]
+
+**philosophy-of-science**
+- [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation|2026-05-18-rq1-1-popper-falsifiability]]
 
 **physics**
 - [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
