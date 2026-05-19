@@ -103,6 +103,7 @@
 **agentic-ai**
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[RQ 4.1: Tool-feedback loops and explanatory reach, does wrapping a Large Language Model (LLM) introduce genuine understanding or just delay failure?|2026-05-18-rq4-1-agentic-loop-explanatory-reach]]
+- [[Research Question 4.2: Adversarial inputs and error propagation through multi-step tool-using verification and strategy phases|2026-05-18-rq4-2-adversarial-error-propagation]]
 - [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
 - [[Visibility and exit outcomes: vendor-supplied versus internally governed temporary operational automation|2026-05-17-vendor-vs-internal-do-mode-automation-visibility-exit-outcomes]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
@@ -1620,6 +1621,7 @@
 - [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
 - [[RQ 3.3: In-Context Learning and chain-of-thought (CoT) Prompting, Genuine Causal Reasoning or Extended Statistical Interpolation?|2026-05-18-rq3-3-cot-counterfactual-limits]]
 - [[RQ 4.1: Tool-feedback loops and explanatory reach, does wrapping a Large Language Model (LLM) introduce genuine understanding or just delay failure?|2026-05-18-rq4-1-agentic-loop-explanatory-reach]]
+- [[Research Question 4.2: Adversarial inputs and error propagation through multi-step tool-using verification and strategy phases|2026-05-18-rq4-2-adversarial-error-propagation]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
 - [[Pressure for quick closure and confirmation-bias risks in Artificial Intelligence (AI) policy interpretation|2026-05-17-ai-policy-ambiguity-cognitive-closure-confirmation-bias-risk]]
@@ -2561,6 +2563,7 @@
 - [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
 - [[RQ 3.3: In-Context Learning and chain-of-thought (CoT) Prompting, Genuine Causal Reasoning or Extended Statistical Interpolation?|2026-05-18-rq3-3-cot-counterfactual-limits]]
 - [[RQ 4.1: Tool-feedback loops and explanatory reach, does wrapping a Large Language Model (LLM) introduce genuine understanding or just delay failure?|2026-05-18-rq4-1-agentic-loop-explanatory-reach]]
+- [[Research Question 4.2: Adversarial inputs and error propagation through multi-step tool-using verification and strategy phases|2026-05-18-rq4-2-adversarial-error-propagation]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
@@ -3483,6 +3486,7 @@
 - [[Evaluating and improving autonomous research loop quality: prompt engineering and output assessment|2026-03-03-research-loop-quality-prompt-engineering]]
 
 **prompt-injection**
+- [[Research Question 4.2: Adversarial inputs and error propagation through multi-step tool-using verification and strategy phases|2026-05-18-rq4-2-adversarial-error-propagation]]
 - [[What security capabilities are required in an enterprise Artificial Intelligence (AI) system to address prompt injection, Retrieval-Augmented Generation (RAG)-based attacks, model supply chain compromise, and data exfiltration beyond basic Application Programming Interface (API) access controls and audit logging?|2026-05-02-ai-security-threat-model-prompt-injection-rag-supply-chain]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
