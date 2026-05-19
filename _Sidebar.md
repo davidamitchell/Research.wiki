@@ -827,6 +827,9 @@
 - [[What lifecycle management model is required for Artificial Intelligence (AI) models, prompts, and low-code applications?|2026-04-26-ai-lowcode-lifecycle-management]]
 - [[How organisations practically implement IT RUN vs BUILD cost allocation|2026-03-07-run-build-it-allocation-implementation-how]]
 
+**chaos-theory**
+- [[Research Question 6.2: State Space Explosion and Deterministic Chaos, Fragility Shared Between Concurrent Coded Systems and Machine Learning Models|2026-05-18-rq6-2-state-explosion-chaos-theory]]
+
 **character**
 - [[Claude mythos: character, soul documents, and narrative identity in large language models|2026-04-02-claude-mythos]]
 
@@ -1419,6 +1422,7 @@
 - [[Sources of research: what to monitor and how|2026-02-27-sources-of-research]]
 
 **distributed-systems**
+- [[Research Question 6.2: State Space Explosion and Deterministic Chaos, Fragility Shared Between Concurrent Coded Systems and Machine Learning Models|2026-05-18-rq6-2-state-explosion-chaos-theory]]
 - [[Out-of-band policy invalidation and remediation: consistency model for policy-authoring-to-policy-enforcement propagation and minimum viable kill-switch architecture|2026-04-27-out-of-band-policy-invalidation-remediation]]
 - [[What control-plane architecture is required to manage Artificial Intelligence (AI) agents and low-code systems as distributed, semi-autonomous actors within enterprise environments?|2026-04-26-ai-agent-control-plane-architecture-enterprise]]
 
@@ -1599,6 +1603,7 @@
 - [[Research Question 2.4: Pearl's Causal Hierarchy and the formal limits of observational data for intervention and counterfactual reasoning|2026-05-18-rq2-4-causal-hierarchy-formal-limits]]
 - [[RQ 3.1: Large Language Models as Statistical Optimisers, Token Distribution vs. Invariant Causal Models of Reality|2026-05-18-rq3-1-llm-statistical-vs-causal]]
 - [[RQ 6.1: The Halting Problem and Rice's Theorem, the Absolute Boundary of Static Analysis for Coded Systems|2026-05-18-rq6-1-halting-problem-static-analysis]]
+- [[Research Question 6.2: State Space Explosion and Deterministic Chaos, Fragility Shared Between Concurrent Coded Systems and Machine Learning Models|2026-05-18-rq6-2-state-explosion-chaos-theory]]
 - [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
@@ -1825,6 +1830,7 @@
 - [[RQ 5.1: Stochastic versus Deterministic Failure Modes on Identical Unvalidated Inputs|2026-05-18-rq5-1-stochastic-vs-deterministic-failures]]
 - [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
 - [[RQ 6.1: The Halting Problem and Rice's Theorem, the Absolute Boundary of Static Analysis for Coded Systems|2026-05-18-rq6-1-halting-problem-static-analysis]]
+- [[Research Question 6.2: State Space Explosion and Deterministic Chaos, Fragility Shared Between Concurrent Coded Systems and Machine Learning Models|2026-05-18-rq6-2-state-explosion-chaos-theory]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
 - [[Kona and Aleph at their core, with Lean and unifying concepts|2026-05-17-kona-aleph-lean-unifying-concepts]]
@@ -2738,6 +2744,7 @@
 - [[RQ 3.3: In-Context Learning and chain-of-thought (CoT) Prompting, Genuine Causal Reasoning or Extended Statistical Interpolation?|2026-05-18-rq3-3-cot-counterfactual-limits]]
 - [[Research Question 4.3: Formal bounds on generalisation outside the training distribution for tool-using Large Language Model systems under non-deterministic tool outputs|2026-05-18-rq4-3-ood-generalization-agentic]]
 - [[RQ 5.1: Stochastic versus Deterministic Failure Modes on Identical Unvalidated Inputs|2026-05-18-rq5-1-stochastic-vs-deterministic-failures]]
+- [[Research Question 6.2: State Space Explosion and Deterministic Chaos, Fragility Shared Between Concurrent Coded Systems and Machine Learning Models|2026-05-18-rq6-2-state-explosion-chaos-theory]]
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[TimesFM and the Landscape of Time-Series Foundation Models|2026-04-01-timesfm-time-series-foundation-models]]
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
