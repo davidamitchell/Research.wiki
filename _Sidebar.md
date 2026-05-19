@@ -100,6 +100,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]]
 - [[Visibility and exit outcomes: vendor-supplied versus internally governed temporary operational automation|2026-05-17-vendor-vs-internal-do-mode-automation-visibility-exit-outcomes]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
@@ -1594,6 +1595,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
 - [[Pressure for quick closure and confirmation-bias risks in Artificial Intelligence (AI) policy interpretation|2026-05-17-ai-policy-ambiguity-cognitive-closure-confirmation-bias-risk]]
@@ -1917,6 +1919,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
 - [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
@@ -2517,6 +2520,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]]
 - [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]]
 - [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]]
