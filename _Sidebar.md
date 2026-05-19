@@ -1598,6 +1598,7 @@
 - [[Research Question 2.3: Structural Stability vs. Predictive Fragility, Dynamical Systems Theory and the Cost of Noise|2026-05-18-rq2-3-predictive-model-fragility]]
 - [[Research Question 2.4: Pearl's Causal Hierarchy and the formal limits of observational data for intervention and counterfactual reasoning|2026-05-18-rq2-4-causal-hierarchy-formal-limits]]
 - [[RQ 3.1: Large Language Models as Statistical Optimisers, Token Distribution vs. Invariant Causal Models of Reality|2026-05-18-rq3-1-llm-statistical-vs-causal]]
+- [[RQ 6.1: The Halting Problem and Rice's Theorem, the Absolute Boundary of Static Analysis for Coded Systems|2026-05-18-rq6-1-halting-problem-static-analysis]]
 - [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
@@ -1823,6 +1824,7 @@
 - [[Research Question 2.4: Pearl's Causal Hierarchy and the formal limits of observational data for intervention and counterfactual reasoning|2026-05-18-rq2-4-causal-hierarchy-formal-limits]]
 - [[RQ 5.1: Stochastic versus Deterministic Failure Modes on Identical Unvalidated Inputs|2026-05-18-rq5-1-stochastic-vs-deterministic-failures]]
 - [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
+- [[RQ 6.1: The Halting Problem and Rice's Theorem, the Absolute Boundary of Static Analysis for Coded Systems|2026-05-18-rq6-1-halting-problem-static-analysis]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
 - [[Kona and Aleph at their core, with Lean and unifying concepts|2026-05-17-kona-aleph-lean-unifying-concepts]]
@@ -3301,6 +3303,7 @@
 - [[Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence|2026-05-18-rq1-2-deutsch-hard-to-vary]]
 - [[Research Question 1.3: Failure Modes of Instrumentalism When Applied to Complex Dynamic Systems Under Distribution Shift|2026-05-18-rq1-3-instrumentalism-failure-modes]]
 - [[Research Question 2.2: The Duhem-Quine thesis and underdetermination, quantifying when a model has matched the true mechanism|2026-05-18-rq2-2-duhem-quine-underdetermination]]
+- [[RQ 6.1: The Halting Problem and Rice's Theorem, the Absolute Boundary of Static Analysis for Coded Systems|2026-05-18-rq6-1-halting-problem-static-analysis]]
 
 **physics**
 - [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
