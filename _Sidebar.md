@@ -789,6 +789,9 @@
 **case-studies**
 - [[AI Strategy Examples: Business Efficiency Focus|2026-02-28-ai-strategy-business-efficiency-examples]]
 
+**causal-inference**
+- [[Research Question 1.3: Failure Modes of Instrumentalism When Applied to Complex Dynamic Systems Under Distribution Shift|2026-05-18-rq1-3-instrumentalism-failure-modes]]
+
 **causal-reasoning**
 - [[What does synthesising LeCun's architectural critique of Large Language Models with systems capability debt and citizen development arguments produce as a unified risk framework for regulated financial institutions?|2026-04-26-lecun-critique-citizen-development-enterprise-risk]]
 - [[What is Yann LeCun's complete argument against Large Language Models as a path to autonomous machine intelligence, and what is the precise technical basis for each claim?|2026-04-26-lecun-llm-critique-primary-sources]]
@@ -1575,6 +1578,7 @@
 **epistemology**
 - [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation|2026-05-18-rq1-1-popper-falsifiability]]
 - [[Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence|2026-05-18-rq1-2-deutsch-hard-to-vary]]
+- [[Research Question 1.3: Failure Modes of Instrumentalism When Applied to Complex Dynamic Systems Under Distribution Shift|2026-05-18-rq1-3-instrumentalism-failure-modes]]
 - [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
 - [[Trusting Trust and AI Corpus Contamination|2026-03-15-trusting-trust-ai-corpus-contamination]]
 - [[The DIKW pyramid: transformation functions from data to information to knowledge to wisdom|2026-03-10-dikw-transformation-functions]]
@@ -2284,6 +2288,7 @@
 
 **invariants**
 - [[Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence|2026-05-18-rq1-2-deutsch-hard-to-vary]]
+- [[Research Question 1.3: Failure Modes of Instrumentalism When Applied to Complex Dynamic Systems Under Distribution Shift|2026-05-18-rq1-3-instrumentalism-failure-modes]]
 - [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]]
 - [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols|2026-05-17-layered-reasoning-state-abstraction-interfaces]]
 - [[Invariant-based anomaly detection in the Policy Information Point (PIP): detecting permanent-invariant suppression through transient operating context and the decision signal to the Policy Decision Point (PDP)|2026-04-27-pip-invariant-anomaly-detection]]
@@ -2677,6 +2682,7 @@
 **machine-learning**
 - [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation|2026-05-18-rq1-1-popper-falsifiability]]
 - [[Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence|2026-05-18-rq1-2-deutsch-hard-to-vary]]
+- [[Research Question 1.3: Failure Modes of Instrumentalism When Applied to Complex Dynamic Systems Under Distribution Shift|2026-05-18-rq1-3-instrumentalism-failure-modes]]
 - [[Deterministic weighted scoring models for customer risk rating under MLR 2017: effectiveness, regulatory fit, and hybrid alternatives|2026-04-30-deterministic-crr-mlr2017-risk-scoring]]
 - [[TimesFM and the Landscape of Time-Series Foundation Models|2026-04-01-timesfm-time-series-foundation-models]]
 - [[Vision-Language Joint Embedding Predictive Architecture (VL-JEPA) and concept prediction: background and options for leveraging with frontier models|2026-03-16-vl-jepa-concept-prediction]]
@@ -3240,6 +3246,7 @@
 **philosophy-of-science**
 - [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation|2026-05-18-rq1-1-popper-falsifiability]]
 - [[Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence|2026-05-18-rq1-2-deutsch-hard-to-vary]]
+- [[Research Question 1.3: Failure Modes of Instrumentalism When Applied to Complex Dynamic Systems Under Distribution Shift|2026-05-18-rq1-3-instrumentalism-failure-modes]]
 
 **physics**
 - [[The Unknowability of the Universe|2026-03-29-unknowability-of-the-universe]]
