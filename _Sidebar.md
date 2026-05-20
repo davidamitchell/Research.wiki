@@ -101,6 +101,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[RQ 4.1: Tool-feedback loops and explanatory reach, does wrapping a Large Language Model (LLM) introduce genuine understanding or just delay failure?|2026-05-18-rq4-1-agentic-loop-explanatory-reach]]
@@ -1970,6 +1971,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
@@ -3115,6 +3117,7 @@
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
 **organisation**
+- [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[What Institutional Designs Create Low-Cost Help-Seeking Without Embarrassment, Penalty, or Status Loss?|2026-05-19-what-institutional-designs-create-low-cost-psychologically-safe-help-seeking]]
 - [[How Do Activation-Energy Barriers, the threshold costs of starting a knowledge request, Shape Knowledge-Seeking Behaviour?|2026-05-19-how-do-activation-energy-barriers-shape-knowledge-seeking-behaviour]]
@@ -4529,6 +4532,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[What Are the Micro-Transaction Costs of Internal Knowledge Sourcing?|2026-05-19-what-are-the-micro-transaction-costs-of-internal-knowledge-sourcing]]
 - [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
