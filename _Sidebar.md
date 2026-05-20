@@ -103,6 +103,7 @@
 **agentic-ai**
 - [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
+- [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[RQ 4.1: Tool-feedback loops and explanatory reach, does wrapping a Large Language Model (LLM) introduce genuine understanding or just delay failure?|2026-05-18-rq4-1-agentic-loop-explanatory-reach]]
@@ -1974,6 +1975,7 @@
 **governance**
 - [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
+- [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
@@ -2587,6 +2589,7 @@
 
 **llm**
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
+- [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[RQ 3.1: Large Language Models as Statistical Optimisers, Token Distribution vs. Invariant Causal Models of Reality|2026-05-18-rq3-1-llm-statistical-vs-causal]]
@@ -3122,6 +3125,7 @@
 **organisation**
 - [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
+- [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[What Institutional Designs Create Low-Cost Help-Seeking Without Embarrassment, Penalty, or Status Loss?|2026-05-19-what-institutional-designs-create-low-cost-psychologically-safe-help-seeking]]
 - [[How Do Activation-Energy Barriers, the threshold costs of starting a knowledge request, Shape Knowledge-Seeking Behaviour?|2026-05-19-how-do-activation-energy-barriers-shape-knowledge-seeking-behaviour]]
@@ -4537,6 +4541,7 @@
 
 **workflow**
 - [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
+- [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
 - [[What Are the Micro-Transaction Costs of Internal Knowledge Sourcing?|2026-05-19-what-are-the-micro-transaction-costs-of-internal-knowledge-sourcing]]
 - [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
