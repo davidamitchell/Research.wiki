@@ -101,6 +101,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
 - [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
@@ -1633,6 +1634,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
@@ -1974,6 +1976,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
 - [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
@@ -2590,6 +2593,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
 - [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
@@ -4543,6 +4547,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
 - [[At what threshold does Human-in-the-Loop (HITL) oversight in bank compliance operations stop being a meaningful challenge function and become routine acceptance of automated outputs?|2026-05-20-hitl-capacity-thresholds-in-banking-compliance]]

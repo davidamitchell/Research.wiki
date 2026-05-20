@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-20 10:32:16+00:00 | [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?\|2026-05-20-information-density-filtering-financial-rag]] | agentic-ai, llm, governance, workflow, evaluation |
 | 2026-05-20 08:35:44+00:00 | [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?\|2026-05-20-banking-agent-sprawl-governance-and-resilience]] | agentic-ai, governance, organisation, workflow |
 | 2026-05-20 08:35:44+00:00 | [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?\|2026-05-20-banking-ai-syntactic-confidence-trap]] | agentic-ai, llm, governance, organisation |
 | 2026-05-20 08:35:44+00:00 | [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?\|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]] | agentic-ai, llm, governance, organisation, workflow |
