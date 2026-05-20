@@ -3118,6 +3118,7 @@
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[How Do Activation-Energy Barriers, the threshold costs of starting a knowledge request, Shape Knowledge-Seeking Behaviour?|2026-05-19-how-do-activation-energy-barriers-shape-knowledge-seeking-behaviour]]
 - [[Why Do Trust-Based Institutions Outperform Incentive Schemes for Knowledge Sharing?|2026-05-19-trust-institutions-vs-incentive-schemes-knowledge-sharing]]
+- [[What Are the Micro-Transaction Costs of Internal Knowledge Sourcing?|2026-05-19-what-are-the-micro-transaction-costs-of-internal-knowledge-sourcing]]
 - [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
@@ -3202,6 +3203,7 @@
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[How Do Activation-Energy Barriers, the threshold costs of starting a knowledge request, Shape Knowledge-Seeking Behaviour?|2026-05-19-how-do-activation-energy-barriers-shape-knowledge-seeking-behaviour]]
 - [[Why Do Trust-Based Institutions Outperform Incentive Schemes for Knowledge Sharing?|2026-05-19-trust-institutions-vs-incentive-schemes-knowledge-sharing]]
+- [[What Are the Micro-Transaction Costs of Internal Knowledge Sourcing?|2026-05-19-what-are-the-micro-transaction-costs-of-internal-knowledge-sourcing]]
 - [[Institutional knowledge and social-friction risks in Artificial Intelligence (AI)-first policy clarification|2026-05-17-ai-policy-ambiguity-institutional-knowledge-social-friction-risk]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[What structured knowledge-gap tracking and automatic backlog-promotion patterns exist in Personal Knowledge Management (PKM) and research systems, and which design is most suitable for a YAML Ain't Markup Language (YAML) frontmatter file-based corpus?|2026-05-02-knowledge-gap-tracking-promotion-patterns-pkm]]
@@ -3216,6 +3218,7 @@
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[How Do Activation-Energy Barriers, the threshold costs of starting a knowledge request, Shape Knowledge-Seeking Behaviour?|2026-05-19-how-do-activation-energy-barriers-shape-knowledge-seeking-behaviour]]
 - [[Why Do Trust-Based Institutions Outperform Incentive Schemes for Knowledge Sharing?|2026-05-19-trust-institutions-vs-incentive-schemes-knowledge-sharing]]
+- [[What Are the Micro-Transaction Costs of Internal Knowledge Sourcing?|2026-05-19-what-are-the-micro-transaction-costs-of-internal-knowledge-sourcing]]
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
 - [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Build vs improve tradeoff: how should organisations allocate effort between feature delivery and throughput-improvement work, and what do theoretical models imply for velocity, quality, and Pareto-shaped outcomes?|2026-05-09-build-vs-improve-throughput-tradeoff]]
@@ -4522,6 +4525,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[What Are the Micro-Transaction Costs of Internal Knowledge Sourcing?|2026-05-19-what-are-the-micro-transaction-costs-of-internal-knowledge-sourcing]]
 - [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
