@@ -102,6 +102,7 @@
 
 **agentic-ai**
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
+- [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[RQ 4.1: Tool-feedback loops and explanatory reach, does wrapping a Large Language Model (LLM) introduce genuine understanding or just delay failure?|2026-05-18-rq4-1-agentic-loop-explanatory-reach]]
 - [[Research Question 4.2: Adversarial inputs and error propagation through multi-step tool-using verification and strategy phases|2026-05-18-rq4-2-adversarial-error-propagation]]
 - [[Research Question 4.3: Formal bounds on generalisation outside the training distribution for tool-using Large Language Model systems under non-deterministic tool outputs|2026-05-18-rq4-3-ood-generalization-agentic]]
@@ -1629,6 +1630,7 @@
 
 **evaluation**
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
+- [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
 - [[RQ 3.3: In-Context Learning and chain-of-thought (CoT) Prompting, Genuine Causal Reasoning or Extended Statistical Interpolation?|2026-05-18-rq3-3-cot-counterfactual-limits]]
 - [[RQ 4.1: Tool-feedback loops and explanatory reach, does wrapping a Large Language Model (LLM) introduce genuine understanding or just delay failure?|2026-05-18-rq4-1-agentic-loop-explanatory-reach]]
@@ -1825,6 +1827,7 @@
 - [[TimesFM and the Landscape of Time-Series Foundation Models|2026-04-01-timesfm-time-series-foundation-models]]
 
 **formal-methods**
+- [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation|2026-05-18-rq1-1-popper-falsifiability]]
 - [[Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence|2026-05-18-rq1-2-deutsch-hard-to-vary]]
 - [[Research Question 2.3: Structural Stability vs. Predictive Fragility, Dynamical Systems Theory and the Cost of Noise|2026-05-18-rq2-3-predictive-model-fragility]]
@@ -2580,6 +2583,7 @@
 
 **llm**
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
+- [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[RQ 3.1: Large Language Models as Statistical Optimisers, Token Distribution vs. Invariant Causal Models of Reality|2026-05-18-rq3-1-llm-statistical-vs-causal]]
 - [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention|2026-05-18-rq3-2-stochastic-parrot-ood]]
 - [[RQ 3.3: In-Context Learning and chain-of-thought (CoT) Prompting, Genuine Causal Reasoning or Extended Statistical Interpolation?|2026-05-18-rq3-3-cot-counterfactual-limits]]
@@ -3112,6 +3116,7 @@
 
 **organisation**
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
+- [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
 - [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]]
@@ -4510,6 +4515,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
 - [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]]
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
