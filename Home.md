@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-19 19:42:38+00:00 | [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?\|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]] | organisation, organisational-design, organisational-learning, organisational-theory, governance, transaction-costs, knowledge-management |
 | 2026-05-18 19:40:00+00:00 | [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?\|2026-05-18-agentic-explainability-vs-traditional]] | agentic-ai, llm, governance, evaluation |
 | 2026-05-18 19:40:00+00:00 | [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation\|2026-05-18-rq1-1-popper-falsifiability]] | epistemology, philosophy-of-science, machine-learning, formal-methods |
 | 2026-05-18 19:40:00+00:00 | [[Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence\|2026-05-18-rq1-2-deutsch-hard-to-vary]] | epistemology, philosophy-of-science, machine-learning, formal-methods, invariants |

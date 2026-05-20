@@ -1967,6 +1967,7 @@
 - [[AI company hiring strategies: what job ads and recent hires reveal about strategic direction|2026-04-02-ai-company-hiring-strategies]]
 
 **governance**
+- [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
 - [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals|2026-05-17-policy-enforcement-formal-verification-energy-functions]]
@@ -2469,6 +2470,7 @@
 - [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management|2026-03-03-knowledge-representation-agent-context]]
 
 **knowledge-management**
+- [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[How do academic and scientific publishing systems handle post-publication corrections, amendments, retractions, and commentary, and what is the minimal viable analogue for a versioned git-based research corpus?|2026-04-27-academic-post-publication-amendment-practices]]
 - [[Knowledge curation governance as an enterprise AI capability in regulated financial institutions|2026-04-22-knowledge-curation-governance-for-regulated-ai]]
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
@@ -3109,6 +3111,7 @@
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
 **organisation**
+- [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
 - [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]]
@@ -3165,6 +3168,7 @@
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 
 **organisational-design**
+- [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]]
 - [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]]
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
@@ -3187,6 +3191,7 @@
 - [[AI capability is not a data problem - why the data/analytics department is the wrong home for organisational AI|2026-03-02-ai-not-a-data-problem]]
 
 **organisational-learning**
+- [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[Institutional knowledge and social-friction risks in Artificial Intelligence (AI)-first policy clarification|2026-05-17-ai-policy-ambiguity-institutional-knowledge-social-friction-risk]]
 - [[To what degree does over-reliance on AI tools accelerate measurable skill decay in practitioners, and what interventions best preserve human capability without sacrificing productivity gains?|2026-05-08-ai-skill-decay-deskilling-measurement-interventions]]
 - [[What structured knowledge-gap tracking and automatic backlog-promotion patterns exist in Personal Knowledge Management (PKM) and research systems, and which design is most suitable for a YAML Ain't Markup Language (YAML) frontmatter file-based corpus?|2026-05-02-knowledge-gap-tracking-promotion-patterns-pkm]]
@@ -3198,6 +3203,7 @@
 - [[Aligned Decision-Making: Context Architecture for AI Agents in Organisations|2026-03-15-context-layers-aligned-decisions-synthesis]]
 
 **organisational-theory**
+- [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers|2026-05-14-org-failure-modes-accountability-gaps]]
 - [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams|2026-05-14-org-failure-modes-cohort-demand-domain-it]]
 - [[Build vs improve tradeoff: how should organisations allocate effort between feature delivery and throughput-improvement work, and what do theoretical models imply for velocity, quality, and Pareto-shaped outcomes?|2026-05-09-build-vs-improve-throughput-tradeoff]]
@@ -4366,6 +4372,7 @@
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 
 **transaction-costs**
+- [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[Which software categories face declining demand versus increasing demand as Artificial Intelligence (AI) coding agents make custom software generation cheap?|2026-04-28-software-demand-shift-ai-coding-era]]
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
 - [[The Nature of the Firm: why organisations exist, their fitness functions, and invariants|2026-03-10-nature-of-the-firm-coase-organisations]]
