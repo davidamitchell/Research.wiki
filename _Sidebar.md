@@ -3134,6 +3134,7 @@
 - [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
 - [[At what threshold does Human-in-the-Loop (HITL) oversight in bank compliance operations stop being a meaningful challenge function and become routine acceptance of automated outputs?|2026-05-20-hitl-capacity-thresholds-in-banking-compliance]]
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
+- [[How Do Formal Governance Structures Distort Cross-Department Knowledge Flows?|2026-05-19-how-do-formal-governance-structures-distort-cross-department-knowledge-flows]]
 - [[What Institutional Designs Create Low-Cost Help-Seeking Without Embarrassment, Penalty, or Status Loss?|2026-05-19-what-institutional-designs-create-low-cost-psychologically-safe-help-seeking]]
 - [[How Do Activation-Energy Barriers, the threshold costs of starting a knowledge request, Shape Knowledge-Seeking Behaviour?|2026-05-19-how-do-activation-energy-barriers-shape-knowledge-seeking-behaviour]]
 - [[How Do Asset Specificity and Information Asymmetry Block Knowledge Transfer?|2026-05-19-how-do-asset-specificity-and-information-asymmetry-block-knowledge-transfer]]
@@ -3197,6 +3198,7 @@
 
 **organisational-design**
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
+- [[How Do Formal Governance Structures Distort Cross-Department Knowledge Flows?|2026-05-19-how-do-formal-governance-structures-distort-cross-department-knowledge-flows]]
 - [[What Institutional Designs Create Low-Cost Help-Seeking Without Embarrassment, Penalty, or Status Loss?|2026-05-19-what-institutional-designs-create-low-cost-psychologically-safe-help-seeking]]
 - [[How Do Activation-Energy Barriers, the threshold costs of starting a knowledge request, Shape Knowledge-Seeking Behaviour?|2026-05-19-how-do-activation-energy-barriers-shape-knowledge-seeking-behaviour]]
 - [[How Do Asset Specificity and Information Asymmetry Block Knowledge Transfer?|2026-05-19-how-do-asset-specificity-and-information-asymmetry-block-knowledge-transfer]]
@@ -3223,6 +3225,7 @@
 
 **organisational-learning**
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
+- [[How Do Formal Governance Structures Distort Cross-Department Knowledge Flows?|2026-05-19-how-do-formal-governance-structures-distort-cross-department-knowledge-flows]]
 - [[What Institutional Designs Create Low-Cost Help-Seeking Without Embarrassment, Penalty, or Status Loss?|2026-05-19-what-institutional-designs-create-low-cost-psychologically-safe-help-seeking]]
 - [[How Do Activation-Energy Barriers, the threshold costs of starting a knowledge request, Shape Knowledge-Seeking Behaviour?|2026-05-19-how-do-activation-energy-barriers-shape-knowledge-seeking-behaviour]]
 - [[How Do Asset Specificity and Information Asymmetry Block Knowledge Transfer?|2026-05-19-how-do-asset-specificity-and-information-asymmetry-block-knowledge-transfer]]
@@ -3240,6 +3243,7 @@
 
 **organisational-theory**
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
+- [[How Do Formal Governance Structures Distort Cross-Department Knowledge Flows?|2026-05-19-how-do-formal-governance-structures-distort-cross-department-knowledge-flows]]
 - [[What Institutional Designs Create Low-Cost Help-Seeking Without Embarrassment, Penalty, or Status Loss?|2026-05-19-what-institutional-designs-create-low-cost-psychologically-safe-help-seeking]]
 - [[How Do Activation-Energy Barriers, the threshold costs of starting a knowledge request, Shape Knowledge-Seeking Behaviour?|2026-05-19-how-do-activation-energy-barriers-shape-knowledge-seeking-behaviour]]
 - [[How Do Asset Specificity and Information Asymmetry Block Knowledge Transfer?|2026-05-19-how-do-asset-specificity-and-information-asymmetry-block-knowledge-transfer]]
