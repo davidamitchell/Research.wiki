@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-20 21:41:45+00:00 | [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?\|2026-05-20-agentic-km-5-pillar-capability-model]] | agentic-ai, knowledge-graph, memory-system, evaluation, organisational-design, workflow, llm |
 | 2026-05-20 10:32:16+00:00 | [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?\|2026-05-20-information-density-filtering-financial-rag]] | agentic-ai, llm, governance, workflow, evaluation |
 | 2026-05-20 08:35:44+00:00 | [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?\|2026-05-20-banking-agent-sprawl-governance-and-resilience]] | agentic-ai, governance, organisation, workflow |
 | 2026-05-20 08:35:44+00:00 | [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?\|2026-05-20-banking-ai-syntactic-confidence-trap]] | agentic-ai, llm, governance, organisation |

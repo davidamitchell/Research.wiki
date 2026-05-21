@@ -101,6 +101,7 @@
 - [[Superpowers as inspiration: what obra/superpowers can teach us about improving agent workflows across davidamitchell repos|2026-03-12-superpowers-integration-analysis]]
 
 **agentic-ai**
+- [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
@@ -1634,6 +1635,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
 - [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?|2026-05-18-agentic-production-tradeoffs]]
@@ -2452,6 +2454,7 @@
 - [[Knowledge retention: mechanisms for ensuring completed research is recalled and applied over time|2026-03-03-knowledge-retention-active-recall]]
 
 **knowledge-graph**
+- [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[Universal Entity Lifecycle Governance Framework (UELGF) 8-layer organisational context model: evolution from static classification to a live, queryable knowledge graph for policy coherence and Confidentiality, Integrity, and Availability (CIA)-tiered enforcement|2026-05-15-uelgf-live-queryable-knowledge-graph]]
 - [[Ontology landscape for curated lexical and structured enterprise context|2026-05-15-ontology-landscape-for-curated-enterprise-context]]
 - [[PromptQL definition, research foundations, and related technologies|2026-05-14-promptql-definition-foundations-related-technologies]]
@@ -2593,6 +2596,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
 - [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
@@ -2836,6 +2840,7 @@
 - [[Agent Memory Management and Context Injection|2026-03-02-agent-memory-management-context-injection]]
 
 **memory-system**
+- [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[Amazon Bedrock AgentCore and related suite: full feature and capability survey|2026-05-17-aws-bedrock-agentcore-suite-capabilities]]
 - [[Architectural patterns for reliable organizational process identification, selection, and execution in Artificial Intelligence (AI) agent systems|2026-05-13-agent-process-reliability-architecture]]
 - [[Knowledge Graph in the live execution path of multi-step Large Language Model (LLM) systems: architecture and failure modes|2026-05-12-knowledge-graph-agentic-runtime-dependency]]
@@ -3199,6 +3204,7 @@
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 
 **organisational-design**
+- [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[How Do Formal Governance Structures Distort Cross-Department Knowledge Flows?|2026-05-19-how-do-formal-governance-structures-distort-cross-department-knowledge-flows]]
 - [[What Institutional Designs Create Low-Cost Help-Seeking Without Embarrassment, Penalty, or Status Loss?|2026-05-19-what-institutional-designs-create-low-cost-psychologically-safe-help-seeking]]
@@ -4563,6 +4569,7 @@
 - [[Tracking How Work Travels Across Organisational Systems|2026-03-15-tracking-work-across-systems]]
 
 **workflow**
+- [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[How should banks govern department-level agent sprawl and bottleneck shifts across divisions?|2026-05-20-banking-agent-sprawl-governance-and-resilience]]
 - [[How should banks detect and mitigate user-belief mirroring and sycophantic behaviour in Large Language Model (LLM) risk-analysis workflows?|2026-05-20-banking-llm-sycophancy-prompt-mirroring-controls]]
