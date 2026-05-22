@@ -1491,6 +1491,7 @@
 - [[What is the cost, performance, and delivery impact of governance controls on AI and low-code development?|2026-04-26-ai-governance-cost-performance-delivery-impact]]
 
 **economics**
+- [[Contract theory formulation and statistical criteria for contracts|2026-05-21-contract-theory-statistical-criteria]]
 - [[Adam Smith, Organisational Design, Desire Paths, and AI Strategy|2026-03-15-adam-smith-org-design-desire-paths-ai]]
 - [[Better Business Cases: Five Case Model authoring and application|2026-03-08-bbc-five-case-model]]
 - [[Jevons Paradox: efficiency gains, demand rebound, and the falling cost of software production|2026-02-28-jevons-paradox]]
@@ -1650,6 +1651,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[Contract theory formulation and statistical criteria for contracts|2026-05-21-contract-theory-statistical-criteria]]
 - [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?|2026-05-18-agentic-explainability-vs-traditional]]
@@ -2360,6 +2362,7 @@
 - [[Policy coherence as a machine-checkable prerequisite: policy-as-code, formal specification, and invariant registries for regulated financial institutions deploying agentic Artificial Intelligence (AI)|2026-04-26-policy-coherence-machine-checkable-prerequisite]]
 
 **invariants**
+- [[Contract theory formulation and statistical criteria for contracts|2026-05-21-contract-theory-statistical-criteria]]
 - [[Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence|2026-05-18-rq1-2-deutsch-hard-to-vary]]
 - [[Research Question 1.3: Failure Modes of Instrumentalism When Applied to Complex Dynamic Systems Under Distribution Shift|2026-05-18-rq1-3-instrumentalism-failure-modes]]
 - [[Research Question 2.1: Empirical Risk Minimisation's Causal Blindness and the Limits of In-Distribution Guarantees|2026-05-18-rq2-1-erm-causal-blindness]]
