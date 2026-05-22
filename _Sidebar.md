@@ -962,6 +962,9 @@
 **cognitive-styles**
 - [[Artificial Intelligence (AI) agents as finishers and synthesisers: optimising AI agents to complement ideation-strong, execution-weak humans|2026-03-22-agents-as-finishers-and-synthesisers]]
 
+**cohesion**
+- [[Long-term total cost of ownership trade-offs: few tightly coupled monoliths vs many tightly cohesive systems|2026-05-21-monolith-vs-cohesive-portfolio-tco]]
+
 **compensating-controls**
 - [[What constraints do vendor platforms impose on governance, and how should enterprises design compensating controls for Artificial Intelligence (AI) and low-code systems?|2026-04-26-vendor-platform-governance-constraints-compensating-controls]]
 
@@ -1184,6 +1187,7 @@
 - [[Cost reduction is not a strategy: the opportunity vs efficiency mindset|2026-03-26-cost-reduction-is-not-strategy]]
 
 **coupling**
+- [[Long-term total cost of ownership trade-offs: few tightly coupled monoliths vs many tightly cohesive systems|2026-05-21-monolith-vs-cohesive-portfolio-tco]]
 - [[Code Architecture Inspection Across Repositories|2026-03-22-code-architecture-inspection]]
 
 **coverage**
@@ -2796,6 +2800,9 @@
 **maestro**
 - [[ServiceNow workflow orchestration and agentic Artificial Intelligence (AI) roadmap: what does ServiceNow currently provide for AI agent orchestration and governance, and what does their public roadmap indicate about future agentic AI capabilities?|2026-04-27-servicenow-orchestration-agentic-ai-roadmap]]
 
+**maintainability**
+- [[Long-term total cost of ownership trade-offs: few tightly coupled monoliths vs many tightly cohesive systems|2026-05-21-monolith-vs-cohesive-portfolio-tco]]
+
 **management**
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
 - [[Against bureaucracy: dismantling control systems to focus on value and opportunity exploration|2026-03-26-against-bureaucracy-dismantling-control-systems-to-focus-on-value-and-opportunit]]
@@ -3225,6 +3232,7 @@
 - [[Layered Organisation Large Language Model: Feasibility and Architecture of Organisation-Customised LLMs|2026-03-19-layered-org-llm-architecture]]
 
 **organisational-design**
+- [[Long-term total cost of ownership trade-offs: few tightly coupled monoliths vs many tightly cohesive systems|2026-05-21-monolith-vs-cohesive-portfolio-tco]]
 - [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[How Do Formal Governance Structures Distort Cross-Department Knowledge Flows?|2026-05-19-how-do-formal-governance-structures-distort-cross-department-knowledge-flows]]
@@ -4131,6 +4139,9 @@
 - [[Enterprise data stack value-distribution frameworks: what frameworks - including the seven-layer stack and Software Repricing Matrix discussed in the April 2026 ServiceNow investment analysis - are most useful for understanding where durable value accumulates in enterprise technology stacks, especially at the governance layer?|2026-04-27-enterprise-stack-value-distribution-governance-frameworks]]
 - [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack|2026-03-22-compliance-scanning-gh-actions]]
 
+**software-architecture**
+- [[Long-term total cost of ownership trade-offs: few tightly coupled monoliths vs many tightly cohesive systems|2026-05-21-monolith-vs-cohesive-portfolio-tco]]
+
 **software-cost**
 - [[Which software categories face declining demand versus increasing demand as Artificial Intelligence (AI) coding agents make custom software generation cheap?|2026-04-28-software-demand-shift-ai-coding-era]]
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
@@ -4444,6 +4455,7 @@
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
 
 **total-cost-of-ownership**
+- [[Long-term total cost of ownership trade-offs: few tightly coupled monoliths vs many tightly cohesive systems|2026-05-21-monolith-vs-cohesive-portfolio-tco]]
 - [[Invariants in Software as a Service (SaaS) Banking Software|2026-03-15-saas-banking-invariants]]
 
 **traceability**
@@ -4459,6 +4471,7 @@
 - [[Systems capability debt, citizen development, and agentic AI risk: is the causal chain and sequencing imperative a novel contribution?|2026-04-26-systems-capability-debt-agentic-ai-risk-synthesis]]
 
 **transaction-costs**
+- [[Long-term total cost of ownership trade-offs: few tightly coupled monoliths vs many tightly cohesive systems|2026-05-21-monolith-vs-cohesive-portfolio-tco]]
 - [[How Can Institutions Align Strategic Relevance Pathways with Human Low-Effort Behaviour?|2026-05-19-align-strategic-relevance-with-low-effort-knowledge-pathways]]
 - [[Which software categories face declining demand versus increasing demand as Artificial Intelligence (AI) coding agents make custom software generation cheap?|2026-04-28-software-demand-shift-ai-coding-era]]
 - [[The shape of organisations when software is no longer the constraint|2026-04-02-org-shape-software-cost-zero]]
