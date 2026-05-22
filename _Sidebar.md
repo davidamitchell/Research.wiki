@@ -1473,6 +1473,7 @@
 - [[Language designed for LLM agents to produce: addressing generation-layer failure modes in agentic systems|2026-03-10-language-for-llm-agent-output]]
 
 **dspy**
+- [[Theory and mechanisms of prompt and program optimization in Language Models|2026-05-21-prompt-program-optimization-theory-mechanisms]]
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **dunbar-number**
@@ -1651,6 +1652,7 @@
 - [[Global artificial intelligence agent regulation in financial services: non-functional requirement obligations and low-code citizen-development controls|2026-04-24-ai-agent-regulation-global-financial-services]]
 
 **evaluation**
+- [[Theory and mechanisms of prompt and program optimization in Language Models|2026-05-21-prompt-program-optimization-theory-mechanisms]]
 - [[Contract theory formulation and statistical criteria for contracts|2026-05-21-contract-theory-statistical-criteria]]
 - [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
@@ -2617,6 +2619,7 @@
 - [[GitHub Specify, Ralph Loops, and Lisa Planning: Proof-Driven Development with AI Agents|2026-03-01-github-specify-ralph-loop-lisa-planning]]
 
 **llm**
+- [[Theory and mechanisms of prompt and program optimization in Language Models|2026-05-21-prompt-program-optimization-theory-mechanisms]]
 - [[What is the most practical enterprise design for a five-pillar knowledge management capability model for tool-using, semi-autonomous Artificial Intelligence systems, and how should existing architecture and governance frameworks be extended to support it?|2026-05-20-agentic-km-5-pillar-capability-model]]
 - [[How should financial Retrieval-Augmented Generation (RAG) systems filter low-information and duplicate content so risk and Anti-Money Laundering (AML) decisions stay factual and synchronized?|2026-05-20-information-density-filtering-financial-rag]]
 - [[How should banks stop fluent but weakly evidenced Artificial Intelligence (AI)-generated compliance narratives from being mistaken for verified truth?|2026-05-20-banking-ai-syntactic-confidence-trap]]
@@ -3155,6 +3158,7 @@
 - [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams|2026-03-05-swarm-pca-genetic-reinforcement-learning]]
 
 **optimization**
+- [[Theory and mechanisms of prompt and program optimization in Language Models|2026-05-21-prompt-program-optimization-theory-mechanisms]]
 - [[General Agent Optimization Framework|2026-03-05-general-agent-optimization-framework]]
 
 **orchestration**
@@ -3601,6 +3605,7 @@
 - [[Organisational failure modes: project-based demand with product-based information technology (IT) teams|2026-05-14-org-failure-modes-project-demand-product-it]]
 
 **prompt-engineering**
+- [[Theory and mechanisms of prompt and program optimization in Language Models|2026-05-21-prompt-program-optimization-theory-mechanisms]]
 - [[What are Barnum statements (Forer Effect statements), how do they manifest in Artificial Intelligence (AI)-generated text, and what methods exist to identify and remove them from AI research outputs?|2026-05-06-barnum-statements-ai-responses-theory-practice]]
 - [[Is knowledge scaffolding an established concept within context engineering for Large Language Models and AI agents, and how is it defined and implemented?|2026-04-29-knowledge-scaffolding-context-engineering]]
 - [[AI concept classification taxonomy: prompts, instructions, memory, failure modes, controls, and problem domains|2026-03-10-ai-concept-classification-taxonomy]]
