@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-23 10:24:15+00:00 | [[Funding authority and delivery-risk accountability split\|2026-05-23-funding-authority-delivery-capability-risk-accountability-split]] |  |
 | 2026-05-23 01:19:53+00:00 | [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises\|2026-05-23-governance-controls-effectiveness-conditions]] | governance, organisation, transaction-costs, institutional-economics, coase, williamson, regulated-enterprise, enterprise |
 | 2026-05-23 01:19:53+00:00 | [[Failure mechanisms of internal governance controls: bureaucratic inefficiency and informal circumvention in regulated enterprises\|2026-05-23-governance-failure-mechanisms-bureaucracy-circumvention]] | governance, organisation, bureaucracy, regulated-enterprise, institutional-economics, transaction-costs, incentives |
 | 2026-05-23 01:19:53+00:00 | [[Barriers to governance reform, leadership failure modes, and reform mechanisms in regulated enterprises\|2026-05-23-governance-reform-leadership-failure]] | governance, organisation, organisational-design, regulated-enterprise, change-management, incentives, institutional-economics |
