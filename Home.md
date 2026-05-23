@@ -5,6 +5,7 @@ Completed research items, most recent first.
 | Date | Title | Tags |
 |------|-------|------|
 | 2026-05-23 01:19:53+00:00 | [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises\|2026-05-23-governance-controls-effectiveness-conditions]] | governance, organisation, transaction-costs, institutional-economics, coase, williamson, regulated-enterprise, enterprise |
+| 2026-05-23 01:19:53+00:00 | [[Failure mechanisms of internal governance controls: bureaucratic inefficiency and informal circumvention in regulated enterprises\|2026-05-23-governance-failure-mechanisms-bureaucracy-circumvention]] | governance, organisation, bureaucracy, regulated-enterprise, institutional-economics, transaction-costs, incentives |
 | 2026-05-23 00:15:00+00:00 | [[Similarity algorithms and growth policy for a file-based controlled theme vocabulary\|2026-05-23-similarity-algorithms-controlled-vocabulary]] |  |
 | 2026-05-21 20:43:51+00:00 | [[Long-term total cost of ownership trade-offs: few tightly coupled monoliths vs many tightly cohesive systems\|2026-05-21-monolith-vs-cohesive-portfolio-tco]] |  |
 | 2026-05-21 18:44:50+00:00 | [[Theory and mechanisms of prompt and program optimization in Language Models\|2026-05-21-prompt-program-optimization-theory-mechanisms]] |  |
