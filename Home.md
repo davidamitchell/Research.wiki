@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-25 08:05:24+00:00 | [[Ontology Completeness as a World Model for Large Language Model (LLM) Prediction\|2026-05-25-ontology-world-model-llm-prediction-forcing-functions]] |  |
 | 2026-05-25 08:00:17+00:00 | [[LLM reasoning in mathematics and programming tasks\|2026-05-25-llm-math-programming-reasoning-substrate]] |  |
 | 2026-05-23 10:24:15+00:00 | [[Funding authority and delivery-risk accountability split\|2026-05-23-funding-authority-delivery-capability-risk-accountability-split]] |  |
 | 2026-05-23 01:19:53+00:00 | [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises\|2026-05-23-governance-controls-effectiveness-conditions]] | governance, organisation, transaction-costs, institutional-economics, coase, williamson, regulated-enterprise, enterprise |
