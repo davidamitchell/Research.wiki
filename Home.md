@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-05-25 08:37:36+00:00 | [[Joint Embedding Predictive Architecture (JEPA) shift: text-to-video outcome prediction versus video-to-physical action\|2026-05-25-jepa-video-outcome-prediction-physical-action-problem-class]] |  |
 | 2026-05-25 08:05:24+00:00 | [[Ontology Completeness as a World Model for Large Language Model (LLM) Prediction\|2026-05-25-ontology-world-model-llm-prediction-forcing-functions]] |  |
 | 2026-05-25 08:00:17+00:00 | [[LLM reasoning in mathematics and programming tasks\|2026-05-25-llm-math-programming-reasoning-substrate]] |  |
 | 2026-05-23 10:24:15+00:00 | [[Funding authority and delivery-risk accountability split\|2026-05-23-funding-authority-delivery-capability-risk-accountability-split]] |  |
