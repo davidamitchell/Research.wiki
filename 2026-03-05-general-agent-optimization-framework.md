@@ -1,4 +1,4 @@
-# General Agent Optimization Framework
+# Self-improving Artificial Intelligence (AI) agent evaluation loop architecture: DSPy and MIPRO for inner-loop prompt optimisation, adversarial outer-loop variation, and benchmark harness selection
 
 ## Research Question
 

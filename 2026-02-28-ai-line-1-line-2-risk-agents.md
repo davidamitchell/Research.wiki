@@ -1,4 +1,4 @@
-# AI Line 1 and Line 2 Risk Agents: Who Is Building Them?
+# Artificial Intelligence (AI) agents in financial services line 1 and line 2 functions: vendor platform dominance, existing regulatory framework application, and the unresolved nominal-review accountability problem
 
 ## Research Question
 

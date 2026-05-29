@@ -1,4 +1,4 @@
-# Research Question 6.2: State Space Explosion and Deterministic Chaos, Fragility Shared Between Concurrent Coded Systems and Machine Learning Models
+# State Space Explosion and Deterministic Chaos: How Concurrent System Fragility and ML Model Sensitivity to Perturbation Mirror Each Other
 
 ## Research Question
 

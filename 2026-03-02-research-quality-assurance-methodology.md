@@ -1,4 +1,4 @@
-# Research Quality Assurance and Knowledge Integration Methodology
+# Coverage gaps in automated research review skills, peer review patterns for Artificial Intelligence (AI) agents, and cross-item integration methodology using the Data, Information, Knowledge, Wisdom (DIKW) hierarchy
 
 ## Research Question
 

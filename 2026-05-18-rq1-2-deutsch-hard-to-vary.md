@@ -1,4 +1,4 @@
-# Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence
+# David Deutsch's Hard-to-Vary Criterion: Measuring the Internal Logical Constraints of Explanatory Mechanisms
 
 ## Research Question
 

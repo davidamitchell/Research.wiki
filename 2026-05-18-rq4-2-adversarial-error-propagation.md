@@ -1,4 +1,4 @@
-# Research Question 4.2: Adversarial inputs and error propagation through multi-step tool-using verification and strategy phases
+# Adversarial Input Propagation Through Multi-Step Tool-Using LLM Systems: Error Amplification Across Verification and Strategy-Selection Phases
 
 ## Research Question
 

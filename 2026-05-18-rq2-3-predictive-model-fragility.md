@@ -1,4 +1,4 @@
-# Research Question 2.3: Structural Stability vs. Predictive Fragility, Dynamical Systems Theory and the Cost of Noise
+# Structural Stability vs. Predictive Fragility: Dynamical Systems Theory and the Cost of Noise in Mechanism-Free Models
 
 ## Research Question
 

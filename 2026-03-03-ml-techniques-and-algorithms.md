@@ -1,4 +1,4 @@
-# ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams
+# Machine Learning (ML) technique taxonomy and selection criteria for analytics teams: supervised, unsupervised, and advanced methods with maturity benchmarks distinguishing routine from advanced practice
 
 ## Research Question
 

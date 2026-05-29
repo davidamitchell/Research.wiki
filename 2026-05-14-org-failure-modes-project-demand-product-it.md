@@ -1,4 +1,4 @@
-# Organisational failure modes: project-based demand with product-based information technology (IT) teams
+# Project-Based Demand Governance With Product-Structured IT Teams: Empirically Observed Organisational Failure Modes
 
 ## Research Question
 

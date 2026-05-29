@@ -1,4 +1,4 @@
-# RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention
+# The Stochastic Parrot Under Pressure: LLM Failures on Out-of-Distribution Logical Prompts That Require Structural Intervention
 
 ## Research Question
 

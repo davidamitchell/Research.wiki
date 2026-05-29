@@ -1,4 +1,4 @@
-# Institutional knowledge and social-friction risks in Artificial Intelligence (AI)-first policy clarification
+# LLM-First Policy Clarification and Institutional Knowledge Atrophy: Loss of Peer Consultation, Mentoring, and Long-Term Policy Expertise
 
 ## Research Question
 

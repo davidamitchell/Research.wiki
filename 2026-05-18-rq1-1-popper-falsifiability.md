@@ -1,4 +1,4 @@
-# RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation
+# Formalising Popper's Falsifiability as a Mathematical Criterion for Distinguishing Mechanism from Interpolation
 
 ## Research Question
 

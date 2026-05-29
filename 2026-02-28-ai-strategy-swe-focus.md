@@ -1,4 +1,4 @@
-# AI Strategy Examples: Software Engineering Focus
+# Artificial Intelligence (AI) coding assistant deployment outcomes: individual productivity evidence, Google's 25% code disclosure, DORA stability degradation, and the Type 2 to Type 3 governance boundary
 
 ## Research Question
 

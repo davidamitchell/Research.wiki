@@ -1,4 +1,4 @@
-# Feedback-loop and systemic homogenization risks in Artificial Intelligence (AI)-mediated policy evolution
+# Policy Quality Degradation and Cross-Institution Blind Spots When New Policy Versions Are Drafted From LLM Interpretations of Prior Versions
 
 ## Research Question
 

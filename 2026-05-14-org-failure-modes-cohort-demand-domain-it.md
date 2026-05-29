@@ -1,4 +1,4 @@
-# Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams
+# Customer-Segment Demand Prioritisation Against Domain-Based IT Teams: Empirically Observed Organisational Failure Modes
 
 ## Research Question
 

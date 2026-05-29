@@ -1,4 +1,4 @@
-# Research Question 2.2: The Duhem-Quine thesis and underdetermination, quantifying when a model has matched the true mechanism
+# The Duhem-Quine Thesis and Underdetermination: Quantifying When a Model Has Matched the True Mechanism vs. an Observational Proxy
 
 ## Research Question
 

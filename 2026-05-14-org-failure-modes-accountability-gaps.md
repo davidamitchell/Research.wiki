@@ -1,4 +1,4 @@
-# Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers
+# Overlapping and Absent Accountability at Strategic and IT Layers: Empirically Observed Organisational Failure Modes
 
 ## Research Question
 

@@ -1,4 +1,4 @@
-# Pressure for quick closure and confirmation-bias risks in Artificial Intelligence (AI) policy interpretation
+# Cognitive Closure Under Ambiguity and Confirmation Bias: How Pressure to Reach a Quick Answer Drives Acceptance of Flawed LLM Policy Interpretations
 
 ## Research Question
 

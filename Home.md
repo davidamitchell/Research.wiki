@@ -35,49 +35,49 @@ Completed research items, most recent first.
 | 2026-05-19 19:42:37+00:00 | [[Which Network Structures Bottleneck or Accelerate Knowledge Flow?\|2026-05-19-which-network-structures-bottleneck-or-accelerate-knowledge-flow]] |  |
 | 2026-05-18 19:40:00+00:00 | [[Are Multi-Step Large Language Model-Based Systems Inherently Less Explainable Than Equivalently Scoped Deterministic Software Systems?\|2026-05-18-agentic-explainability-vs-traditional]] |  |
 | 2026-05-18 19:40:00+00:00 | [[What Are We Losing and Gaining by Inserting Autonomous Tool-Using Artificial Intelligence Systems Into Production Workflows?\|2026-05-18-agentic-production-tradeoffs]] |  |
-| 2026-05-18 19:40:00+00:00 | [[RQ 1.1: Formalising Popper's Falsifiability as a Criterion Between Mechanism and Interpolation\|2026-05-18-rq1-1-popper-falsifiability]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 1.2: Deutsch's criterion for explanations whose details cannot be changed without loss of coherence\|2026-05-18-rq1-2-deutsch-hard-to-vary]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 1.3: Failure Modes of Instrumentalism When Applied to Complex Dynamic Systems Under Distribution Shift\|2026-05-18-rq1-3-instrumentalism-failure-modes]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 2.1: Empirical Risk Minimisation's Causal Blindness and the Limits of In-Distribution Guarantees\|2026-05-18-rq2-1-erm-causal-blindness]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 2.2: The Duhem-Quine thesis and underdetermination, quantifying when a model has matched the true mechanism\|2026-05-18-rq2-2-duhem-quine-underdetermination]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 2.3: Structural Stability vs. Predictive Fragility, Dynamical Systems Theory and the Cost of Noise\|2026-05-18-rq2-3-predictive-model-fragility]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 2.4: Pearl's Causal Hierarchy and the formal limits of observational data for intervention and counterfactual reasoning\|2026-05-18-rq2-4-causal-hierarchy-formal-limits]] |  |
-| 2026-05-18 19:40:00+00:00 | [[RQ 3.1: Large Language Models as Statistical Optimisers, Token Distribution vs. Invariant Causal Models of Reality\|2026-05-18-rq3-1-llm-statistical-vs-causal]] |  |
-| 2026-05-18 19:40:00+00:00 | [[RQ 3.2: The Stochastic Parrot Under Pressure, Large Language Model Failures on Out-of-Distribution Logical Prompts Requiring Structural Intervention\|2026-05-18-rq3-2-stochastic-parrot-ood]] |  |
-| 2026-05-18 19:40:00+00:00 | [[RQ 3.3: In-Context Learning and chain-of-thought (CoT) Prompting, Genuine Causal Reasoning or Extended Statistical Interpolation?\|2026-05-18-rq3-3-cot-counterfactual-limits]] |  |
-| 2026-05-18 19:40:00+00:00 | [[RQ 4.1: Tool-feedback loops and explanatory reach, does wrapping a Large Language Model (LLM) introduce genuine understanding or just delay failure?\|2026-05-18-rq4-1-agentic-loop-explanatory-reach]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 4.2: Adversarial inputs and error propagation through multi-step tool-using verification and strategy phases\|2026-05-18-rq4-2-adversarial-error-propagation]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 4.3: Formal bounds on generalisation outside the training distribution for tool-using Large Language Model systems under non-deterministic tool outputs\|2026-05-18-rq4-3-ood-generalization-agentic]] |  |
-| 2026-05-18 19:40:00+00:00 | [[RQ 5.1: Stochastic versus Deterministic Failure Modes on Identical Unvalidated Inputs\|2026-05-18-rq5-1-stochastic-vs-deterministic-failures]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 5.2: Flexibility vs. Predictability, How the Agentic Tradeoff Affects Auditability and Formal Verification in Production Pipelines\|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]] |  |
-| 2026-05-18 19:40:00+00:00 | [[RQ 6.1: The Halting Problem and Rice's Theorem, the Absolute Boundary of Static Analysis for Coded Systems\|2026-05-18-rq6-1-halting-problem-static-analysis]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 6.2: State Space Explosion and Deterministic Chaos, Fragility Shared Between Concurrent Coded Systems and Machine Learning Models\|2026-05-18-rq6-2-state-explosion-chaos-theory]] |  |
-| 2026-05-18 19:40:00+00:00 | [[Research Question 6.3: The Complexity Horizon, When Classical Microservice Architectures Become as Opaque as Neural Networks\|2026-05-18-rq6-3-complexity-horizon-classical-systems]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Formalising Popper's Falsifiability as a Mathematical Criterion for Distinguishing Mechanism from Interpolation\|2026-05-18-rq1-1-popper-falsifiability]] |  |
+| 2026-05-18 19:40:00+00:00 | [[David Deutsch's Hard-to-Vary Criterion: Measuring the Internal Logical Constraints of Explanatory Mechanisms\|2026-05-18-rq1-2-deutsch-hard-to-vary]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Failure Modes of Instrumentalist Epistemology When Applied to Complex Dynamic Systems Under Distribution Shift\|2026-05-18-rq1-3-instrumentalism-failure-modes]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Empirical Risk Minimisation's Causal Blindness: Why In-Distribution Accuracy Guarantees Break Under Environment Change\|2026-05-18-rq2-1-erm-causal-blindness]] |  |
+| 2026-05-18 19:40:00+00:00 | [[The Duhem-Quine Thesis and Underdetermination: Quantifying When a Model Has Matched the True Mechanism vs. an Observational Proxy\|2026-05-18-rq2-2-duhem-quine-underdetermination]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Structural Stability vs. Predictive Fragility: Dynamical Systems Theory and the Cost of Noise in Mechanism-Free Models\|2026-05-18-rq2-3-predictive-model-fragility]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Pearl's Causal Hierarchy: Formal Information-Theoretic Limits on Deriving Interventional and Counterfactual Reasoning from Observational Data\|2026-05-18-rq2-4-causal-hierarchy-formal-limits]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Large Language Models as Statistical Optimisers: Token Distribution Matching vs. Invariant Causal Modelling of Reality\|2026-05-18-rq3-1-llm-statistical-vs-causal]] |  |
+| 2026-05-18 19:40:00+00:00 | [[The Stochastic Parrot Under Pressure: LLM Failures on Out-of-Distribution Logical Prompts That Require Structural Intervention\|2026-05-18-rq3-2-stochastic-parrot-ood]] |  |
+| 2026-05-18 19:40:00+00:00 | [[In-Context Learning and Chain-of-Thought Prompting: Empirical Boundaries When Pushing a Statistical Architecture Toward Causal and Counterfactual Questions\|2026-05-18-rq3-3-cot-counterfactual-limits]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Agentic Tool-Feedback Loops and Explanatory Reach: Does Wrapping an LLM in a Perception-Action Cycle Introduce Genuine Understanding or Just Delay Failure?\|2026-05-18-rq4-1-agentic-loop-explanatory-reach]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Adversarial Input Propagation Through Multi-Step Tool-Using LLM Systems: Error Amplification Across Verification and Strategy-Selection Phases\|2026-05-18-rq4-2-adversarial-error-propagation]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Formal Generalisation Bounds for Tool-Using LLM Systems When Tools Return Non-Deterministic Outputs Outside the Training Distribution\|2026-05-18-rq4-3-ood-generalization-agentic]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Stochastic LLM Agent vs. Deterministic Coded System: Comparative Failure Mode Analysis on Identical Unvalidated Inputs\|2026-05-18-rq5-1-stochastic-vs-deterministic-failures]] |  |
+| 2026-05-18 19:40:00+00:00 | [[Flexibility vs. Predictability: How the Agentic System Tradeoff Undermines Auditability and Formal Verification in Production Pipelines\|2026-05-18-rq5-2-flexibility-vs-predictability-auditability]] |  |
+| 2026-05-18 19:40:00+00:00 | [[The Halting Problem and Rice's Theorem: The Absolute Computational Boundary of Static Analysis for Arbitrary Coded Systems\|2026-05-18-rq6-1-halting-problem-static-analysis]] |  |
+| 2026-05-18 19:40:00+00:00 | [[State Space Explosion and Deterministic Chaos: How Concurrent System Fragility and ML Model Sensitivity to Perturbation Mirror Each Other\|2026-05-18-rq6-2-state-explosion-chaos-theory]] |  |
+| 2026-05-18 19:40:00+00:00 | [[The Complexity Horizon: When Deeply Nested Microservice Architectures Become as Opaque to Operators as Neural Networks\|2026-05-18-rq6-3-complexity-horizon-classical-systems]] |  |
 | 2026-05-17 20:40:49+00:00 | [[Matched denominator for comparing post-pipeline release-based failures with production live-runtime incidents\|2026-05-17-build-mode-failure-vs-do-mode-incident-comparison-denominator]] |  |
 | 2026-05-17 20:40:49+00:00 | [[Governance designs where explicit integrator rights substitute for co-location of risk, cost, and benefits\|2026-05-17-integrator-rights-vs-risk-cost-benefit-colocation-governance]] |  |
 | 2026-05-17 20:40:49+00:00 | [[Datasets for measuring conversion from demand for local workaround tools to central Information Technology backlog items\|2026-05-17-manual-workaround-to-central-it-backlog-conversion-datasets]] |  |
 | 2026-05-17 20:40:49+00:00 | [[Longitudinal persistence rates after gap closure for low-code applications, bots, and agents\|2026-05-17-post-gap-closure-persistence-low-code-bots-agents]] |  |
 | 2026-05-17 20:40:49+00:00 | [[Visibility and exit outcomes: vendor-supplied versus internally governed temporary operational automation\|2026-05-17-vendor-vs-internal-do-mode-automation-visibility-exit-outcomes]] |  |
-| 2026-05-17 20:33:05+00:00 | [[Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation\|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]] |  |
+| 2026-05-17 20:33:05+00:00 | [[AI-Assisted Policy Interpretation and Accountability Displacement: How LLM Integration Shifts Liability Allocation and Degrades Escalation Behaviour\|2026-05-17-ai-policy-ambiguity-accountability-governance-risk]] |  |
 | 2026-05-17 20:33:05+00:00 | [[Adversarial prompting risks in policy assistants: coercing restrictive policy into permissive interpretations\|2026-05-17-ai-policy-ambiguity-adversarial-prompting-interpretation-laundering-risk]] |  |
-| 2026-05-17 20:33:05+00:00 | [[Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation\|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]] |  |
-| 2026-05-17 20:33:05+00:00 | [[Pressure for quick closure and confirmation-bias risks in Artificial Intelligence (AI) policy interpretation\|2026-05-17-ai-policy-ambiguity-cognitive-closure-confirmation-bias-risk]] |  |
-| 2026-05-17 20:33:05+00:00 | [[Context mismatch and hallucination risks in Artificial Intelligence (AI) policy interpretation\|2026-05-17-ai-policy-ambiguity-context-synthesis-hallucination-risk]] |  |
-| 2026-05-17 20:33:05+00:00 | [[Interpretation risks from ambiguous Artificial Intelligence (AI) policy guidance\|2026-05-17-ai-policy-ambiguity-epistemic-risk]] |  |
-| 2026-05-17 20:33:05+00:00 | [[Feedback-loop and systemic homogenization risks in Artificial Intelligence (AI)-mediated policy evolution\|2026-05-17-ai-policy-ambiguity-feedback-loop-systemic-homogenization-risk]] |  |
-| 2026-05-17 20:33:05+00:00 | [[Institutional knowledge and social-friction risks in Artificial Intelligence (AI)-first policy clarification\|2026-05-17-ai-policy-ambiguity-institutional-knowledge-social-friction-risk]] |  |
+| 2026-05-17 20:33:05+00:00 | [[De Facto Policy Drift From Repeated Unverified LLM Interpretations: How AI-Mediated Norms Diverge From Executive Intent\|2026-05-17-ai-policy-ambiguity-authority-drift-policy-decay-risk]] |  |
+| 2026-05-17 20:33:05+00:00 | [[Cognitive Closure Under Ambiguity and Confirmation Bias: How Pressure to Reach a Quick Answer Drives Acceptance of Flawed LLM Policy Interpretations\|2026-05-17-ai-policy-ambiguity-cognitive-closure-confirmation-bias-risk]] |  |
+| 2026-05-17 20:33:05+00:00 | [[LLM Training Prior Contamination in Compliance Interpretation: Failure Modes When Generic Legal Knowledge Overrides Proprietary Organisational Policy\|2026-05-17-ai-policy-ambiguity-context-synthesis-hallucination-risk]] |  |
+| 2026-05-17 20:33:05+00:00 | [[LLM Response Style and Confidence Signalling: How AI Fluency Degrades User Calibration on Uncertainty in Ambiguous Policy Compliance Contexts\|2026-05-17-ai-policy-ambiguity-epistemic-risk]] |  |
+| 2026-05-17 20:33:05+00:00 | [[Policy Quality Degradation and Cross-Institution Blind Spots When New Policy Versions Are Drafted From LLM Interpretations of Prior Versions\|2026-05-17-ai-policy-ambiguity-feedback-loop-systemic-homogenization-risk]] |  |
+| 2026-05-17 20:33:05+00:00 | [[LLM-First Policy Clarification and Institutional Knowledge Atrophy: Loss of Peer Consultation, Mentoring, and Long-Term Policy Expertise\|2026-05-17-ai-policy-ambiguity-institutional-knowledge-social-friction-risk]] |  |
 | 2026-05-17 11:18:46+00:00 | [[Deterministic circuit-breakers and real-time infrastructure constraints for hybrid reasoning stacks\|2026-05-17-deterministic-circuit-breakers-hybrid-reasoning-infrastructure]] |  |
 | 2026-05-17 11:18:46+00:00 | [[Layered reasoning stack interfaces: state abstraction and Large Language Model (LLM) ↔ Energy-Based Model (EBM) protocols\|2026-05-17-layered-reasoning-state-abstraction-interfaces]] |  |
 | 2026-05-17 11:18:46+00:00 | [[Policy enforcement and formal verification as Energy-Based Model (EBM) optimization signals\|2026-05-17-policy-enforcement-formal-verification-energy-functions]] |  |
 | 2026-05-17 10:41:11+00:00 | [[Kona and Aleph at their core, with Lean and unifying concepts\|2026-05-17-kona-aleph-lean-unifying-concepts]] |  |
 | 2026-05-17 10:17:56+00:00 | [[Amazon Bedrock AgentCore and related suite: full feature and capability survey\|2026-05-17-aws-bedrock-agentcore-suite-capabilities]] |  |
-| 2026-05-17 10:17:56+00:00 | [[AWS Bedrock: full feature and capability survey\|2026-05-17-aws-bedrock-capabilities]] |  |
+| 2026-05-17 10:17:56+00:00 | [[Amazon Web Services (AWS) Bedrock platform capabilities: model access, agents, knowledge bases, guardrails, evaluation, and enterprise governance primitives for regulated environments\|2026-05-17-aws-bedrock-capabilities]] |  |
 | 2026-05-17 10:17:56+00:00 | [[Microsoft Foundry (formerly Azure Artificial Intelligence (AI) Foundry): full feature and capability survey\|2026-05-17-ms-azure-ai-foundry-capabilities]] |  |
 | 2026-05-17 10:17:56+00:00 | [[Microsoft Copilot Studio: full feature and capability survey\|2026-05-17-ms-copilot-studio-capabilities]] |  |
 | 2026-05-17 10:17:56+00:00 | [[ServiceNow Artificial Intelligence (AI) Control Tower: full feature and capability survey\|2026-05-17-servicenow-ai-control-tower-capabilities]] |  |
 | 2026-05-16 18:40:17+00:00 | [[Governance structures that support investment in delivery capability without one owner for risk, cost, and benefits\|2026-05-16-governance-structures-build-mode-without-full-accountability-colocation]] |  |
-| 2026-05-16 05:29:48+00:00 | [[Decommission Trigger Design for Temporary Bridge Agents\|2026-05-16-decommission-trigger-design-for-do-mode-agents]] |  |
-| 2026-05-16 05:29:48+00:00 | [[IT Throughput Constraint Magnitude and Debt Accumulation Rate\|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]] |  |
+| 2026-05-16 05:29:48+00:00 | [[Automated decommission of temporary bridge Artificial Intelligence (AI) agents: expiring exception registration, machine-observed supersession signals, and enforcement without manual intervention\|2026-05-16-decommission-trigger-design-for-do-mode-agents]] |  |
+| 2026-05-16 05:29:48+00:00 | [[Information Technology (IT) throughput capacity as a constraint on unmet operational capability demand accumulation: empirical evidence and Artificial Intelligence (AI)-assisted delivery absorption modelling\|2026-05-16-it-throughput-constraint-magnitude-and-debt-accumulation-rate]] |  |
 | 2026-05-16 05:29:48+00:00 | [[Variance Control Comparison Across Delivery Modes\|2026-05-16-variance-control-comparison-across-delivery-modes]] |  |
 | 2026-05-16 05:29:47+00:00 | [[Agent Operational Cost vs Gap Closure Cost\|2026-05-16-agent-operational-cost-vs-gap-closure-cost]] |  |
 | 2026-05-16 05:29:47+00:00 | [[Temporary Automation Demand Persistence and Core Capability Investment Displacement\|2026-05-16-do-mode-demand-persistence-and-build-mode-displacement]] |  |
@@ -87,11 +87,11 @@ Completed research items, most recent first.
 | 2026-05-15 19:57:36+00:00 | [[Ontology landscape for curated lexical and structured enterprise context\|2026-05-15-ontology-landscape-for-curated-enterprise-context]] |  |
 | 2026-05-15 18:17:15+00:00 | [[Declaration of the Independence of Cyberspace: origins, impacts, and Artificial Intelligence-era implications\|2026-05-15-declaration-independence-cyberspace-ai-risk]] |  |
 | 2026-05-14 19:05:57+00:00 | [[Empirical evidence on rollout of organisation-wide low-code and no-code programs\|2026-05-14-citizen-development-rollout-empirical-evidence]] |  |
-| 2026-05-14 18:48:56+00:00 | [[Organisational failure modes: overlapping and absent accountability at strategic and information technology (IT) layers\|2026-05-14-org-failure-modes-accountability-gaps]] |  |
-| 2026-05-14 18:48:56+00:00 | [[Organisational failure modes: customer-segment demand vs domain-based information technology (IT) teams\|2026-05-14-org-failure-modes-cohort-demand-domain-it]] |  |
-| 2026-05-14 18:48:56+00:00 | [[Organisational failure modes: project-based demand with product-based information technology (IT) teams\|2026-05-14-org-failure-modes-project-demand-product-it]] |  |
-| 2026-05-14 18:48:56+00:00 | [[Organisational failure modes: risk, operational cost, and benefits accountability in separate business units\|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]] |  |
-| 2026-05-14 18:48:56+00:00 | [[Organisational failure modes: vendor non-compliance with or absence of implementation standards\|2026-05-14-org-failure-modes-vendor-standards-gaps]] |  |
+| 2026-05-14 18:48:56+00:00 | [[Overlapping and Absent Accountability at Strategic and IT Layers: Empirically Observed Organisational Failure Modes\|2026-05-14-org-failure-modes-accountability-gaps]] |  |
+| 2026-05-14 18:48:56+00:00 | [[Customer-Segment Demand Prioritisation Against Domain-Based IT Teams: Empirically Observed Organisational Failure Modes\|2026-05-14-org-failure-modes-cohort-demand-domain-it]] |  |
+| 2026-05-14 18:48:56+00:00 | [[Project-Based Demand Governance With Product-Structured IT Teams: Empirically Observed Organisational Failure Modes\|2026-05-14-org-failure-modes-project-demand-product-it]] |  |
+| 2026-05-14 18:48:56+00:00 | [[Separated Risk, Cost, and Benefits Accountability Across Business Units: Empirically Observed Organisational Failure Modes\|2026-05-14-org-failure-modes-split-risk-cost-benefits-accountability]] |  |
+| 2026-05-14 18:48:56+00:00 | [[Vendor Non-Compliance With or Absence of Implementation Standards: Empirically Observed Organisational Failure Modes\|2026-05-14-org-failure-modes-vendor-standards-gaps]] |  |
 | 2026-05-14 18:26:20+00:00 | [[PromptQL definition, research foundations, and related technologies\|2026-05-14-promptql-definition-foundations-related-technologies]] |  |
 | 2026-05-14 10:08:59+00:00 | [[Endsley Model of Situational Awareness deep dive\|2026-05-14-endsley-model-situational-awareness-deep-dive]] |  |
 | 2026-05-13 21:41:19+00:00 | [[What is Anthropic's '4D' framework for Artificial Intelligence (AI) fluency, what are its four components and their definitions, and how does it compare to other published frameworks for taxonomising and compartmentalising AI agent terminology and concepts?\|2026-05-13-anthropic-4d-framework-ai-agent-taxonomy]] |  |
@@ -291,7 +291,7 @@ Completed research items, most recent first.
 | 2026-03-22 11:22:52+00:00 | [[How to best use awesome-copilot in this repo and across personal repos\|2026-03-22-using-awesome-copilot-across-repos]] |  |
 | 2026-03-22 10:56:16+00:00 | [[Code Architecture Inspection Across Repositories\|2026-03-22-code-architecture-inspection]] |  |
 | 2026-03-22 09:37:48+00:00 | [[Tracking How Work Travels Across Organisational Systems\|2026-03-15-tracking-work-across-systems]] |  |
-| 2026-03-22 09:14:01+00:00 | [[Neurological Basis of Contextual Reasoning and Relevance Filtering\|2026-03-15-neurological-context-management]] |  |
+| 2026-03-22 09:14:01+00:00 | [[Working memory architecture, prefrontal cortex contextual gating, and predictive processing as neurological design principles for Artificial Intelligence (AI) context management\|2026-03-15-neurological-context-management]] |  |
 | 2026-03-22 08:53:01+00:00 | [[Cross-Scanner Compliance Evidence and Waiver Normalisation in GitHub Actions\|2026-03-22-cross-scanner-compliance-evidence-normalisation]] |  |
 | 2026-03-22 08:33:48+00:00 | [[Compliance Scanning via GitHub Actions — Broad Policy as Code Across a Heterogeneous Stack\|2026-03-22-compliance-scanning-gh-actions]] |  |
 | 2026-03-22 08:08:06+00:00 | [[Applied context engineering: skills, workflows, and best practices for agent development\|2026-03-22-applied-context-engineering-agent-workflows]] |  |
@@ -358,7 +358,7 @@ Completed research items, most recent first.
 | 2026-03-08 03:18:48+00:00 | [[Slack and MS Teams integration for research delivery and capture\|2026-03-02-slack-msteams-research-integration]] |  |
 | 2026-03-08 03:13:06+00:00 | [[Semantic and full-text search over the research corpus\|2026-03-02-semantic-full-text-search]] |  |
 | 2026-03-08 03:05:39+00:00 | [[RUN vs BUILD IT spending allocation in non-IT primary businesses\|2026-03-07-run-vs-build-it-spending-allocation]] |  |
-| 2026-03-08 01:34:31+00:00 | [[Research Quality Assurance and Knowledge Integration Methodology\|2026-03-02-research-quality-assurance-methodology]] |  |
+| 2026-03-08 01:34:31+00:00 | [[Coverage gaps in automated research review skills, peer review patterns for Artificial Intelligence (AI) agents, and cross-item integration methodology using the Data, Information, Knowledge, Wisdom (DIKW) hierarchy\|2026-03-02-research-quality-assurance-methodology]] |  |
 | 2026-03-08 01:26:37+00:00 | [[iOS Shortcuts for research capture and query\|2026-03-02-ios-shortcuts-research]] |  |
 | 2026-03-08 01:19:21+00:00 | [[An Integrative Framework for Agent Decision-Making: Aligning Knowledge Management, Intent Understanding, and Contextual Decision Frameworks\|2026-03-02-integrative-framework-agent-decision-making]] |  |
 | 2026-03-08 01:10:55+00:00 | [[Conversational and chat interface for querying the research corpus\|2026-03-02-chat-conversational-interface]] |  |
@@ -372,17 +372,17 @@ Completed research items, most recent first.
 | 2026-03-06 07:48:52+00:00 | [[Over-Compliance in LLMs — How H-Neurons Drive Sycophancy and What Interventions Are Possible\|2026-03-05-h-neuron-over-compliance]] |  |
 | 2026-03-05 20:41:22+00:00 | [[H-Neurons Synthesis — From Hallucination Mechanisms to Actionable LLM Reliability Engineering\|2026-03-05-h-neurons-synthesis]] |  |
 | 2026-03-05 20:31:21+00:00 | [[Swarm Intelligence, PCA, Genetic Algorithms, and Reinforcement Learning — advanced techniques for analytics teams\|2026-03-05-swarm-pca-genetic-reinforcement-learning]] |  |
-| 2026-03-05 20:22:11+00:00 | [[General Agent Optimization Framework\|2026-03-05-general-agent-optimization-framework]] |  |
+| 2026-03-05 20:22:11+00:00 | [[Self-improving Artificial Intelligence (AI) agent evaluation loop architecture: DSPy and MIPRO for inner-loop prompt optimisation, adversarial outer-loop variation, and benchmark harness selection\|2026-03-05-general-agent-optimization-framework]] |  |
 | 2026-03-05 20:11:40+00:00 | [[Hallucination-Associated Neurons (H-Neurons) in LLMs — Identification, Behavioural Impact, and Origins\|2026-03-05-h-neurons-in-llms]] |  |
 | 2026-03-05 20:01:40+00:00 | [[LLM Hallucinations — Types, Causes, and Current Mitigation Approaches\|2026-03-05-llm-hallucination-mechanisms]] |  |
 | 2026-03-05 08:03:16+00:00 | [[The hard problem vs. the real problem of consciousness\|2026-02-28-hard-problem-vs-real-problem-consciousness]] |  |
 | 2026-03-05 07:55:34+00:00 | [[Free energy, entropy, and life: why organisms predict — from Schrödinger to Friston to Seth\|2026-02-28-free-energy-entropy-and-life]] |  |
-| 2026-03-05 07:47:26+00:00 | [[Exploit vs Explore: A Decision Framework for AI Portfolio Planning\|2026-02-28-exploit-explore-ai-portfolio-framework]] |  |
+| 2026-03-05 07:47:26+00:00 | [[Exploit versus explore Artificial Intelligence (AI) investment classification: five-dimension scoring diagnostic, March's competency trap, and 70/20/10 horizon-differentiated portfolio governance\|2026-02-28-exploit-explore-ai-portfolio-framework]] |  |
 | 2026-03-05 07:04:47+00:00 | [[Controlled hallucination: perception as active brain construction\|2026-02-28-controlled-hallucination-perception-as-construction]] |  |
-| 2026-03-05 06:57:04+00:00 | [[AI Strategy Examples: Software Engineering Focus\|2026-02-28-ai-strategy-swe-focus]] |  |
-| 2026-03-05 06:49:02+00:00 | [[AI Strategy Examples: Security Focus\|2026-02-28-ai-strategy-security-focus]] |  |
+| 2026-03-05 06:57:04+00:00 | [[Artificial Intelligence (AI) coding assistant deployment outcomes: individual productivity evidence, Google's 25% code disclosure, DORA stability degradation, and the Type 2 to Type 3 governance boundary\|2026-02-28-ai-strategy-swe-focus]] |  |
+| 2026-03-05 06:49:02+00:00 | [[Artificial Intelligence (AI) security strategy: 1,265% AI-enhanced phishing growth, prompt injection as highest-severity agentic vulnerability, and the New Zealand (NZ) regulatory guidance gap\|2026-02-28-ai-strategy-security-focus]] |  |
 | 2026-03-05 06:36:16+00:00 | [[Sources of research: what to monitor and how\|2026-02-27-sources-of-research]] |  |
-| 2026-03-05 06:26:52+00:00 | [[ML techniques, algorithms, and advanced analytics — a systematic reference for analytics teams\|2026-03-03-ml-techniques-and-algorithms]] |  |
+| 2026-03-05 06:26:52+00:00 | [[Machine Learning (ML) technique taxonomy and selection criteria for analytics teams: supervised, unsupervised, and advanced methods with maturity benchmarks distinguishing routine from advanced practice\|2026-03-03-ml-techniques-and-algorithms]] |  |
 | 2026-03-03 18:19:41+00:00 | [[Research output types: skills, tools, agents, knowledge\|2026-02-27-research-output-types]] |  |
 | 2026-03-03 18:13:09+00:00 | [[Local index vs reference: what to store vs link\|2026-02-27-local-index-vs-reference]] |  |
 | 2026-03-03 18:06:36+00:00 | [[Local database: requirements and technology choice\|2026-02-27-local-database]] |  |
@@ -392,9 +392,9 @@ Completed research items, most recent first.
 | 2026-03-03 09:58:16+00:00 | [[Knowledge Representation for Agent Context: LSE, Knowledge Graphs, Concept Maps, and Document Compression for Large-Scale Context Management\|2026-03-03-knowledge-representation-agent-context]] |  |
 | 2026-03-03 09:47:55+00:00 | [[Cross-item synthesis: methodology and tooling for extracting meta-insights from the research corpus\|2026-03-03-cross-item-synthesis-meta-insights]] |  |
 | 2026-03-03 09:37:29+00:00 | [[Knowledge linking: building a connected research corpus via explicit cross-references and a knowledge graph\|2026-03-03-knowledge-linking-connected-corpus]] |  |
-| 2026-03-03 07:52:49+00:00 | [[AI Strategy Examples: Risk Reduction Focus\|2026-02-28-ai-strategy-risk-reduction-focus]] |  |
-| 2026-03-03 07:47:23+00:00 | [[AI Strategy Examples: Business Efficiency Focus\|2026-02-28-ai-strategy-business-efficiency-examples]] |  |
-| 2026-03-03 06:16:53+00:00 | [[AI Line 1 and Line 2 Risk Agents: Who Is Building Them?\|2026-02-28-ai-line-1-line-2-risk-agents]] |  |
+| 2026-03-03 07:52:49+00:00 | [[Artificial Intelligence (AI) risk-reduction deployments in financial services: fraud and Anti-Money Laundering (AML) outcome evidence, regulatory framework mapping, and model bias as dominant failure mode\|2026-02-28-ai-strategy-risk-reduction-focus]] |  |
+| 2026-03-03 07:47:23+00:00 | [[Enterprise Artificial Intelligence (AI) efficiency programme outcomes: why 74% fail to scale, three success conditions, and evidence from ANZ Bank's $1.9 billion productivity programme\|2026-02-28-ai-strategy-business-efficiency-examples]] |  |
+| 2026-03-03 06:16:53+00:00 | [[Artificial Intelligence (AI) agents in financial services line 1 and line 2 functions: vendor platform dominance, existing regulatory framework application, and the unresolved nominal-review accountability problem\|2026-02-28-ai-line-1-line-2-risk-agents]] |  |
 | 2026-03-03 02:26:48+00:00 | [[AI for Control Testing, Gap Identification, and Policies/Standards Reviews\|2026-02-28-ai-control-testing-and-assurance]] |  |
 | 2026-03-03 02:21:31+00:00 | [[YouTube transcript fetcher for research\|2026-02-27-youtube-transcript-fetcher]] |  |
 | 2026-03-02 20:00:58+00:00 | [[Transaction Cost Economics: foundations and speculative integration with SWE, AI, knowledge management, and context engineering\|2026-03-02-transaction-costs]] |  |

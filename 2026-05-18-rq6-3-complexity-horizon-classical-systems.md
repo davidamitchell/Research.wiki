@@ -1,4 +1,4 @@
-# Research Question 6.3: The Complexity Horizon, When Classical Microservice Architectures Become as Opaque as Neural Networks
+# The Complexity Horizon: When Deeply Nested Microservice Architectures Become as Opaque to Operators as Neural Networks
 
 ## Research Question
 

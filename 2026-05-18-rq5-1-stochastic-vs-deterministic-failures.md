@@ -1,4 +1,4 @@
-# RQ 5.1: Stochastic versus Deterministic Failure Modes on Identical Unvalidated Inputs
+# Stochastic LLM Agent vs. Deterministic Coded System: Comparative Failure Mode Analysis on Identical Unvalidated Inputs
 
 ## Research Question
 

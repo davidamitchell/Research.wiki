@@ -1,4 +1,4 @@
-# Decommission Trigger Design for Temporary Bridge Agents
+# Automated decommission of temporary bridge Artificial Intelligence (AI) agents: expiring exception registration, machine-observed supersession signals, and enforcement without manual intervention
 
 ## Research Question
 

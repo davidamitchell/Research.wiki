@@ -1,4 +1,4 @@
-# Neurological Basis of Contextual Reasoning and Relevance Filtering
+# Working memory architecture, prefrontal cortex contextual gating, and predictive processing as neurological design principles for Artificial Intelligence (AI) context management
 
 ## Research Question
 

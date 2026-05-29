@@ -1,4 +1,4 @@
-# RQ 3.1: Large Language Models as Statistical Optimisers, Token Distribution vs. Invariant Causal Models of Reality
+# Large Language Models as Statistical Optimisers: Token Distribution Matching vs. Invariant Causal Modelling of Reality
 
 ## Research Question
 

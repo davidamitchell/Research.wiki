@@ -1,4 +1,4 @@
-# AI Strategy Examples: Risk Reduction Focus
+# Artificial Intelligence (AI) risk-reduction deployments in financial services: fraud and Anti-Money Laundering (AML) outcome evidence, regulatory framework mapping, and model bias as dominant failure mode
 
 ## Research Question
 

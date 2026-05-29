@@ -1,4 +1,4 @@
-# Context mismatch and hallucination risks in Artificial Intelligence (AI) policy interpretation
+# LLM Training Prior Contamination in Compliance Interpretation: Failure Modes When Generic Legal Knowledge Overrides Proprietary Organisational Policy
 
 ## Research Question
 

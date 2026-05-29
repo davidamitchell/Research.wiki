@@ -1,4 +1,4 @@
-# Interpretation risks from ambiguous Artificial Intelligence (AI) policy guidance
+# LLM Response Style and Confidence Signalling: How AI Fluency Degrades User Calibration on Uncertainty in Ambiguous Policy Compliance Contexts
 
 ## Research Question
 

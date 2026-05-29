@@ -1,4 +1,4 @@
-# Authority drift and policy decay from repeated Artificial Intelligence (AI) interpretation
+# De Facto Policy Drift From Repeated Unverified LLM Interpretations: How AI-Mediated Norms Diverge From Executive Intent
 
 ## Research Question
 

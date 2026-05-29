@@ -1,4 +1,4 @@
-# Organisational failure modes: vendor non-compliance with or absence of implementation standards
+# Vendor Non-Compliance With or Absence of Implementation Standards: Empirically Observed Organisational Failure Modes
 
 ## Research Question
 

@@ -1,4 +1,4 @@
-# RQ 3.3: In-Context Learning and chain-of-thought (CoT) Prompting, Genuine Causal Reasoning or Extended Statistical Interpolation?
+# In-Context Learning and Chain-of-Thought Prompting: Empirical Boundaries When Pushing a Statistical Architecture Toward Causal and Counterfactual Questions
 
 ## Research Question
 

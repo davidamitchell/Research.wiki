@@ -1,4 +1,4 @@
-# IT Throughput Constraint Magnitude and Debt Accumulation Rate
+# Information Technology (IT) throughput capacity as a constraint on unmet operational capability demand accumulation: empirical evidence and Artificial Intelligence (AI)-assisted delivery absorption modelling
 
 ## Research Question
 

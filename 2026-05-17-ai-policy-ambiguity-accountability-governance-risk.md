@@ -1,4 +1,4 @@
-# Accountability and governance risks in Artificial Intelligence (AI)-assisted policy interpretation
+# AI-Assisted Policy Interpretation and Accountability Displacement: How LLM Integration Shifts Liability Allocation and Degrades Escalation Behaviour
 
 ## Research Question
 

@@ -1,4 +1,4 @@
-# AWS Bedrock: full feature and capability survey
+# Amazon Web Services (AWS) Bedrock platform capabilities: model access, agents, knowledge bases, guardrails, evaluation, and enterprise governance primitives for regulated environments
 
 ## Research Question
 

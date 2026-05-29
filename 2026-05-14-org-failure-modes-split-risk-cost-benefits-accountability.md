@@ -1,4 +1,4 @@
-# Organisational failure modes: risk, operational cost, and benefits accountability in separate business units
+# Separated Risk, Cost, and Benefits Accountability Across Business Units: Empirically Observed Organisational Failure Modes
 
 ## Research Question
 

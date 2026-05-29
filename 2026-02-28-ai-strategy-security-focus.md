@@ -1,4 +1,4 @@
-# AI Strategy Examples: Security Focus
+# Artificial Intelligence (AI) security strategy: 1,265% AI-enhanced phishing growth, prompt injection as highest-severity agentic vulnerability, and the New Zealand (NZ) regulatory guidance gap
 
 ## Research Question
 
