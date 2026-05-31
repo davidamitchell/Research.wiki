@@ -9,6 +9,7 @@ Completed research items, most recent first.
 | 2026-05-29 | [[Q3: Routing design that isolates exceptions from routine flow\|2026-05-29-split-authority-q3-routing-exception-isolation]] | routing, queue-design, exception-handling, triage |
 | 2026-05-29 | [[Q4: Decision rights that should move closer to execution\|2026-05-29-split-authority-q4-decision-rights-placement]] | decision-rights, delegation, governance, execution |
 | 2026-05-29 | [[Q5: Control model for the best throughput-risk trade-off\|2026-05-29-split-authority-q5-control-model-tradeoff]] | control-model, governance-patterns, throughput-risk, delegation |
+| 2026-05-29 | [[Q6: Leading indicators of instability in split-authority flow systems\|2026-05-29-split-authority-q6-instability-leading-indicators]] | leading-indicators, flow-metrics, delivery-risk, instability |
 | 2026-05-27 19:13:50+00:00 | [[Plato's Forms and the 'Map Is Not the Territory': Tension, Symbiosis, and Cultural Echoes\|2026-05-27-plato-forms-map-territory-representation-reality]] |  |
 | 2026-05-27 18:39:02+00:00 | [[AI-first software ecology in large engineering organisations (2025-2030)\|2026-05-27-ai-first-software-ecology-developer-ecosystems]] |  |
 | 2026-05-27 10:01:22+00:00 | [[Domain Emergence in Semantic Networks, Cognition, and Organizational Structure\|2026-05-27-semantic-domain-emergence-enterprise-ontology]] |  |
