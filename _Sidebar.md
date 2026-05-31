@@ -22,6 +22,9 @@
 **enterprise**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
 
+**exception-handling**
+- [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
+
 **flow-design**
 - [[Q2: Demand segmentation for fast-path vs controlled-path flow|2026-05-29-split-authority-q2-demand-segmentation]]
 
@@ -52,10 +55,16 @@
 **organisational-design**
 - [[Barriers to governance reform, leadership failure modes, and reform mechanisms in regulated enterprises|2026-05-23-governance-reform-leadership-failure]]
 
+**queue-design**
+- [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
+
 **regulated-enterprise**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
 - [[Failure mechanisms of internal governance controls: bureaucratic inefficiency and informal circumvention in regulated enterprises|2026-05-23-governance-failure-mechanisms-bureaucracy-circumvention]]
 - [[Barriers to governance reform, leadership failure modes, and reform mechanisms in regulated enterprises|2026-05-23-governance-reform-leadership-failure]]
+
+**routing**
+- [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
 
 **throughput**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
@@ -66,6 +75,7 @@
 
 **triage**
 - [[Q2: Demand segmentation for fast-path vs controlled-path flow|2026-05-29-split-authority-q2-demand-segmentation]]
+- [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
 
 **williamson**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
