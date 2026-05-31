@@ -13,6 +13,12 @@
 **coase**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
 
+**decision-rights**
+- [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
+
+**delegation**
+- [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
+
 **delivery-risk**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
 
@@ -25,12 +31,16 @@
 **exception-handling**
 - [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
 
+**execution**
+- [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
+
 **flow-design**
 - [[Q2: Demand segmentation for fast-path vs controlled-path flow|2026-05-29-split-authority-q2-demand-segmentation]]
 
 **governance**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
 - [[Q2: Demand segmentation for fast-path vs controlled-path flow|2026-05-29-split-authority-q2-demand-segmentation]]
+- [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
 - [[Failure mechanisms of internal governance controls: bureaucratic inefficiency and informal circumvention in regulated enterprises|2026-05-23-governance-failure-mechanisms-bureaucracy-circumvention]]
 - [[Barriers to governance reform, leadership failure modes, and reform mechanisms in regulated enterprises|2026-05-23-governance-reform-leadership-failure]]
