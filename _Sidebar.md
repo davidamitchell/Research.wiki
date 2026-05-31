@@ -13,11 +13,15 @@
 **coase**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
 
+**control-model**
+- [[Q5: Control model for the best throughput-risk trade-off|2026-05-29-split-authority-q5-control-model-tradeoff]]
+
 **decision-rights**
 - [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
 
 **delegation**
 - [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
+- [[Q5: Control model for the best throughput-risk trade-off|2026-05-29-split-authority-q5-control-model-tradeoff]]
 
 **delivery-risk**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
@@ -44,6 +48,9 @@
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
 - [[Failure mechanisms of internal governance controls: bureaucratic inefficiency and informal circumvention in regulated enterprises|2026-05-23-governance-failure-mechanisms-bureaucracy-circumvention]]
 - [[Barriers to governance reform, leadership failure modes, and reform mechanisms in regulated enterprises|2026-05-23-governance-reform-leadership-failure]]
+
+**governance-patterns**
+- [[Q5: Control model for the best throughput-risk trade-off|2026-05-29-split-authority-q5-control-model-tradeoff]]
 
 **incentives**
 - [[Failure mechanisms of internal governance controls: bureaucratic inefficiency and informal circumvention in regulated enterprises|2026-05-23-governance-failure-mechanisms-bureaucracy-circumvention]]
@@ -78,6 +85,9 @@
 
 **throughput**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
+
+**throughput-risk**
+- [[Q5: Control model for the best throughput-risk trade-off|2026-05-29-split-authority-q5-control-model-tradeoff]]
 
 **transaction-costs**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
