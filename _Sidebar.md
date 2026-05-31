@@ -13,6 +13,9 @@
 **coase**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
 
+**constraint-analysis**
+- [[Q1: Dominant flow constraint in split-authority delivery systems|2026-05-29-split-authority-q1-flow-constraint]]
+
 **control-model**
 - [[Q5: Control model for the best throughput-risk trade-off|2026-05-29-split-authority-q5-control-model-tradeoff]]
 
@@ -39,6 +42,9 @@
 **execution**
 - [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
 
+**flow**
+- [[Q1: Dominant flow constraint in split-authority delivery systems|2026-05-29-split-authority-q1-flow-constraint]]
+
 **flow-design**
 - [[Q2: Demand segmentation for fast-path vs controlled-path flow|2026-05-29-split-authority-q2-demand-segmentation]]
 
@@ -47,6 +53,7 @@
 
 **governance**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
+- [[Q1: Dominant flow constraint in split-authority delivery systems|2026-05-29-split-authority-q1-flow-constraint]]
 - [[Q2: Demand segmentation for fast-path vs controlled-path flow|2026-05-29-split-authority-q2-demand-segmentation]]
 - [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
@@ -84,6 +91,9 @@
 
 **queue-design**
 - [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
+
+**queueing**
+- [[Q1: Dominant flow constraint in split-authority delivery systems|2026-05-29-split-authority-q1-flow-constraint]]
 
 **regulated-enterprise**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]

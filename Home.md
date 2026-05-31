@@ -6,6 +6,7 @@ Completed research items, most recent first.
 |------|-------|------|
 | 2026-05-29 08:49:18+00:00 | [[How have software-development commit trends shifted across repository creation, LOC velocity, rework, abandonment, slop, test utility, and shipment rates?\|2026-05-29-commit-trends-repo-velocity-rework-abandonment]] |  |
 | 2026-05-29 | [[Operating model synthesis for split-authority delivery systems\|2026-05-29-split-authority-p1-operating-model-synthesis]] | operating-model, governance, throughput, delivery-risk |
+| 2026-05-29 | [[Q1: Dominant flow constraint in split-authority delivery systems\|2026-05-29-split-authority-q1-flow-constraint]] | constraint-analysis, flow, governance, queueing |
 | 2026-05-29 | [[Q2: Demand segmentation for fast-path vs controlled-path flow\|2026-05-29-split-authority-q2-demand-segmentation]] | demand-segmentation, triage, flow-design, governance |
 | 2026-05-29 | [[Q3: Routing design that isolates exceptions from routine flow\|2026-05-29-split-authority-q3-routing-exception-isolation]] | routing, queue-design, exception-handling, triage |
 | 2026-05-29 | [[Q4: Decision rights that should move closer to execution\|2026-05-29-split-authority-q4-decision-rights-placement]] | decision-rights, delegation, governance, execution |
