@@ -7,6 +7,7 @@ Completed research items, most recent first.
 | 2026-05-31 09:42:57+00:00 | [[Capability claim vs. production telemetry: arbitration mechanisms and overestimation\|2026-05-31-capability-claim-telemetry-conflict-arbitration]] |  |
 | 2026-05-31 09:42:57+00:00 | [[Formal methods: specifying interdependent inputs for automated feasibility checking\|2026-05-31-formal-methods-interdependent-inputs-feasibility]] |  |
 | 2026-05-31 09:42:57+00:00 | [[Goal-constraint feedback: convergence conditions vs. specification cycling\|2026-05-31-goal-constraint-feedback-convergence-vs-cycling]] |  |
+| 2026-05-31 09:42:57+00:00 | [[Goal fragmentation: signals distinguishing salami-slicing from legitimate sub-goals\|2026-05-31-goal-fragmentation-vs-legitimate-sub-goal-signals]] |  |
 | 2026-05-31 09:42:57+00:00 | [[Model-based requirements engineering: goal scope change propagation to constraints\|2026-05-31-goal-scope-change-constraint-propagation]] |  |
 | 2026-05-31 09:42:57+00:00 | [[Goal specification: minimum schema and completeness validation\|2026-05-31-goal-specification-completeness-schema]] |  |
 | 2026-05-31 09:42:57+00:00 | [[GORE: translating strategic intent to scoped delivery objectives\|2026-05-31-gore-strategic-intent-to-delivery-decomposition]] |  |
