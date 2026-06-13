@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-06-13 13:03:37+00:00 | [[How does local optimisation of team- and role-level tooling in knowledge work reduce organisation-level throughput, and which interdependencies determine when local gains become global losses?\|2026-06-13-local-global-optima-knowledge-work-throughput]] |  |
 | 2026-06-10 09:29:28+00:00 | [[AI productivity, quality, and governance open questions\|2026-06-10-ai-productivity-quality-governance-open-questions]] |  |
 | 2026-05-31 09:42:57+00:00 | [[Capability claim vs. production telemetry: arbitration mechanisms and overestimation\|2026-05-31-capability-claim-telemetry-conflict-arbitration]] |  |
 | 2026-05-31 09:42:57+00:00 | [[Formal methods: specifying interdependent inputs for automated feasibility checking\|2026-05-31-formal-methods-interdependent-inputs-feasibility]] |  |
