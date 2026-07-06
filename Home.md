@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-07-05 20:53:37+00:00 | [[Migration trade-offs from vector Retrieval-Augmented Generation to ontology-backed Knowledge Graph RAG\|2026-07-05-vector-rag-to-ontology-kg-rag-migration]] |  |
 | 2026-06-13 13:03:37+00:00 | [[How does local optimisation of team- and role-level tooling in knowledge work reduce organisation-level throughput, and which interdependencies determine when local gains become global losses?\|2026-06-13-local-global-optima-knowledge-work-throughput]] |  |
 | 2026-06-13 13:03:37+00:00 | [[At what scale or under what operating conditions do the aggregate costs of fragmented local tooling exceed the productivity gains from customization, and which metrics let organisations detect that crossover early?\|2026-06-13-local-tooling-fragmentation-threshold-measurement]] |  |
 | 2026-06-13 13:03:37+00:00 | [[How do platform engineering, InnerSource, and standard-core plus local-extension operating models balance team autonomy with organisational standardisation, and which patterns most reliably preserve local agility without creating fragmentation?\|2026-06-13-platform-engineering-innersource-hybrid-standardization]] |  |
