@@ -6,6 +6,7 @@ Completed research items, most recent first.
 |------|-------|------|
 | 2026-07-20 09:09:17+00:00 | [[Autonomous knowledge curation and truth maintenance for agentic ontologies: deciding what to keep, resolving contradictions, and managing extraction noise\|2026-07-20-autonomous-knowledge-curation-truth-maintenance]] |  |
 | 2026-07-20 09:07:23+00:00 | [[Episodic-to-semantic memory consolidation architectures for agents\|2026-07-20-agent-memory-consolidation-episodic-semantic]] |  |
+| 2026-07-20 09:07:23+00:00 | [[Evaluation frameworks for agentic memory quality, relevance, and retrieval accuracy\|2026-07-20-agent-memory-evaluation-framework]] |  |
 | 2026-07-20 09:07:23+00:00 | [[Autonomous forgetting and information curation for long-term agent memory\|2026-07-20-agent-memory-forgetting-information-curation]] |  |
 | 2026-07-20 08:14:24+00:00 | [[AWS AgentCore and AWS-native Knowledge Context Layer: design patterns for continuous acquisition, curation, evolution, and governed serving of enterprise knowledge to AI agents via ontologies, knowledge graphs, and GraphRAG\|2026-07-20-aws-agentcore-knowledge-context-layer]] |  |
 | 2026-07-20 08:11:10+00:00 | [[TBox-driven vs ABox-emergent ontology approaches in GraphRAG systems\|2026-07-20-tbox-abox-graphrag]] |  |
