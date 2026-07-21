@@ -6,6 +6,7 @@ Completed research items, most recent first.
 |------|-------|------|
 | 2026-07-20 09:09:17+00:00 | [[Autonomous knowledge curation and truth maintenance for agentic ontologies: deciding what to keep, resolving contradictions, and managing extraction noise\|2026-07-20-autonomous-knowledge-curation-truth-maintenance]] |  |
 | 2026-07-20 09:09:17+00:00 | [[Episodic-to-semantic memory consolidation in AI agents: techniques for generalizing from experience to durable ontological knowledge\|2026-07-20-episodic-semantic-consolidation-agents]] |  |
+| 2026-07-20 09:09:17+00:00 | [[Hybrid memory integration: synchronizing structured ontologies and knowledge graphs with latent Large Language Model (LLM) weight knowledge in agentic systems\|2026-07-20-hybrid-memory-integration-ontology-llm-weights]] |  |
 | 2026-07-20 09:07:23+00:00 | [[Episodic-to-semantic memory consolidation architectures for agents\|2026-07-20-agent-memory-consolidation-episodic-semantic]] |  |
 | 2026-07-20 09:07:23+00:00 | [[Evaluation frameworks for agentic memory quality, relevance, and retrieval accuracy\|2026-07-20-agent-memory-evaluation-framework]] |  |
 | 2026-07-20 09:07:23+00:00 | [[Autonomous forgetting and information curation for long-term agent memory\|2026-07-20-agent-memory-forgetting-information-curation]] |  |
