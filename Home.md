@@ -9,6 +9,7 @@ Completed research items, most recent first.
 | 2026-07-20 09:07:23+00:00 | [[Episodic-to-semantic memory consolidation architectures for agents\|2026-07-20-agent-memory-consolidation-episodic-semantic]] |  |
 | 2026-07-20 09:07:23+00:00 | [[Evaluation frameworks for agentic memory quality, relevance, and retrieval accuracy\|2026-07-20-agent-memory-evaluation-framework]] |  |
 | 2026-07-20 09:07:23+00:00 | [[Autonomous forgetting and information curation for long-term agent memory\|2026-07-20-agent-memory-forgetting-information-curation]] |  |
+| 2026-07-20 09:07:23+00:00 | [[Symbolic-connectionist synchronisation in hybrid agent memory\|2026-07-20-hybrid-agent-memory-symbolic-connectionist-synchronisation]] |  |
 | 2026-07-20 08:14:24+00:00 | [[AWS AgentCore and AWS-native Knowledge Context Layer: design patterns for continuous acquisition, curation, evolution, and governed serving of enterprise knowledge to AI agents via ontologies, knowledge graphs, and GraphRAG\|2026-07-20-aws-agentcore-knowledge-context-layer]] |  |
 | 2026-07-20 08:11:10+00:00 | [[TBox-driven vs ABox-emergent ontology approaches in GraphRAG systems\|2026-07-20-tbox-abox-graphrag]] |  |
 | 2026-07-05 20:53:37+00:00 | [[Migration trade-offs from vector Retrieval-Augmented Generation to ontology-backed Knowledge Graph RAG\|2026-07-05-vector-rag-to-ontology-kg-rag-migration]] |  |
