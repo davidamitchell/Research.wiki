@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-07-20 20:55:45+00:00 | [[Governance and operating models for safe-to-fail experimentation in regulated industries\|2026-07-20-regulated-safe-to-fail-probing-operating-models]] |  |
 | 2026-07-20 09:09:17+00:00 | [[Autonomous knowledge curation and truth maintenance for agentic ontologies: deciding what to keep, resolving contradictions, and managing extraction noise\|2026-07-20-autonomous-knowledge-curation-truth-maintenance]] |  |
 | 2026-07-20 09:09:17+00:00 | [[Episodic-to-semantic memory consolidation in AI agents: techniques for generalizing from experience to durable ontological knowledge\|2026-07-20-episodic-semantic-consolidation-agents]] |  |
 | 2026-07-20 09:09:17+00:00 | [[Hybrid memory integration: synchronizing structured ontologies and knowledge graphs with latent Large Language Model (LLM) weight knowledge in agentic systems\|2026-07-20-hybrid-memory-integration-ontology-llm-weights]] |  |
