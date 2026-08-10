@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-08-09 08:35:31+00:00 | [[What is an Enterprise Architect?\|2026-08-09-what-is-an-enterprise-architect]] |  |
 | 2026-07-20 20:55:45+00:00 | [[Governance and operating models for safe-to-fail experimentation in regulated industries\|2026-07-20-regulated-safe-to-fail-probing-operating-models]] |  |
 | 2026-07-20 09:09:17+00:00 | [[Autonomous knowledge curation and truth maintenance for agentic ontologies: deciding what to keep, resolving contradictions, and managing extraction noise\|2026-07-20-autonomous-knowledge-curation-truth-maintenance]] |  |
 | 2026-07-20 09:09:17+00:00 | [[Episodic-to-semantic memory consolidation in AI agents: techniques for generalizing from experience to durable ontological knowledge\|2026-07-20-episodic-semantic-consolidation-agents]] |  |
