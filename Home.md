@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-08-12 18:33:24+00:00 | [[Secure Runtime Evolution for AI Coding Agents\|2026-08-12-ai-coding-agent-runtime-security-evolution]] |  |
 | 2026-08-09 08:35:31+00:00 | [[What is an Enterprise Architect?\|2026-08-09-what-is-an-enterprise-architect]] |  |
 | 2026-07-20 20:55:45+00:00 | [[Governance and operating models for safe-to-fail experimentation in regulated industries\|2026-07-20-regulated-safe-to-fail-probing-operating-models]] |  |
 | 2026-07-20 09:09:17+00:00 | [[Autonomous knowledge curation and truth maintenance for agentic ontologies: deciding what to keep, resolving contradictions, and managing extraction noise\|2026-07-20-autonomous-knowledge-curation-truth-maintenance]] |  |
