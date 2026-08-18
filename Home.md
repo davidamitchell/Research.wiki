@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-08-17 10:58:13+00:00 | [[Decision governance for decentralized execution\|2026-08-17-decision-governance]] |  |
 | 2026-08-13 18:27:40+00:00 | [[How Do Enterprise AI Maturity Frameworks Map onto the LLM Consumption Ladder?\|2026-08-13-llm-consumption-maturity-ladder]] |  |
 | 2026-08-12 18:33:24+00:00 | [[Secure Runtime Evolution for AI Coding Agents\|2026-08-12-ai-coding-agent-runtime-security-evolution]] |  |
 | 2026-08-09 08:35:31+00:00 | [[What is an Enterprise Architect?\|2026-08-09-what-is-an-enterprise-architect]] |  |
