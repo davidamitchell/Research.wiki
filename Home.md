@@ -8,6 +8,7 @@ Completed research items, most recent first.
 | 2026-08-20 07:13:11+00:00 | [[Context collision and relational blindness in flat-vector RAG\|2026-08-20-flat-vector-rag-context-collision]] |  |
 | 2026-08-20 07:13:11+00:00 | [[Macro-level hallucination risk in schema-free GraphRAG clustering\|2026-08-20-graphrag-macro-level-hallucination]] |  |
 | 2026-08-20 07:13:11+00:00 | [[Nuance collapse in deterministic neuro-symbolic ontology pipelines\|2026-08-20-neuro-symbolic-nuance-loss-explainability]] |  |
+| 2026-08-20 07:13:11+00:00 | [[Noise thresholds and topology drift in planar memory graphs\|2026-08-20-planar-memory-graph-topology-drift]] |  |
 | 2026-08-17 11:04:45+00:00 | [[What constitutes cohesive and coherent organisational governance for aligned, high-velocity, low-risk decentralised decision-making in large organisations facing Artificial Intelligence (AI)-driven change?\|2026-08-17-cohesive-coherent-organisational-governance]] |  |
 | 2026-08-17 10:58:13+00:00 | [[Decision governance for decentralized execution\|2026-08-17-decision-governance]] |  |
 | 2026-08-13 18:27:40+00:00 | [[How Do Enterprise AI Maturity Frameworks Map onto the LLM Consumption Ladder?\|2026-08-13-llm-consumption-maturity-ladder]] |  |
