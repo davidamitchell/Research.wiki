@@ -6,6 +6,7 @@ Completed research items, most recent first.
 |------|-------|------|
 | 2026-08-20 11:01:29+00:00 | [[Closed-loop performance techniques for mediated execution harnesses\|2026-08-20-execution-harness-closed-loop-performance]] |  |
 | 2026-08-20 11:01:29+00:00 | [[Independent verification and durable evidence for goal attainment\|2026-08-20-independent-goal-attainment-verification]] |  |
+| 2026-08-20 11:01:29+00:00 | [[Semantic clarity and conflict resolvability in mediated content pools\|2026-08-20-mediated-content-pool-semantic-clarity]] |  |
 | 2026-08-20 07:13:11+00:00 | [[Governance latency and contextual debt in AWS Context Ontology Accelerator pipelines\|2026-08-20-aws-coa-governance-latency-contextual-debt]] |  |
 | 2026-08-20 07:13:11+00:00 | [[Context collision and relational blindness in flat-vector RAG\|2026-08-20-flat-vector-rag-context-collision]] |  |
 | 2026-08-20 07:13:11+00:00 | [[Macro-level hallucination risk in schema-free GraphRAG clustering\|2026-08-20-graphrag-macro-level-hallucination]] |  |
