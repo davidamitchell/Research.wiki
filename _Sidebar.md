@@ -5,6 +5,7 @@
 **By Tag**
 
 **agentic-ai**
+- [[Alignment limits from missing shared background|2026-09-20-alignment-shared-background-limits]]
 - [[Higher-order operational patterns in production agentic AI|2026-09-14-higher-order-agentic-ai-platform-patterns]]
 
 **bureaucracy**
@@ -15,6 +16,9 @@
 
 **coase**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
+
+**consciousness-cognition**
+- [[Alignment limits from missing shared background|2026-09-20-alignment-shared-background-limits]]
 
 **constraint-analysis**
 - [[Q1: Dominant flow constraint in split-authority delivery systems|2026-05-29-split-authority-q1-flow-constraint]]
@@ -70,7 +74,11 @@
 - [[Q5: Control model for the best throughput-risk trade-off|2026-05-29-split-authority-q5-control-model-tradeoff]]
 
 **governance-policy**
+- [[Alignment limits from missing shared background|2026-09-20-alignment-shared-background-limits]]
 - [[Higher-order operational patterns in production agentic AI|2026-09-14-higher-order-agentic-ai-platform-patterns]]
+
+**human-ai-interaction**
+- [[Alignment limits from missing shared background|2026-09-20-alignment-shared-background-limits]]
 
 **incentives**
 - [[Failure mechanisms of internal governance controls: bureaucratic inefficiency and informal circumvention in regulated enterprises|2026-05-23-governance-failure-mechanisms-bureaucracy-circumvention]]

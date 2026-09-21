@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-09-20 | [[Alignment limits from missing shared background\|2026-09-20-alignment-shared-background-limits]] | agentic-ai, governance-policy, consciousness-cognition, human-ai-interaction |
 | 2026-09-14 | [[Higher-order operational patterns in production agentic AI\|2026-09-14-higher-order-agentic-ai-platform-patterns]] | agentic-ai, tools-infrastructure, mlops-deployment, governance-policy, enterprise-adoption |
 | 2026-09-14 | [[First-principles taxonomy of modern technology platforms\|2026-09-14-modern-technology-platform-taxonomy]] |  |
 | 2026-08-20 11:01:29+00:00 | [[Closed-loop performance techniques for mediated execution harnesses\|2026-08-20-execution-harness-closed-loop-performance]] |  |
