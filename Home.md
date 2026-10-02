@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-10-02 09:00:56+00:00 | [[Ideal internal platforms as products: an assessable operating standard\|2026-10-02-ideal-internal-platform-product-standard]] |  |
 | 2026-10-01 07:56:40+00:00 | [[Satisfiable internal platforms: a practical standard for platform teams\|2026-10-01-thinnest-viable-internal-platform-standard]] |  |
 | 2026-09-23 19:13:29+00:00 | [[Microsoft 365 Copilot quality, usefulness, efficiency, and factual reliability in user evaluations\|2026-09-23-ms-copilot-office365-feedback-quality]] |  |
 | 2026-09-20 | [[Alignment limits from missing shared background\|2026-09-20-alignment-shared-background-limits]] | agentic-ai, governance-policy, consciousness-cognition, human-ai-interaction |
