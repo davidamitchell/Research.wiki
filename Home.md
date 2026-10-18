@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-10-17 07:35:56+00:00 | [[Optionality and Control Across AI Model Consumption Stages\|2026-10-17-optionality-control-model-stages]] |  |
 | 2026-10-17 07:34:52+00:00 | [[Runtime placement criteria for software-engineering agents in regulated organisations\|2026-10-17-agent-runtime-placement-criteria]] |  |
 | 2026-10-03 08:39:00+00:00 | [[Cross-effects among three-zone agent interventions\|2026-10-03-zone-intervention-cross-effects]] |  |
 | 2026-10-02 09:00:56+00:00 | [[Ideal internal platforms as products: an assessable operating standard\|2026-10-02-ideal-internal-platform-product-standard]] |  |
