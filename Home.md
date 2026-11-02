@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-10-23 23:44:48+00:00 | [[Temporary specialist ring-fencing and re-convergence\|2026-10-23-temporary-specialist-ring-fencing]] |  |
 | 2026-10-23 21:41:54+00:00 | [[State mutation decision framework: mapping delivery delay, ownership, and change costs\|2026-10-23-state-mutation-decision-framework]] |  |
 | 2026-10-23 09:20:04+00:00 | [[Dependency properties and coordination mechanisms over time\|2026-10-23-dependency-properties-coordination-mechanisms]] |  |
 | 2026-10-17 07:35:56+00:00 | [[Optionality and Control Across AI Model Consumption Stages\|2026-10-17-optionality-control-model-stages]] |  |
