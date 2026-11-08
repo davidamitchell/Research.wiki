@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-11-07 23:40:00+00:00 | [[What is lost when organisations rely only on emergent problem lodging?\|2026-11-07-cost-of-no-innovation-pipeline]] |  |
 | 2026-11-07 23:40:00+00:00 | [[What does a dedicated innovation pipeline buy organisations, and when is its overhead justified?\|2026-11-07-dedicated-innovation-pipeline-value]] |  |
 | 2026-11-07 23:40:00+00:00 | [[How can medium-to-large knowledge-work organisations capture everyday friction and scale useful improvements without a dedicated innovation pipeline?\|2026-11-07-emergent-friction-lodging]] |  |
 | 2026-11-01 10:53:33+00:00 | [[Substrate-aware enterprise strategic objectives and feasible delivery allocation\|2026-11-01-substrate-aware-strategic-objectives]] |  |
