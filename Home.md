@@ -6,6 +6,7 @@ Completed research items, most recent first.
 |------|-------|------|
 | 2026-11-28 10:57:12+00:00 | [[Generative AI, cognitive labor and coordination\|2026-11-28-generative-ai-cognitive-labor-coordination]] | generative-ai, cognitive-labor, coordination, organizations |
 | 2026-11-28 10:57:12+00:00 | [[Generative AI and common ground in organizations\|2026-11-28-generative-ai-common-ground]] | generative-ai, common-ground, shared-mental-models, organizations |
+| 2026-11-28 10:57:12+00:00 | [[Generative AI output and organizational value\|2026-11-28-generative-ai-output-organizational-value]] | generative-ai, productivity, coordination, organizational-value |
 | 2026-11-12 08:07:53+00:00 | [[A practical product quality measurement rubric for internal platforms\|2026-11-12-product-quality-measurement-rubric]] |  |
 | 2026-11-07 23:40:00+00:00 | [[What is lost when organisations rely only on emergent problem lodging?\|2026-11-07-cost-of-no-innovation-pipeline]] |  |
 | 2026-11-07 23:40:00+00:00 | [[What does a dedicated innovation pipeline buy organisations, and when is its overhead justified?\|2026-11-07-dedicated-innovation-pipeline-value]] |  |

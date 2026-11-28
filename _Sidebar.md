@@ -34,6 +34,7 @@
 
 **coordination**
 - [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
+- [[Generative AI output and organizational value|2026-11-28-generative-ai-output-organizational-value]]
 
 **decision-rights**
 - [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
@@ -73,6 +74,7 @@
 **generative-ai**
 - [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
 - [[Generative AI and common ground in organizations|2026-11-28-generative-ai-common-ground]]
+- [[Generative AI output and organizational value|2026-11-28-generative-ai-output-organizational-value]]
 
 **governance**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
@@ -122,9 +124,15 @@
 **organisational-design**
 - [[Barriers to governance reform, leadership failure modes, and reform mechanisms in regulated enterprises|2026-05-23-governance-reform-leadership-failure]]
 
+**organizational-value**
+- [[Generative AI output and organizational value|2026-11-28-generative-ai-output-organizational-value]]
+
 **organizations**
 - [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
 - [[Generative AI and common ground in organizations|2026-11-28-generative-ai-common-ground]]
+
+**productivity**
+- [[Generative AI output and organizational value|2026-11-28-generative-ai-output-organizational-value]]
 
 **queue-design**
 - [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
