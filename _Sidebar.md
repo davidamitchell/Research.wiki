@@ -17,6 +17,9 @@
 **coase**
 - [[Conditions under which internal governance controls minimise coordination costs in regulated enterprises|2026-05-23-governance-controls-effectiveness-conditions]]
 
+**cognitive-labor**
+- [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
+
 **consciousness-cognition**
 - [[Alignment limits from missing shared background|2026-09-20-alignment-shared-background-limits]]
 
@@ -25,6 +28,9 @@
 
 **control-model**
 - [[Q5: Control model for the best throughput-risk trade-off|2026-05-29-split-authority-q5-control-model-tradeoff]]
+
+**coordination**
+- [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
 
 **decision-rights**
 - [[Q4: Decision rights that should move closer to execution|2026-05-29-split-authority-q4-decision-rights-placement]]
@@ -60,6 +66,9 @@
 
 **flow-metrics**
 - [[Q6: Leading indicators of instability in split-authority flow systems|2026-05-29-split-authority-q6-instability-leading-indicators]]
+
+**generative-ai**
+- [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
 
 **governance**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
@@ -108,6 +117,9 @@
 
 **organisational-design**
 - [[Barriers to governance reform, leadership failure modes, and reform mechanisms in regulated enterprises|2026-05-23-governance-reform-leadership-failure]]
+
+**organizations**
+- [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
 
 **queue-design**
 - [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
