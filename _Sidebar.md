@@ -20,6 +20,9 @@
 **cognitive-labor**
 - [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
 
+**common-ground**
+- [[Generative AI and common ground in organizations|2026-11-28-generative-ai-common-ground]]
+
 **consciousness-cognition**
 - [[Alignment limits from missing shared background|2026-09-20-alignment-shared-background-limits]]
 
@@ -69,6 +72,7 @@
 
 **generative-ai**
 - [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
+- [[Generative AI and common ground in organizations|2026-11-28-generative-ai-common-ground]]
 
 **governance**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
@@ -120,6 +124,7 @@
 
 **organizations**
 - [[Generative AI, cognitive labor and coordination|2026-11-28-generative-ai-cognitive-labor-coordination]]
+- [[Generative AI and common ground in organizations|2026-11-28-generative-ai-common-ground]]
 
 **queue-design**
 - [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
@@ -134,6 +139,9 @@
 
 **routing**
 - [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
+
+**shared-mental-models**
+- [[Generative AI and common ground in organizations|2026-11-28-generative-ai-common-ground]]
 
 **throughput**
 - [[Operating model synthesis for split-authority delivery systems|2026-05-29-split-authority-p1-operating-model-synthesis]]
