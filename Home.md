@@ -4,6 +4,7 @@ Completed research items, most recent first.
 
 | Date | Title | Tags |
 |------|-------|------|
+| 2026-12-08 19:02:29+00:00 | [[Continuous self-improvement of agent harnesses and addressable content\|2026-12-08-continuous-harness-addressable-self-improvement]] |  |
 | 2026-11-28 10:57:12+00:00 | [[Generative AI, cognitive labor and coordination\|2026-11-28-generative-ai-cognitive-labor-coordination]] | generative-ai, cognitive-labor, coordination, organizations |
 | 2026-11-28 10:57:12+00:00 | [[Generative AI and common ground in organizations\|2026-11-28-generative-ai-common-ground]] | generative-ai, common-ground, shared-mental-models, organizations |
 | 2026-11-28 10:57:12+00:00 | [[Generative AI output and organizational value\|2026-11-28-generative-ai-output-organizational-value]] | generative-ai, productivity, coordination, organizational-value |
