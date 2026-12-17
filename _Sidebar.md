@@ -8,6 +8,9 @@
 - [[Alignment limits from missing shared background|2026-09-20-alignment-shared-background-limits]]
 - [[Higher-order operational patterns in production agentic AI|2026-09-14-higher-order-agentic-ai-platform-patterns]]
 
+**ai-context-silos**
+- [[Do specialised AI assistants create smaller organisational context silos, and what counteracts it?|2026-12-17-enterprise-ai-context-silos]]
+
 **bureaucracy**
 - [[Failure mechanisms of internal governance controls: bureaucratic inefficiency and informal circumvention in regulated enterprises|2026-05-23-governance-failure-mechanisms-bureaucracy-circumvention]]
 
@@ -55,6 +58,9 @@
 
 **enterprise-adoption**
 - [[Higher-order operational patterns in production agentic AI|2026-09-14-higher-order-agentic-ai-platform-patterns]]
+
+**enterprise-ai**
+- [[Do specialised AI assistants create smaller organisational context silos, and what counteracts it?|2026-12-17-enterprise-ai-context-silos]]
 
 **exception-handling**
 - [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
@@ -107,6 +113,9 @@
 - [[Failure mechanisms of internal governance controls: bureaucratic inefficiency and informal circumvention in regulated enterprises|2026-05-23-governance-failure-mechanisms-bureaucracy-circumvention]]
 - [[Barriers to governance reform, leadership failure modes, and reform mechanisms in regulated enterprises|2026-05-23-governance-reform-leadership-failure]]
 
+**knowledge-fragmentation**
+- [[Do specialised AI assistants create smaller organisational context silos, and what counteracts it?|2026-12-17-enterprise-ai-context-silos]]
+
 **leading-indicators**
 - [[Q6: Leading indicators of instability in split-authority flow systems|2026-05-29-split-authority-q6-instability-leading-indicators]]
 
@@ -147,6 +156,9 @@
 
 **routing**
 - [[Q3: Routing design that isolates exceptions from routine flow|2026-05-29-split-authority-q3-routing-exception-isolation]]
+
+**shared-context-layer**
+- [[Do specialised AI assistants create smaller organisational context silos, and what counteracts it?|2026-12-17-enterprise-ai-context-silos]]
 
 **shared-mental-models**
 - [[Generative AI and common ground in organizations|2026-11-28-generative-ai-common-ground]]
